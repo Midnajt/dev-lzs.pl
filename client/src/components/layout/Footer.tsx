@@ -32,11 +32,6 @@ export function Footer() {
           <a href={site.addPattern} rel="noopener noreferrer" target="_blank">
             {t("footer.addPattern")}
           </a>
-          {" · "}
-          {t("footer.stock")}{" "}
-          <a href={site.pixabay} rel="noopener noreferrer" target="_blank">
-            {t("footer.pixabay")}
-          </a>
         </p>
       </div>
     </footer>
