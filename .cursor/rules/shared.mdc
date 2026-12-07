@@ -54,6 +54,6 @@ Każdy raport: `.cursor/reports/temat_YYYYMMDD.md`.
 
 # Ostatnie zadania
 
-README w korzeniu ma układ jak w `dev-rzadaworypgramklub.pl`: znak LZS, cel strony, tabela stacku, komendy i publikacja.
-Treść jest o lzs.pl (menu hash, zieleń `#417212`, Vite 8, bez Motion i bez folderu `content/`). Na dole została mapa `DOCS/` i `logos/`.
+Środowisko Cloud Agent ma wskazywać na `.cursor/environment.json` w repozytorium `dev-lzs.pl`, tak jak Program KLUB.
+Plik jest w repozytorium i ma tylko `install`: `npm ci`. Zadziała po pushu na `main` i zapisie środowiska w panelu.
 Pasek dostępności, adres i social z produkcji oraz FTP nadal nietknięte.
