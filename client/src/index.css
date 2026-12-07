@@ -27,10 +27,43 @@
   --font-display: var(--font-body);
 
   --header-h: 4.75rem;
+  --dev-bar-h: 2.75rem;
   --container: min(1120px, calc(100% - 2rem));
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
+/* Mirror of glassTheme in client/src/config/theme.ts. Classic :root stays untouched. */
+html[data-dev-theme="glass"] {
+  color-scheme: dark;
+
+  --color-page: #061208;
+  --color-header: rgba(8, 24, 12, 0.55);
+  --color-text: #f4f7f0;
+  --color-text-muted: rgba(244, 247, 240, 0.76);
+  --color-nav: rgba(244, 247, 240, 0.92);
+  --color-footer: rgba(6, 18, 10, 0.5);
+  --color-border: rgba(255, 255, 255, 0.2);
+  --color-surface: rgba(8, 24, 12, 0.42);
+  --glass-glow: rgba(110, 220, 90, 0.45);
+  --glass-link: #d4f5a8;
+  --glass-highlight: rgba(255, 255, 255, 0.16);
+  --glass-shadow: rgba(0, 0, 0, 0.38);
+  --glass-shadow-soft: rgba(0, 0, 0, 0.35);
+
+  background-color: var(--color-page);
+  background-image: url("../../dev-assets/set1/Obraz ChatGPT 7 gru 2026, 21_48_42-1.png");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+}
+
+@media (max-width: 960px) {
+  html[data-dev-theme="glass"] {
+    background-position: left center;
+  }
+}
+
 html {
-  scroll-padding-top: var(--header-h);
+  scroll-padding-top: calc(var(--header-h) + var(--dev-bar-h));
 }

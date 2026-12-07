@@ -42,6 +42,13 @@
         }
       } catch (e) {}
     </script>
+    <script>
+      try {
+        if (localStorage.getItem("dev-theme") === "glass") {
+          document.documentElement.setAttribute("data-dev-theme", "glass");
+        }
+      } catch (e) {}
+    </script>
   </head>
   <body>
     <div id="root"></div>

@@ -22,3 +22,20 @@ export const theme = {
     body: '"Segoe UI", system-ui, sans-serif',
   },
 } as const;
+
+/** Mirror of `html[data-dev-theme="glass"]` in client/src/index.css. Change both together. */
+export const glassTheme = {
+  page: "#061208",
+  header: "rgba(8, 24, 12, 0.55)",
+  text: "#f4f7f0",
+  textMuted: "rgba(244, 247, 240, 0.76)",
+  nav: "rgba(244, 247, 240, 0.92)",
+  footer: "rgba(6, 18, 10, 0.5)",
+  border: "rgba(255, 255, 255, 0.2)",
+  surface: "rgba(8, 24, 12, 0.42)",
+  glow: "rgba(110, 220, 90, 0.45)",
+  link: "#d4f5a8",
+  highlight: "rgba(255, 255, 255, 0.16)",
+  shadow: "rgba(0, 0, 0, 0.38)",
+  shadowSoft: "rgba(0, 0, 0, 0.35)",
+} as const;

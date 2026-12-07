@@ -54,6 +54,6 @@ Każdy raport: `.cursor/reports/temat_YYYYMMDD.md`.
 
 # Ostatnie zadania
 
-Środowisko Cloud Agent ma wskazywać na `.cursor/environment.json` w repozytorium `dev-lzs.pl`, tak jak Program KLUB.
-Plik jest w repozytorium i ma tylko `install`: `npm ci`. Zadziała po pushu na `main` i zapisie środowiska w panelu.
-Pasek dostępności, adres i social z produkcji oraz FTP nadal nietknięte.
+Nad nawigacją jest belka deweloperska: Klasyczny zostawia obecny wygląd, Glass włącza szkło i tło z `dev-assets/set1`.
+Wybór jest w `localStorage` (`dev-theme`). Na wąskim ekranie tło jest dosunięte w lewo, a menu mobilne w szkle jest kryjące.
+Zmiany są tylko lokalne, bez commita. FTP, pasek dostępności i adres z produkcji nadal nietknięte.

@@ -1,5 +1,10 @@
 {
   "skip": "Przejdź do treści",
+  "devTheme": {
+    "label": "Podgląd motywu",
+    "classic": "Klasyczny",
+    "glass": "Glass"
+  },
   "nav": {
     "label": "Menu główne",
     "open": "Otwórz menu",

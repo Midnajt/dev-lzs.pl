@@ -1,5 +1,6 @@
 import { useEffect } from "react";
 import { useTranslation } from "react-i18next";
+import { DevThemeBar } from "@/components/layout/DevThemeBar";
 import { DocumentMeta } from "@/components/layout/DocumentMeta";
 import { Footer } from "@/components/layout/Footer";
 import { Navbar } from "@/components/layout/Navbar";
@@ -68,7 +69,10 @@ export default function App() {
         {t("skip")}
       </a>
       <DocumentMeta view={view} />
-      <Navbar />
+      <div className="site-chrome">
+        <DevThemeBar />
+        <Navbar />
+      </div>
       <CurrentView />
       <Footer />
     </>
