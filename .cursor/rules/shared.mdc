@@ -54,6 +54,6 @@ Każdy raport: `.cursor/reports/temat_YYYYMMDD.md`.
 
 # Ostatnie zadania
 
-Środowisko Cloud Agent ma wskazywać na `.cursor/environment.json` w repozytorium `dev-lzs.pl`, tak jak Program KLUB.
-Plik jest w repozytorium i ma tylko `install`: `npm ci`. Zadziała po pushu na `main` i zapisie środowiska w panelu.
+Ze stopki usunięto wzmiankę o Pixabay i stocku zdjęć w pasku autorstwa AddPattern.
+W `Footer.tsx` został sam link do AddPattern; z `site.ts` i `pl.json` wyleciały klucze pixabay/stock.
 Pasek dostępności, adres i social z produkcji oraz FTP nadal nietknięte.
