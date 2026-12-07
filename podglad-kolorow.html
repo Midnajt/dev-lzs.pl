@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Podgląd palety lzs.pl</title>
+    <style>
+      :root {
+        --accent: #417212;
+        --accent-dark: #2e5410;
+        --accent-soft: #26a82d;
+        --page: #ffffff;
+        --text: #444444;
+        --muted: #676767;
+        --nav: #555555;
+        --footer: #000000;
+        --facebook: #1877f2;
+        --surface: #f4f6f1;
+        --border: rgba(65, 114, 18, 0.18);
+        --font: "Segoe UI", system-ui, sans-serif;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: var(--font);
+        color: var(--text);
+        background: var(--page);
+        line-height: 1.5;
+      }
+      main { max-width: 52rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+      h1 { font-size: 1.5rem; margin: 0 0 0.5rem; }
+      p.lead { color: var(--muted); margin: 0 0 2rem; }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr));
+        gap: 1rem;
+      }
+      .swatch {
+        border: 1px solid var(--border);
+        border-radius: 0.75rem;
+        overflow: hidden;
+        background: var(--page);
+      }
+      .chip { height: 5.5rem; }
+      .meta { padding: 0.75rem 0.85rem 1rem; }
+      .meta strong { display: block; font-size: 0.95rem; }
+      .meta code { font-size: 0.8rem; color: var(--muted); }
+      .bar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        padding: 0.85rem 1.25rem;
+        background: var(--page);
+        border: 1px solid var(--border);
+        border-radius: 0.75rem;
+        margin: 2rem 0 1rem;
+      }
+      .bar a { color: var(--nav); text-decoration: none; font-weight: 600; }
+      .btn {
+        display: inline-block;
+        margin-right: 0.5rem;
+        margin-top: 0.5rem;
+        padding: 0.65rem 1.1rem;
+        border-radius: 0.5rem;
+        background: var(--accent);
+        color: #fff;
+        font-weight: 700;
+        text-decoration: none;
+      }
+      .btn:hover { background: var(--accent-dark); }
+      .footer-preview {
+        margin-top: 2rem;
+        padding: 1.25rem;
+        background: var(--footer);
+        color: #fff;
+        border-radius: 0.75rem;
+      }
+      .footer-preview span { color: #ccc; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Paleta nowej lzs.pl</h1>
+      <p class="lead">
+        Próbki ze zmierzonych kolorów produkcji (akcent #417212). Otwórz ten plik w przeglądarce.
+        To nie jest strona — tylko podgląd tokenów.
+      </p>
+      <div class="bar">
+        <strong>LZS</strong>
+        <nav>
+          <a href="#">Start</a>
+          &nbsp;
+          <a href="#">Aktualności</a>
+          &nbsp;
+          <a href="#">Kontakt</a>
+        </nav>
+      </div>
+      <div class="grid">
+        <article class="swatch">
+          <div class="chip" style="background:#417212"></div>
+          <div class="meta"><strong>Akcent</strong><code>#417212</code></div>
+        </article>
+        <article class="swatch">
+          <div class="chip" style="background:#2e5410"></div>
+          <div class="meta"><strong>Akcent hover</strong><code>#2e5410</code></div>
+        </article>
+        <article class="swatch">
+          <div class="chip" style="background:#26a82d"></div>
+          <div class="meta"><strong>Zieleń miękka</strong><code>#26a82d</code></div>
+        </article>
+        <article class="swatch">
+          <div class="chip" style="background:#ffffff; border-bottom:1px solid var(--border)"></div>
+          <div class="meta"><strong>Tło / belka</strong><code>#ffffff</code></div>
+        </article>
+        <article class="swatch">
+          <div class="chip" style="background:#444444"></div>
+          <div class="meta"><strong>Tekst</strong><code>#444444</code></div>
+        </article>
+        <article class="swatch">
+          <div class="chip" style="background:#676767"></div>
+          <div class="meta"><strong>Tekst stłumiony</strong><code>#676767</code></div>
+        </article>
+        <article class="swatch">
+          <div class="chip" style="background:#000000"></div>
+          <div class="meta"><strong>Stopka</strong><code>#000000</code></div>
+        </article>
+        <article class="swatch">
+          <div class="chip" style="background:#1877f2"></div>
+          <div class="meta"><strong>Facebook</strong><code>#1877f2</code></div>
+        </article>
+        <article class="swatch">
+          <div class="chip" style="background:#f4f6f1"></div>
+          <div class="meta"><strong>Powierzchnia</strong><code>#f4f6f1</code></div>
+        </article>
+      </div>
+      <p>
+        <a class="btn" href="#">Organizator</a>
+        <a class="btn" href="#">Program „Klub” 2026</a>
+      </p>
+      <div class="footer-preview">Krajowe Zrzeszenie LZS · <span>Infolinia 667 099 565</span></div>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,74 @@
+{
+  "skip": "Przejdź do treści",
+  "nav": {
+    "label": "Menu główne",
+    "open": "Otwórz menu",
+    "close": "Zamknij menu",
+    "home": "Strona główna",
+    "news": "Aktualności",
+    "announcements": "Komunikaty",
+    "regulations": "Regulaminy",
+    "calendar": "Kalendarz",
+    "galleries": "Galerie",
+    "contact": "Kontakt"
+  },
+  "home": {
+    "title": "{{name}}",
+    "lead": "Odświeżona strona zrzeszenia. Kolejne działy są w przygotowaniu.",
+    "cta": "Kontakt"
+  },
+  "news": {
+    "title": "Aktualności"
+  },
+  "announcements": {
+    "title": "Komunikaty"
+  },
+  "regulations": {
+    "title": "Regulaminy"
+  },
+  "calendar": {
+    "title": "Kalendarz"
+  },
+  "galleries": {
+    "title": "Galerie"
+  },
+  "contact": {
+    "title": "Kontakt"
+  },
+  "stub": {
+    "lead": "Treść tej strony pojawi się w kolejnym etapie."
+  },
+  "notFound": {
+    "title": "Nie znaleziono strony",
+    "lead": "Ten adres nie prowadzi do żadnej podstrony.",
+    "backHome": "Wróć na stronę główną"
+  },
+  "footer": {
+    "helpline": "Infolinia",
+    "hours": "Godziny: {{hours}}",
+    "rights": "© {{year}} {{name}}",
+    "credits": "Strona w trakcie przygotowania przez firmę",
+    "addPattern": "AddPattern",
+    "stock": "Część zdjęć i filmów pochodzi ze stocku",
+    "pixabay": "pixabay.com",
+    "addPatternLabel": "AddPattern — addpattern.pl (otwiera się w nowej karcie)"
+  },
+  "meta": {
+    "homeTitle": "{{name}}",
+    "homeDesc": "Strona Krajowego Zrzeszenia LZS.",
+    "newsTitle": "Aktualności — {{name}}",
+    "newsDesc": "Aktualności Krajowego Zrzeszenia LZS.",
+    "announcementsTitle": "Komunikaty — {{name}}",
+    "announcementsDesc": "Komunikaty Krajowego Zrzeszenia LZS.",
+    "regulationsTitle": "Regulaminy — {{name}}",
+    "regulationsDesc": "Regulaminy Krajowego Zrzeszenia LZS.",
+    "calendarTitle": "Kalendarz — {{name}}",
+    "calendarDesc": "Kalendarz zawodów Krajowego Zrzeszenia LZS.",
+    "galleriesTitle": "Galerie — {{name}}",
+    "galleriesDesc": "Galerie zdjęć Krajowego Zrzeszenia LZS.",
+    "contactTitle": "Kontakt — {{name}}",
+    "contactDesc": "Kontakt z Krajowym Zrzeszeniem LZS.",
+    "notFoundTitle": "Nie znaleziono strony — {{name}}",
+    "notFoundDesc": "Podany adres nie istnieje."
+  }
+}

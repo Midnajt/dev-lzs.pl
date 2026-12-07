@@ -1,0 +1,32 @@
+# lzs.pl — SPA hash
+# Wymaga Apache + mod_rewrite. Katalog public_html.
+# GitHub Pages nie czyta tego pliku. Na FTP VITE_BASE=/.
+
+Options -Indexes
+DirectoryIndex index.html
+ErrorDocument 404 /index.html
+
+RewriteEngine On
+
+# Wymuś HTTPS (wyjątek dla walidacji certyfikatu Let's Encrypt)
+RewriteCond %{HTTPS} !=on
+RewriteCond %{REQUEST_URI} !^/\.well-known/
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+RewriteRule ^index\.html$ / [R=301,L]
+
+# Stare adresy bez hasha na widoki SPA
+RewriteRule ^aktualnosci/?$ /#/aktualnosci [R=301,L,NE]
+RewriteRule ^komunikaty/?$ /#/komunikaty [R=301,L,NE]
+RewriteRule ^regulaminy/?$ /#/regulaminy [R=301,L,NE]
+RewriteRule ^kalendarz/?$ /#/kalendarz [R=301,L,NE]
+RewriteRule ^galerie/?$ /#/galerie [R=301,L,NE]
+RewriteRule ^kontakt/?$ /#/kontakt [R=301,L,NE]
+
+# Istniejące pliki (assety, sitemap, pliki weryfikacyjne) serwuj wprost
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Nieznana ścieżka → widok 404 w SPA
+RewriteRule ^ /#/404 [R=302,L,NE]

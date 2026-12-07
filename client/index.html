@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Krajowe Zrzeszenie LZS</title>
+    <meta name="description" content="Strona Krajowego Zrzeszenia LZS." />
+    <meta name="color-scheme" content="only light" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="canonical" href="https://lzs.pl/" />
+    <meta property="og:title" content="Krajowe Zrzeszenie LZS" />
+    <meta property="og:description" content="Strona Krajowego Zrzeszenia LZS." />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pl_PL" />
+    <meta property="og:url" content="https://lzs.pl/" />
+    <meta property="og:site_name" content="Krajowe Zrzeszenie LZS" />
+    <meta property="og:image" content="https://lzs.pl/assets/images/og-image.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Krajowe Zrzeszenie LZS" />
+    <meta name="twitter:description" content="Strona Krajowego Zrzeszenia LZS." />
+    <meta name="twitter:image" content="https://lzs.pl/assets/images/og-image.jpg" />
+    <link rel="icon" href="%BASE_URL%favicon.ico" sizes="48x48" />
+    <link rel="icon" href="%BASE_URL%assets/images/favicon-32.png" type="image/png" sizes="32x32" />
+    <link rel="icon" href="%BASE_URL%assets/images/icon-192.png" type="image/png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="%BASE_URL%assets/images/apple-touch-icon.png" />
+    <script>
+      try {
+        var raw = localStorage.getItem("a11y-tools");
+        if (raw) {
+          var state = JSON.parse(raw);
+          var root = document.documentElement;
+          var font = state.font;
+          if (typeof font === "number" && font >= 110 && font <= 200) {
+            root.classList.add("a11y-scaled");
+            root.style.setProperty("--a11y-scale", String(font / 100));
+          }
+          if (state.schema === "grayscale" || state.schema === "contrast" || state.schema === "light") {
+            root.classList.add("a11y-" + state.schema);
+          }
+          if (state.underline === true) root.classList.add("a11y-underline");
+          if (state.readable === true) root.classList.add("a11y-readable");
+        }
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
