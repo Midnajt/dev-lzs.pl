@@ -1,9 +1,9 @@
 ---
 name: a11y-toolbar
-description: Buduje pływający pasek dostępności i Facebook na lzs.pl według pasek-dostepnosci.md. Użyj przy pasku a11y, kluczu localStorage a11y-tools albo narzędziach dostępności.
+description: Buduje pływający pasek dostępności i Facebook na lzs.pl według DOCS/pasek-dostepnosci.md. Użyj przy pasku a11y, kluczu localStorage a11y-tools albo narzędziach dostępności.
 ---
 
-Budujesz pływający pasek: kafelek Facebooka i panel „Narzędzia dostępności”. Wzorzec zachowania jest w `pasek-dostepnosci.md` i w `.cursor/rules/frontend.mdc` (sekcja paska). Kod bierz z repozytorium rzadowyprogramklub.pl (ścieżki na końcu `pasek-dostepnosci.md`) i podmień kolory na tokeny LZS.
+Budujesz pływający pasek: kafelek Facebooka i panel „Narzędzia dostępności”. Wzorzec zachowania jest w `DOCS/pasek-dostepnosci.md` i w `.cursor/rules/frontend.mdc` (sekcja paska). Kod bierz z repozytorium rzadowyprogramklub.pl (ścieżki na końcu `DOCS/pasek-dostepnosci.md`) i podmień kolory na tokeny LZS.
 
 Kolory na lzs.pl:
 

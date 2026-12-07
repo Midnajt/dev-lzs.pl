@@ -4,9 +4,9 @@ Zmierzona 7 grudnia 2026 na żywej [https://lzs.pl/](https://lzs.pl/) (WordPress
 
 Cel nowej strony: **odświeżenie** — te same zielenie brandu, nowy schludny układ. Nie kopiuj czarnego hero Visual Composera ani zatłoczenia obecnej produkcji.
 
-## Tokeny do `theme.ts` i `:root`
+Hexy trzymaj w `client/src/config/theme.ts` i w `:root` w `client/src/index.css`. Nie rozrzucaj ich w komponentach.
 
-Zmieniaj zawsze w **dwóch** miejscach. Nie rozrzucaj hexów w komponentach.
+## Tokeny
 
 | Token | Hex | Skąd na produkcji | Rola na nowej stronie |
 | --- | --- | --- | --- |
@@ -30,9 +30,11 @@ Krój: `--font-display` = `--font-body` = `"Segoe UI", system-ui, sans-serif`. P
 
 `color-scheme: only light` na `:root`.
 
+Próbki hex: `podglad-kolorow.html` w korzeniu repo.
+
 ## Pasek dostępności
 
-Na obecnej lzs.pl wtyczka Pojo, przycisk niebieski. Na nowej stronie układ z `pasek-dostepnosci.md`, kolor przycisku i tytułu panelu = **`#417212`**, kreska u dołu ciemniejsza zieleń `#2e5410` (nie czerwień i nie granat Programu KLUB). Facebook zostaje `#1877f2`.
+Na obecnej lzs.pl wtyczka Pojo, przycisk niebieski. Na nowej stronie układ z `DOCS/pasek-dostepnosci.md`, kolor przycisku i tytułu panelu = **`#417212`**, kreska u dołu ciemniejsza zieleń `#2e5410`. Facebook zostaje `#1877f2`.
 
 ## Czego nie przenosić
 

@@ -20,7 +20,7 @@ alwaysApply: false
 
 # Pasek dostępności (cyfrowa dostępność)
 
-Pływające menu przy prawej krawędzi: ikona Facebooka + przycisk „Narzędzia dostępności”. Wzór: rzadowyprogramklub.pl. Pełny opis do promptu: `pasek-dostepnosci.md` w zestawie LZS.
+Pływające menu przy prawej krawędzi: ikona Facebooka + przycisk „Narzędzia dostępności”. Wzór: rzadowyprogramklub.pl. Pełny opis: `DOCS/pasek-dostepnosci.md`.
 
 - Facebook 52×52 px, `position: fixed`, `top: 140px`, `right: 0`. **Nie jedzie** z panelem. `href` z `site.facebook`, `target="_blank"`, `rel="noopener noreferrer"`.
 - Przycisk dostępności 52×52 px, `top: 200px` (8 px pod Facebookiem). Oba mają `border-radius` tylko po lewej (`12px 0 0 12px`).

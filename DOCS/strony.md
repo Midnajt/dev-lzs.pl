@@ -18,7 +18,7 @@ Social w belce (ikony, `target="_blank"`): X (Twitter), Facebook, Instagram, Tik
 
 ## Strona główna — bloki z produkcji
 
-- Logo KZ LZS (plik z `LZS/logos/`, na produkcji też `https://lzs.pl/wp-content/uploads/2026/02/logo-1-1-2026_2.png`).
+- Logo KZ LZS (plik z `logos/`, na produkcji też `https://lzs.pl/wp-content/uploads/2026/02/logo-1-1-2026_2.png`).
 - CTA zielone `#417212`: **Organizator**, **Program „Klub” 2026** (drugi prowadzi na stronę programu — ustal href z produkcji).
 - Pas statystyk: m.in. „7 751 klubów objętych dofinansowaniem”, „Wyniki naboru wniosków”.
 - Infolinia: **667 099 565**, godz. 10:00–15:00 (ten sam numer co na Programie KLUB).
@@ -36,8 +36,7 @@ Social w belce (ikony, `target="_blank"`): X (Twitter), Facebook, Instagram, Tik
 - Adres: uzupełnij z produkcji / stopki (nie zgaduj ulicy)
 - Facebook i pozostałe social: href z belki produkcji
 
-## Czego nie robić w pierwszej sesji
+## Granice treści
 
 - Nie zaciągaj pełnych artykułów, PDF-ów regulaminów ani galerii WP 1:1.
-- Widoki poza home i 404: puste szkielety (tytuł + lead), checklista w `rules/frontend.mdc`.
 - Nie mieszaj treści Programu KLUB (AMODIT, nabór 2–30 marca) z lzs.pl, poza CTA „Program Klub 2026” jako linkiem zewnętrznym.

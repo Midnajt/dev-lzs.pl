@@ -34,13 +34,18 @@ Workflow jak w rzadowyprogramklub.pl (`.github/workflows/deploy-pages.yml`): Nod
 
 Z człowiekiem **po polsku**. Identyfikatory w kodzie **po angielsku**.
 Treść: `site.ts`, `theme.ts`, `i18n/locales/`. Grafiki: najpierw `client/assets/ASSETS.md`.
-Obowiązujące reguły Cursor są w `.cursor/rules/`. Katalog `rules/` w korzeniu zostaw jako brief startowy.
+Obowiązujące reguły Cursor są w `.cursor/rules/`.
 
 # Git (Cursor Agent)
 
 Na starcie projektu załóż publiczne repozytorium GitHub `dev-lzs.pl` i podepnij je jako `origin`. GitHub Pages bierze build z gałęzi `main` (workflow w sekcji Publikacja) — to podgląd dla klientów w trakcie prac, nie wdrożenie na lzs.pl.
 
-Wszystkie commity agenta idą na gałąź **`cursor-agent`** (baza `main`). Nie twórz osobnych gałęzi pod każde zadanie — dokładaj kolejne commity na `cursor-agent` i utrzymuj jeden PR do `main`, chyba że użytkownik każe inaczej. Szczegóły: `AGENTS.md`.
+Wszystkie zmiany kodu agenta trzymaj na **jednej** gałęzi **`cursor-agent`** (baza: `main`). Nie zakładaj gałęzi w stylu `cursor/opis-zadania-…` — kolejne zlecenia to kolejne commity na `cursor-agent`.
+
+1. Przed pierwszym commitem w sesji: `git fetch origin main`, potem `git checkout cursor-agent` albo `git checkout -b cursor-agent origin/main`, jeśli gałąź jeszcze nie istnieje lokalnie.
+2. Po pushu: jeden otwarty pull request z `cursor-agent` → `main` (aktualizuj ten sam PR, nie otwieraj nowego na każde zadanie), o ile użytkownik nie poprosi inaczej.
+3. Pytania i wyjaśnienia bez edycji plików — bez commita i bez przełączania gałęzi.
+4. Nie commituj, dopóki nie ma `origin` albo wyraźnej prośby.
 
 # Raporty
 
@@ -49,6 +54,6 @@ Każdy raport: `.cursor/reports/temat_YYYYMMDD.md`.
 
 # Ostatnie zadania
 
-Lokalny `main` ma zmergowany zdalny Initial commit z GitHuba (`5c34bfa`); konflikt był tylko w `.gitignore`.
-Zostały reguły projektu (`dist/`, `node_modules/`, logi, cache Vite, `.DS_Store`), a z szablonu Node doszło `.env.*` z wyjątkiem `.env.example`, bo README wskazuje ten plik.
-Doszedł `LICENSE` ze zdalnego repozytorium. Push nie był robiony. Pasek dostępności, adres i social z produkcji oraz FTP nadal nietknięte.
+README w korzeniu ma układ jak w `dev-rzadaworypgramklub.pl`: znak LZS, cel strony, tabela stacku, komendy i publikacja.
+Treść jest o lzs.pl (menu hash, zieleń `#417212`, Vite 8, bez Motion i bez folderu `content/`). Na dole została mapa `DOCS/` i `logos/`.
+Pasek dostępności, adres i social z produkcji oraz FTP nadal nietknięte.

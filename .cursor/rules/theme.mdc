@@ -11,7 +11,7 @@ alwaysApply: false
 - Fakty (nazwa, URL, adres, linki, Facebook) — `site.ts`, interpolacja w i18n (`{{name}}`).
 - Zdjęcia: `assets.ts` + `client/assets/ASSETS.md`. Kadr: `objectPosition` gdy potrzeba.
 - `color-scheme: only light` na `:root`, żeby przeglądarka nie przyciemniała jasnej strony sama.
-- Paleta: `LZS/kolory.md` (zmierzona na żywej lzs.pl). Czerwieni i granatu Programu KLUB nie używaj.
+- Paleta: `DOCS/kolory.md` (zmierzona na żywej lzs.pl). Czerwieni i granatu Programu KLUB nie używaj.
 
 # Paleta lzs.pl
 

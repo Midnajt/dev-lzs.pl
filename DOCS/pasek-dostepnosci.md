@@ -1,6 +1,6 @@
 # Pływający pasek: dostępność + Facebook
 
-Kontekst do promptu przy budowie **lzs.pl**. To opis działającego paska na rzadowyprogramklub.pl (wzór z lzs.pl: te same osiem narzędzi). Twarde reguły dla agenta są w `rules/frontend.mdc`. Kod źródłowy **nie jest** w tym zestawie — przy implementacji skopiuj pliki z repo wzorca (ścieżki na końcu).
+Specyfikacja paska na lzs.pl. Twarde reguły są w `.cursor/rules/frontend.mdc`. Zachowanie wzoruje się na rzadowyprogramklub.pl (te same osiem narzędzi), kolory są zielenią LZS.
 
 ## Po co
 
@@ -17,16 +17,16 @@ Panel wsuwa się z prawej. Przycisk jedzie razem z nim i zostaje przy lewej kraw
           prawa krawędź okna
                  |
   top 140px  [ FB 52×52 ]
-  8 px odstępu
+    8 px odstępu
   top 200px  [ przycisk 52×52 ] [ panel 280 px, gdy otwarty ]
                  |
 ```
 
 - Kotwicznik `nav.a11y-toolbar`: `position: fixed; top: 0; right: 0; z-index: 1102; width: 0; height: 0; overflow: visible; pointer-events: none`. **Bez `transform`** — inaczej `position: fixed` Facebooka liczy się względem paska, a nie okna, i ikona jedzie z panelem.
-- Facebook `.a11y-toolbar__facebook`: `position: fixed; top: 140px; right: 0`. Tło `--color-facebook` (`#1877f2`), hover `--color-facebook-dark` (`#0d65d9`). Zaokrąglenie tylko od strony strony: `12px 0 0 12px`. Cień `-8px 10px 24px rgba(15, 35, 65, 0.22)`.
+- Facebook `.a11y-toolbar__facebook`: `position: fixed; top: 140px; right: 0`. Tło `--color-facebook` (`#1877f2`), hover `--color-facebook-dark` (`#0d65d9`). Zaokrąglenie tylko od strony strony: `12px 0 0 12px`. Cień `-8px 10px 24px rgba(0, 0, 0, 0.22)`.
 - Slajd `.a11y-toolbar__slide`: `position: fixed; top: 200px; right: 0; width: min(280px, calc(100vw - 68px))`. Zamknięty: `transform: translateX(100%)`. Otwarty (`.a11y-toolbar.is-open`): `translateX(0)`. Czas 0,45 s, krzywa `cubic-bezier(0.22, 1, 0.36, 1)`.
-- Przycisk `.a11y-toolbar__toggle`: `position: absolute; top: 0; right: 100%` **w slajdzie**, więc sunie z panelem. Tło granat `#0f2341`, czerwona kreska u dołu (`inset 0 -3px 0 #c8102e`). Ikona postaci (biała, 30×30 w przycisku).
-- Panel `.a11y-toolbar__panel`: białe tło, `border-radius: 0 0 0 16px`, `max-height: calc(100svh - 216px)`, overflow auto. Tytuł sticky, ten sam pas co przycisk (granat, 52 px, czerwona kreska, 14 px, waga 700).
+- Przycisk `.a11y-toolbar__toggle`: `position: absolute; top: 0; right: 100%` **w slajdzie**, więc sunie z panelem. Tło `#417212`, kreska u dołu `#2e5410` (`inset 0 -3px 0 #2e5410`). Ikona postaci (biała, 30×30 w przycisku).
+- Panel `.a11y-toolbar__panel`: białe tło, `border-radius: 0 0 0 16px`, `max-height: calc(100svh - 216px)`, overflow auto. Tytuł sticky, ten sam pas co przycisk (zieleń `#417212`, 52 px, kreska `#2e5410`, 14 px, waga 700).
 - `pointer-events: none` na kotwiczniku i zamkniętym slajdzie; `pointer-events: auto` na Facebooku, przycisku i otwartym panelu — żeby niewidoczny slajd nie przejmował klików.
 
 Przy oknie ~1112 px: zamknięty Facebook i przycisk mają left 1045 (przy `clientWidth` 1097). Po otwarciu Facebook zostaje na 1045, przycisk schodzi na ~765, panel left ~817, width 280, right przy krawędzi okna. Przy 390 px otwarty panel ma width `100vw - 68px` (mieści się; `scrollWidth` zostaje 390). Hamburger (góra belki) i przycisk (y 200–252) się nie przecinają.
@@ -49,7 +49,7 @@ Jedno `schema`: `grayscale` | `contrast` | `light` | `null`. Drugie kliknięcie 
 - **Wysoki kontrast** — tło strony `#000`, tekst `#fff`, linki `#ffff40`. Cienie i text-shadow znikają. Kontrolki i `.btn` mają białą obwódkę. `color-scheme: dark` na `html`.
 - **Jasne tło** — tło `#fff`, tekst i linki `#000`, obwódki czarne.
 
-Pasek jest w selektorach `:not(.a11y-toolbar):not(.a11y-toolbar *)`, więc w kontraście zostaje granatowy z białą ikoną (da się trafić).
+Pasek jest w selektorach `:not(.a11y-toolbar):not(.a11y-toolbar *)`, więc w kontraście zostaje zielony z białą ikoną (da się trafić).
 
 ### Czytanie (niezależne od wyglądu)
 
@@ -60,7 +60,7 @@ Pasek jest w selektorach `:not(.a11y-toolbar):not(.a11y-toolbar *)`, więc w kon
 
 Przywraca 100%, `schema: null`, wyłącza podkreślenie i Verdana, **usuwa** klucz z `localStorage`. Gdy stan i tak jest początkowy, przycisk `aria-disabled`.
 
-Włączona pozycja (`.is-active`): jasne tło, granatowy glif na granatowym kafelku, czerwona kreska 3 px z lewej.
+Włączona pozycja (`.is-active`): jasne tło, zielony glif, kreska 3 px z lewej w `#417212`.
 
 ## Stan i start bez mignięcia
 
@@ -82,7 +82,7 @@ Komponent React (`AccessibilityToolbar`) czyta stan przy montażu, nakłada go w
 - Escape: zamknij i `focus()` na przycisk.
 - `pointerdown` poza `nav.a11y-toolbar`: zamknij (klik w logo, treść, stopkę).
 - Zamknięty panel: atrybut `inert`. Narzędzia i reset: `tabIndex={open ? 0 : -1}`.
-- Fokus widoczny: przycisk i Facebook — biały outline w środku; narzędzia — czerwony outline.
+- Fokus widoczny: przycisk i Facebook — biały outline w środku; narzędzia — outline w kolorze akcentu.
 - Otwarta szuflada (`.nav.is-open`): `#root:has(.nav.is-open) .a11y-toolbar__facebook` i `__slide` → `visibility: hidden; pointer-events: none`. Po zamknięciu szuflady pasek wraca.
 - `prefers-reduced-motion: reduce`: `transition: none` na slajdzie.
 
@@ -92,13 +92,15 @@ Nie wkładaj znaku LZS między Facebooka a przycisk — ta wersja ma tylko te dw
 
 | Element | Wartość |
 | --- | --- |
-| Przycisk, tytuł panelu | tło `#0f2341`, tekst biały, kreska `#c8102e` |
-| Hover przycisku | `#2b4170` |
+| Przycisk, tytuł panelu | tło `#417212`, tekst biały, kreska `#2e5410` |
+| Hover przycisku | `#2e5410` |
 | Facebook | `#1877f2` / hover `#0d65d9` |
 | Etykiety grup | 11 px, uppercase, tracking 0.12 em, kolor akcentu |
 | Lista narzędzi | 14 px, waga 600, min-height 40 px |
 | Krój paska | Segoe UI 16 px (nie dziedziczy skali strony) |
 | Czas slajdu | 0,45 s |
+
+Granatu `#0f2341` i czerwieni `#c8102e` z wzorca Programu KLUB nie używaj.
 
 ## Klucze i18n (`pl.json` → `a11y.*`)
 
@@ -125,18 +127,18 @@ Nie wkładaj znaku LZS między Facebooka a przycisk — ta wersja ma tylko te dw
 }
 ```
 
-Etykieta Facebooka: `footer.facebookLabel` (na lzs.pl zmień tekst na profil LZS, nie Programu KLUB). URL wyłącznie z `site.facebook`.
+Etykieta Facebooka: `footer.facebookLabel` (profil LZS, nie Programu KLUB). URL wyłącznie z `site.facebook`.
 
 ## Montaż w aplikacji
 
 - Render w `App.tsx` obok nagłówka i stopki (jeden pasek na całą SPA).
 - Style: `client/src/styles/a11y.css`, import w `index.css`.
-- Tokeny Facebooka i granatu w `:root` **oraz** `theme.ts`.
+- Tokeny Facebooka i akcentu w `:root` **oraz** `theme.ts`.
 - Boot-skrypt w `client/index.html` (ten sam klucz `a11y-tools`).
 
 ## Pliki wzorca do skopiowania przy implementacji
 
-Repo: rzadowyprogramklub.pl (nie kopiuj ich do tego zestawu z góry — bierz świeżą wersję, gdy stawiasz lzs.pl).
+Repo: rzadowyprogramklub.pl. Bierz świeżą wersję i podmień kolory na tokeny LZS.
 
 | Plik | Rola |
 | --- | --- |
