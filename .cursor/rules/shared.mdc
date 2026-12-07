@@ -49,6 +49,6 @@ Każdy raport: `.cursor/reports/temat_YYYYMMDD.md`.
 
 # Ostatnie zadania
 
-Szkielet SPA stoi w `client/`: Vite 8, React 19, TypeScript strict, Tailwind v4, shadcn New York, i18n tylko PL, nawigacja hash. Menu ma puste szkielety, działają home i `#/404`.
-Pod czarną stopką jest pasek autorstwa jak na rzadowyprogramklub.pl: logo AddPattern, tekst „Strona w trakcie przygotowania przez firmę AddPattern” i wzmianka o stocku pixabay.com. Adresy są w `site.ts`, zdania w `pl.json`.
-Repozytorium i pierwszy commit czekają na link od użytkownika. Pasek dostępności, adres i social z produkcji oraz FTP nie były ruszane.
+Lokalny `main` ma zmergowany zdalny Initial commit z GitHuba (`5c34bfa`); konflikt był tylko w `.gitignore`.
+Zostały reguły projektu (`dist/`, `node_modules/`, logi, cache Vite, `.DS_Store`), a z szablonu Node doszło `.env.*` z wyjątkiem `.env.example`, bo README wskazuje ten plik.
+Doszedł `LICENSE` ze zdalnego repozytorium. Push nie był robiony. Pasek dostępności, adres i social z produkcji oraz FTP nadal nietknięte.
