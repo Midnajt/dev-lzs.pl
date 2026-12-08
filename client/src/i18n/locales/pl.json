@@ -18,9 +18,29 @@
     "contact": "Kontakt"
   },
   "home": {
+    "kicker": "Sport na wsi od {{year}}",
     "title": "{{name}}",
-    "lead": "Odświeżona strona zrzeszenia. Kolejne działy są w przygotowaniu.",
-    "cta": "Kontakt"
+    "lead": "Związek stowarzyszeń kultury fizycznej: sport, rekreacja i turystyka dla mieszkańców wsi i małych miast. Pierwszy klub, {{firstClub}}, zarejestrowano {{firstClubRegisteredOn}} {{year}}.",
+    "cta": "Kontakt",
+    "factsLabel": "LZS w liczbach",
+    "facts": {
+      "founded": {
+        "value": "{{year}}",
+        "label": "pierwszy LZS — {{firstClub}}"
+      },
+      "regions": {
+        "value": "{{count}}",
+        "label": "wojewódzkich zrzeszeń"
+      },
+      "members": {
+        "value": "{{count}} tys.",
+        "label": "sportowców, działaczy i wolontariuszy"
+      },
+      "olympians": {
+        "value": "{{count}}+",
+        "label": "olimpijczyków związanych z LZS"
+      }
+    }
   },
   "news": {
     "title": "Aktualności"
@@ -58,7 +78,7 @@
   },
   "meta": {
     "homeTitle": "{{name}}",
-    "homeDesc": "Strona Krajowego Zrzeszenia LZS.",
+    "homeDesc": "{{name}}: sport na wsi od {{year}}. {{regions}} wojewódzkich zrzeszeń, około {{members}} tys. osób, ponad {{olympians}} olimpijczyków.",
     "newsTitle": "Aktualności — {{name}}",
     "newsDesc": "Aktualności Krajowego Zrzeszenia LZS.",
     "announcementsTitle": "Komunikaty — {{name}}",
