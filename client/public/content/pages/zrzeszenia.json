@@ -1,0 +1,82 @@
+{
+  "id": "zrzeszenia",
+  "slug": "wojewodzkie-zrzeszenia",
+  "title": "Wojewódzkie Zrzeszenia",
+  "lead": "Człon­ka­mi zwy­czaj­ny­mi Kra­jo­we­go Zrze­sze­nia LZS jest 16 Wo­je­wódz­kich Zrze­szeń LZS po­sia­da­ją­cych oso­bo­wość praw­ną. Wy­bie­ra­jąc z po­niż­szej listy nazwę województwa otrzy­masz pod­sta­wo­we…",
+  "blocks": [
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": "Dolnośląskie Zrzeszenie LZS",
+          "href": "#/zrzeszenia/dolnoslaskie"
+        },
+        {
+          "label": "Kujawsko – Pomorskie Zrzeszenie LZS",
+          "href": "#/zrzeszenia/kujawsko-pomorskie"
+        },
+        {
+          "label": "Wojewódzkie Zrzeszenie LZS w Lublinie",
+          "href": "#/zrzeszenia/lubelskie"
+        },
+        {
+          "label": "Lubuskie Zrzeszenie LZS",
+          "href": "#/zrzeszenia/lubuskie"
+        },
+        {
+          "label": "Wojewódzkie Zrzeszenie LZS w Łodzi",
+          "href": "#/zrzeszenia/lodzkie"
+        },
+        {
+          "label": "Małopolskie Zrzeszenie LZS",
+          "href": "#/zrzeszenia/malopolskie"
+        },
+        {
+          "label": "Mazowieckie Zrzeszenie LZS",
+          "href": "#/zrzeszenia/mazowieckie"
+        },
+        {
+          "label": "Wojewódzkie Zrzeszenie LZS w Opolu",
+          "href": "#/zrzeszenia/opolskie"
+        },
+        {
+          "label": "Podkarpackie Zrzeszenie LZS",
+          "href": "#/zrzeszenia/podkarpackie"
+        },
+        {
+          "label": "Podlaskie Zrzeszenie LZS",
+          "href": "#/zrzeszenia/podlaskie"
+        },
+        {
+          "label": "Pomorskie Zrzeszenie LZS",
+          "href": "#/zrzeszenia/pomorskie"
+        },
+        {
+          "label": "Śląskie Wojewódzkie Zrzeszenie LZS",
+          "href": "#/zrzeszenia/slaskie"
+        },
+        {
+          "label": "Świętokrzyskie Zrzeszenie LZS",
+          "href": "#/zrzeszenia/swietokrzyskie"
+        },
+        {
+          "label": "Warmińsko – Mazurskie Zrzeszenie LZS",
+          "href": "#/zrzeszenia/warminsko-mazurskie"
+        },
+        {
+          "label": "Wielkopolskie Zrzeszenie LZS",
+          "href": "#/zrzeszenia/wielkopolskie"
+        },
+        {
+          "label": "Zachodniopomorskie Zrzeszenie LZS",
+          "href": "#/zrzeszenia/zachodniopomorskie"
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<h3>Człon­ka­mi zwy­czaj­ny­mi Kra­jo­we­go Zrze­sze­nia LZS jest 16 Wo­je­wódz­kich Zrze­szeń LZS po­sia­da­ją­cych oso­bo­wość praw­ną. Wy­bie­ra­jąc z po­niż­szej listy nazwę województwa otrzy­masz pod­sta­wo­we in­for­ma­cje o tym zrzeszeniu.</h3>\n<table cellspacing=\"?10?\" cellpadding=\"?10?\">\n<tbody>\n<tr>\n<td align=\"?justify?\" valign=\"?top?\">\n<h4><strong><a href=\"https://lzs.pl/index.php/dolnoslaskie/\">Dolnośląskie Zrzeszenie LZS</a><br />\n</strong><strong><a href=\"https://lzs.pl/index.php/kujawsko-pomorskie/\">Kujawsko – Pomorskie Zrzeszenie LZS<br />\n</a></strong><a href=\"https://lzs.pl/index.php/lubelskie/\">Wojewódzkie Zrzeszenie LZS w Lublinie</a><strong><u><br />\n</u></strong><strong><a href=\"https://lzs.pl/index.php/lubuskie/\">Lubuskie Zrzeszenie LZS </a><br />\n<a href=\"https://lzs.pl/index.php/lodzkie/\">Wojewódzkie Zrzeszenie LZS w Łodzi</a><br />\n<a href=\"https://lzs.pl/index.php/malopolskie/\">Małopolskie Zrzeszenie LZS<br />\n</a><a href=\"https://lzs.pl/index.php/mazowieckie/\">Mazowieckie Zrzeszenie LZS</a><br />\n<a href=\"https://lzs.pl/index.php/opolskie/\">Wojewódzkie Zrzeszenie LZS w Opolu</a></strong><strong><a href=\"https://lzs.pl/opolskie/\"> </a></strong></h4>\n</td>\n<td align=\"?justify?\" valign=\"?top?\">\n<h4><a href=\"https://lzs.pl/index.php/podkarpackie/\">Podkarpackie Zrzeszenie LZS</a><br />\n<strong><a href=\"https://lzs.pl/index.php/podlaskie/\">Podlaskie Zrzeszenie LZS<br />\n</a></strong><strong><a href=\"https://lzs.pl/index.php/pomorskie/\">Pomorskie Zrzeszenie LZS </a><br />\n<a href=\"https://lzs.pl/index.php/slaskie/\">Śląskie Wojewódzkie Zrzeszenie LZS<br />\n</a></strong><strong><a href=\"https://lzs.pl/index.php/swietokrzyskie/\">Świętokrzyskie Zrzeszenie LZS </a><br />\n<a href=\"https://lzs.pl/index.php/warminsko-mazurskie/\">Warmińsko – Mazurskie Zrzeszenie LZS </a><br />\n<a href=\"https://lzs.pl/index.php/wielkopolskie/\">Wielkopolskie Zrzeszenie LZS </a><br />\n<a href=\"https://lzs.pl/index.php/zachodniopomorskie/\">Zachodniopomorskie Zrzeszenie LZS</a></strong></h4>\n</td>\n</tr>\n</tbody>\n</table>"
+    }
+  ],
+  "importedAt": "2026-12-08T21:32:18.142Z"
+}

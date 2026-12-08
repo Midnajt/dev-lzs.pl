@@ -28,10 +28,10 @@ todos:
     status: completed
   - id: e9-galleries
     content: "Etap 9: albumy 2016–2026 w JSON, dostępny lightbox"
-    status: pending
+    status: completed
   - id: e10-pages
     content: "Etap 10: import stron WP, szablon ContentPage, O nas, Wojewódzkie Zrzeszenia, Sport, Do pobrania, Polityka prywatności, Archiwum"
-    status: pending
+    status: completed
   - id: e11-qa
     content: "Etap 11: SEO dla każdej podstrony, brand-guard, motion-reviewer, testy szerokości, klawiatury i kontrastu, raport"
     status: pending

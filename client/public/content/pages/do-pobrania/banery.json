@@ -1,0 +1,22 @@
+{
+  "id": "do-pobrania/banery",
+  "slug": "banery",
+  "title": "Banery",
+  "lead": "Baner Jubileuszowe Olimpijskie Biegi Sztafetowe „Z Czarnowąsów do Rio de Janeiro (Chełmno)” 15 marca 2016 Czarnowąsy – 17 czerwca 2016 Chełmno pobierz",
+  "blocks": [
+    {
+      "type": "documents",
+      "items": [
+        {
+          "title": "pobierz",
+          "url": "https://old.lzs.pl/files/Menu_boczne/Wydawnictwa/RollUpy_Bannery/Plansze_100cmx200cm_na_Banner_LZS_14mx2m_2016www.pdf"
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p>Baner</p>\n<p>Jubileuszowe Olimpijskie Biegi Sztafetowe<br />\n„Z Czarnowąsów do Rio de Janeiro (Chełmno)”<br />\n15 marca 2016 Czarnowąsy – 17 czerwca 2016 Chełmno<br />\n</p>\n<div></div>"
+    }
+  ],
+  "importedAt": "2026-12-08T21:32:31.286Z"
+}

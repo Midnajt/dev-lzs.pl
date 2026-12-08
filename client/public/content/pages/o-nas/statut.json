@@ -1,0 +1,23 @@
+{
+  "id": "o-nas/statut",
+  "slug": "statut",
+  "title": "Statut",
+  "lead": "Statut KZLZS Sta­tut to naj­waż­niej­szy we­wnętrz­ny do­ku­ment or­ga­ni­za­cji – jego „kon­sty­tu­cja”. To pi­sem­ne po­twier­dze­nie in­for­ma­cji o za­sa­dach dzia­ła­nia sto­wa­rzy­sze­nia. I wraz z in­ny­mi…",
+  "blocks": [
+    {
+      "type": "documents",
+      "items": [
+        {
+          "title": "Statut KZ LZS",
+          "url": "https://lzs.pl/wp-content/uploads/2026/02/Statut_KZ_LZS_20-11-2025.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<div>\n<p>Sta­tut to naj­waż­niej­szy we­wnętrz­ny do­ku­ment or­ga­ni­za­cji – jego „kon­sty­tu­cja”. To pi­sem­ne po­twier­dze­nie in­for­ma­cji o za­sa­dach dzia­ła­nia sto­wa­rzy­sze­nia. I wraz z in­ny­mi wy­mie­nio­ny­mi w nim usta­wa­mi wy­zna­cza gra­ni­ce i sta­no­wi ba­zę, na któ­rej sto­wa­rzy­sze­nie pro­wa­dzi swo­ją ak­tyw­ność. Okre­śla pra­wa i obo­wiąz­ki człon­ków, oraz re­gu­lu­je wy­bór władz i usta­la ich kom­pe­ten­cje.</p>\n<p>W za­łącz­ni­ku „Tekst Jed­no­li­ty Sta­tu­tu Kra­jo­we­go Zrze­sze­nia Lu­do­we Ze­spo­ły Spor­to­we”.</p>\n</div>"
+    }
+  ],
+  "importedAt": "2026-12-08T21:32:03.280Z"
+}

@@ -1,0 +1,231 @@
+.galleries-years {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 0.75rem;
+  margin: 0 0 1.5rem;
+}
+
+.galleries-years__link {
+  color: var(--color-text-muted);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.galleries-years__link:hover,
+.galleries-years__link:focus-visible {
+  color: var(--color-forest);
+}
+
+.galleries-years__link.is-active {
+  color: var(--color-accent);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.galleries-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr));
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.gallery-card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  overflow: hidden;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-card);
+  background: var(--color-white);
+  box-shadow: 0 1px 0 var(--color-border);
+  text-align: left;
+  cursor: pointer;
+  color: inherit;
+  font: inherit;
+}
+
+.gallery-card:focus-visible {
+  outline: 3px solid var(--color-forest);
+  outline-offset: 2px;
+}
+
+.gallery-card__image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  background: var(--color-pale);
+}
+
+.gallery-card__image--empty {
+  min-height: 8rem;
+}
+
+.gallery-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding: 0.9rem 1rem 1.1rem;
+}
+
+.gallery-card__meta {
+  color: var(--color-accent);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.gallery-card__title {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.gallery-album__back {
+  margin-bottom: 0.75rem;
+}
+
+.gallery-album__title {
+  margin: 0 0 0.35rem;
+  font-size: clamp(1.35rem, 2vw, 1.75rem);
+}
+
+.gallery-album__count {
+  margin: 0 0 1rem;
+  color: var(--color-text-muted);
+}
+
+.gallery-thumbs {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 9rem), 1fr));
+  gap: 0.65rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.gallery-thumbs__item {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  background: var(--color-pale);
+  cursor: pointer;
+}
+
+.gallery-thumbs__item:focus-visible {
+  outline: 3px solid var(--color-forest);
+  outline-offset: 2px;
+}
+
+.gallery-thumbs__item img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 1200;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+}
+
+.lightbox__backdrop {
+  position: absolute;
+  inset: 0;
+  border: 0;
+  padding: 0;
+  background: color-mix(in srgb, var(--color-forest) 88%, transparent);
+  cursor: pointer;
+}
+
+.lightbox__panel {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  width: min(100%, 64rem);
+  max-height: min(100svh - 2rem, 52rem);
+}
+
+.lightbox__toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  color: var(--color-white);
+}
+
+.lightbox__status {
+  margin: 0;
+  font-weight: 600;
+}
+
+.lightbox__close {
+  color: var(--color-white);
+  border-color: color-mix(in srgb, var(--color-white) 35%, transparent);
+}
+
+.lightbox__stage {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 0;
+}
+
+.lightbox__image {
+  display: block;
+  width: 100%;
+  max-height: min(70svh, 40rem);
+  object-fit: contain;
+  background: color-mix(in srgb, var(--color-black) 35%, transparent);
+}
+
+.lightbox__nav {
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  color: var(--color-white);
+  font-size: 1.75rem;
+  line-height: 1;
+  border-color: color-mix(in srgb, var(--color-white) 35%, transparent);
+}
+
+@media (max-width: 639px) {
+  .lightbox__stage {
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr auto;
+  }
+
+  .lightbox__nav--prev,
+  .lightbox__nav--next {
+    position: static;
+    justify-self: center;
+  }
+
+  .lightbox__image {
+    grid-row: 1;
+  }
+
+  .lightbox__stage {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .lightbox__image {
+    width: 100%;
+    order: -1;
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "sport/imprezy-centralne",
+  "slug": "imprezy-centralne",
+  "title": "Imprezy Centralne",
+  "lead": "Konkurs MSiT i KZ LZS Ogólnopolskie Igrzyska LZS Piłkarska Kadra Czeka Ogólnopolski Masowy Turniej Szachowy o „Złotą Wieżę” Wyścig Przyjaźni Polsko-Ukraińskiej",
+  "blocks": [
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": "Konkurs MSiT i KZ LZS",
+          "href": "#/sport/konkursy-msit"
+        },
+        {
+          "label": "Ogólnopolskie Igrzyska LZS",
+          "href": "#/sport/ogolnopolskie-igrzyska-lzs"
+        },
+        {
+          "label": "Piłkarska Kadra Czeka",
+          "href": "#/sport/pilkarska-kadra-czeka"
+        },
+        {
+          "label": "Ogólnopolski Masowy Turniej Szachowy o „Złotą Wieżę”",
+          "href": "#/sport/zlota-wieza"
+        },
+        {
+          "label": "Wyścig Przyjaźni Polsko-Ukraińskiej",
+          "href": "#/sport/wyscig-kolarski"
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<h4><a href=\"https://lzs.pl/index.php/konkursy-msit/\">Konkurs MSiT i KZ LZS</a></h4>\n<h4><a href=\"https://lzs.pl/index.php/ogolnopolskie-igrzyska-lzs/\">Ogólnopolskie Igrzyska LZS</a></h4>\n<h4><a href=\"https://lzs.pl/index.php/pilkarska-kadra-czeka/\">Piłkarska Kadra Czeka</a></h4>\n<h4><a href=\"https://lzs.pl/index.php/ogolnopolski-masowy-turniej-szachowy-o-zlota-wieze/\">Ogólnopolski Masowy Turniej Szachowy o „Złotą Wieżę”</a></h4>\n<h4><a href=\"https://lzs.pl/index.php/wyscig-kolarski-przyjazni-polsko-ukrainskiej/\">Wyścig Przyjaźni Polsko-Ukraińskiej</a></h4>"
+    }
+  ],
+  "importedAt": "2026-12-08T21:32:12.159Z"
+}

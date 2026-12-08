@@ -54,6 +54,6 @@ Każdy raport: `.cursor/reports/temat_YYYYMMDD.md`.
 
 # Ostatnie zadania
 
-Etapy 1–8 są w kodzie: oprócz palety, mega-menu, paska dostępności, Bento i `DocumentCenter` działa kalendarz (`content/kalendarz.json` z flagą `demo`, lista, siatka miesiąca z klawiaturą, eksport `.ics`) i aktualności 2025–2026 (554 wpisy z `npm run import:news` w `content/news/index.json` i plikach miesięcznych, artykuł czyszczony DOMPurify).
-Następny jest etap 9 (galerie), potem 10 (podstrony `ContentPage`); klient musi dostarczyć prawdziwy kalendarz i liczbę medali, a zakres starszych wpisów można poszerzyć zmianą `after` w `scripts/import/news.mjs`.
-FTP bez zmian. Raport: `.cursor/reports/etapy_7-8_20261208.md`; przy białej stronie w dev zrestartuj `npm run dev`.
+Etapy 1–10 są w kodzie: po kalendarzu i aktualnościach działają galerie 2016–2026 (`content/galerie/`, lightbox, `npm run import:galleries`) oraz `ContentPage` z 60 stronami WP (`content/pages/`, `npm run import:pages`, bloki html/documents/links/region).
+Następny jest etap 11 (SEO, brand-guard/motion-reviewer, testy szerokości i klawiatury), potem 12 (PR / Pages / FTP za zgodą); `ContactPage` nadal stub, kalendarz demo i medale czekają na klienta.
+FTP bez zmian. Raport: `.cursor/reports/etapy_9-10_20261208.md`; przy białej stronie w dev zrestartuj `npm run dev`.

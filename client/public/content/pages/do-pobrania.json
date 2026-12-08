@@ -1,0 +1,46 @@
+{
+  "id": "do-pobrania",
+  "slug": "do-pobrania",
+  "title": "Do Pobrania",
+  "lead": "Druki do pobrania i logotypy Wydawnictwa Banery 70 lat – plansze i wystawy Poradniki Broszury i ulotki Wiadomości Sportowe Galerie",
+  "blocks": [
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": "Druki do pobrania i logotypy",
+          "href": "#/do-pobrania/druki"
+        },
+        {
+          "label": "Wydawnictwa",
+          "href": "#/do-pobrania/wydawnictwa"
+        },
+        {
+          "label": "Banery",
+          "href": "#/do-pobrania/banery"
+        },
+        {
+          "label": "70 lat – plansze i wystawy",
+          "href": "#/archiwum/70-lat"
+        },
+        {
+          "label": "Poradniki",
+          "href": "#/do-pobrania/poradniki"
+        },
+        {
+          "label": "Broszury i ulotki",
+          "href": "#/do-pobrania/broszury"
+        },
+        {
+          "label": "Wiadomości Sportowe",
+          "href": "#/do-pobrania/wiadomosci-sportowe"
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<h5><a href=\"https://lzs.pl/index.php/druki-i-logotypy-do-pobrania/\">Druki do pobrania i logotypy</a></h5>\n<h5><a href=\"https://lzs.pl/index.php/wydawnictwa/\">Wydawnictwa</a></h5>\n<h5><a href=\"https://lzs.pl/index.php/banery/\">Banery</a></h5>\n<h5><a href=\"https://lzs.pl/index.php/70-lat-plansze-i-wystawy/\">70 lat – plansze i wystawy</a></h5>\n<h5><a href=\"https://lzs.pl/index.php/poradniki/\">Poradniki</a></h5>\n<h5><a href=\"https://lzs.pl/index.php/broszury-i-ulotki/\">Broszury i ulotki</a></h5>\n<h5><a href=\"https://lzs.pl/index.php/wiadomosci-sportowe/\">Wiadomości Sportowe</a></h5>\n<h5><a href=\"https://lzs.pl/index.php/galerie/\">Galerie</a></h5>"
+    }
+  ],
+  "importedAt": "2026-12-08T21:32:29.281Z"
+}

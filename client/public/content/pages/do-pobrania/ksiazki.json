@@ -1,0 +1,30 @@
+{
+  "id": "do-pobrania/ksiazki",
+  "slug": "ksiazki",
+  "title": "Książki",
+  "lead": "Książki Książka 40 lat Ogólnopolskiej Olimpiady Wiedzy Turystyczno-Krajoznawczej LZS pobierz Książka Zielone bractwo pobierz Książka 60 LAT TURNIEJU SZACHOWEGO LZS O „ZŁOTĄ WIEŻĘ” pobierz",
+  "blocks": [
+    {
+      "type": "documents",
+      "items": [
+        {
+          "title": "pobierz",
+          "url": "https://lzs.pl/wp-content/uploads/Wydawnictwa/Ksiazki/40_lat_Ogol_Olim_Wiedzy_Tur-Kraj_LZS_ksiazka_2025.pdf"
+        },
+        {
+          "title": "pobierz",
+          "url": "https://lzs.pl/wp-content/uploads/Wydawnictwa/Ksiazki/Zielone_Bractwo.pdf"
+        },
+        {
+          "title": "pobierz",
+          "url": "https://lzs.pl/wp-content/uploads/Wydawnictwa/Ksiazki/Ksiazka_60_LAT_Turnieju_Szachowego_LZS_O_Zlota_Wieze.pdf"
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<div>\n<div>\n<p><img src=\"https://lzs.pl/wp-content/uploads/Wydawnictwa/Ksiazki/40_lat_Ogol_Olim_Wiedzy_Tur-Kraj_LZS_ksiazka_2025.jpg\" /><br />\nKsiążka<br />\n40 lat Ogólnopolskiej Olimpiady Wiedzy Turystyczno-Krajoznawczej LZS<br />\n</p>\n<p><img src=\"https://lzs.pl/wp-content/uploads/Wydawnictwa/Ksiazki/Zielone_Bractwo.jpg\" /><br />\nKsiążka<br />\nZielone bractwo<br />\n</p>\n<p><img src=\"https://lzs.pl/wp-content/uploads/Wydawnictwa/Ksiazki/Ksiazka_60_LAT_Tur_Szach_LZS_O_Zlota_Wieze.jpg\" /><br />\nKsiążka<br />\n60 LAT TURNIEJU SZACHOWEGO LZS O „ZŁOTĄ WIEŻĘ”<br />\n</p>\n</div>\n</div>"
+    }
+  ],
+  "importedAt": "2026-12-08T21:32:32.602Z"
+}

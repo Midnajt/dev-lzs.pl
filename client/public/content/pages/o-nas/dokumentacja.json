@@ -1,0 +1,13 @@
+{
+  "id": "o-nas/dokumentacja",
+  "slug": "dokumentacja-kz-lzs",
+  "title": "Dokumentacja KZ LZS",
+  "lead": "Działalność organów statutowych Wykaz umów zawartych przez KZ LZS Zakupy",
+  "blocks": [
+    {
+      "type": "html",
+      "html": "<h6><a href=\"https://lzs.pl/dzialalnosc-organow-statutowych/\">Działalność organów statutowych</a></h6>\n<h6><a href=\"https://lzs.pl/wykaz-umow-zawartych-przez-kz-lzs/\">Wykaz umów zawartych przez KZ LZS</a></h6>\n<h6><a href=\"https://lzs.pl/zakupy/\">Zakupy</a></h6>"
+    }
+  ],
+  "importedAt": "2026-12-08T21:32:05.345Z"
+}

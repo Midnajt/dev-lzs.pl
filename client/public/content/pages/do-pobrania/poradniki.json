@@ -1,0 +1,30 @@
+{
+  "id": "do-pobrania/poradniki",
+  "slug": "poradniki",
+  "title": "Poradniki",
+  "lead": "Poradniki Poradnik Warszawa 2014 Aktywność dla zdrowia – Prosty lek pobierz Ćwiczenia Warszawa 2014 Aktywność dla zdrowia – Prosty lek pobierz Poradnik Warszawa 2012 Poradnik Animatora Sportu pobierz",
+  "blocks": [
+    {
+      "type": "documents",
+      "items": [
+        {
+          "title": "pobierz",
+          "url": "https://old.lzs.pl/files/Menu_boczne/Wydawnictwa/Poradnik_Aktywnosc_dla_zdrowia-Prosty_lek/Poradnik_Aktywnosc_dla_zdrowia-Prosty_lek.pdf"
+        },
+        {
+          "title": "pobierz",
+          "url": "https://old.lzs.pl/files/Menu_boczne/Wydawnictwa/Poradnik_Aktywnosc_dla_zdrowia-Prosty_lek/Cwiczenia_Aktywnosc_dla_zdrowia-Prosty_lek.pdf"
+        },
+        {
+          "title": "pobierz",
+          "url": "https://old.lzs.pl/files/Menu_boczne/Wydawnictwa/Poradnik_animatora_sportu/LZS_PAS_web.pdf"
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<div></div>\n<div>\n<div><img src=\"https://old.lzs.pl/files/Menu_boczne/Wydawnictwa/Poradnik_Aktywnosc_dla_zdrowia-Prosty_lek/miniaturki/Poradnik_Aktywnosc_dla_zdrowia-Prosty_lek_wydmini.png\"></div>\n<div>Poradnik<br />\nWarszawa 2014<br />\nAktywność dla zdrowia – Prosty lek<br />\n</p>\n<div></div>\n</div>\n<div><img src=\"https://old.lzs.pl/files/Menu_boczne/Wydawnictwa/Poradnik_Aktywnosc_dla_zdrowia-Prosty_lek/miniaturki/Cwiczenia_Aktywnosc_dla_zdrowia-Prosty_lek_wydmini.png\"></div>\n<div>Ćwiczenia<br />\nWarszawa 2014<br />\nAktywność dla zdrowia – Prosty lek<br />\n</p>\n<div></div>\n</div>\n<div><img src=\"https://old.lzs.pl/files/Menu_boczne/Wydawnictwa/Poradnik_animatora_sportu/miniaturki/Okladka-Poradnik_animatora_wydmini.png\"></div>\n<div>Poradnik<br />\nWarszawa 2012<br />\nPoradnik Animatora Sportu<br />\n</div>\n</div>"
+    }
+  ],
+  "importedAt": "2026-12-08T21:32:33.361Z"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "o-nas/umowy",
+  "slug": "wykaz-umow-zawartych-przez-kz-lzs",
+  "title": "Wykaz umów zawartych przez KZ LZS",
+  "lead": "Wykaz umów zawartych przez KZ LZS 2024 Wykaz zawartych umów Zestawienie zawartych umów 2024.pdf pobierz 2025 Wykaz zawartych umów Zestawienie zawartych umów 2025.pdf pobierz",
+  "blocks": [
+    {
+      "type": "documents",
+      "items": [
+        {
+          "title": "pobierz",
+          "url": "https://lzs.pl/wp-content/uploads/2025/03/Zestawienie zawartych umów 2024.pdf",
+          "year": 2025
+        },
+        {
+          "title": "pobierz",
+          "url": "https://lzs.pl/wp-content/uploads/2026/01/Zestawienie zawartych umów 2025.pdf",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<h5>Wykaz umów zawartych przez KZ LZS</h5>\n<div aria-hidden=\"true\"></div>\n<h3>2024</h3>\n<div aria-hidden=\"true\"></div>\n<h5></h5>\n<h2>Wykaz zawartych umów</h2>\n<table>\n<tbody>\n<tr>\n<td>Zestawienie zawartych umów 2024.pdf</td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<div aria-hidden=\"true\"></div>\n<h3>2025</h3>\n<div aria-hidden=\"true\"></div>\n<h5></h5>\n<h2>Wykaz zawartych umów</h2>\n<table>\n<tbody>\n<tr>\n<td>Zestawienie zawartych umów 2025.pdf</td>\n<td></td>\n</tr>\n<tr>\n</tbody>\n</table>"
+    }
+  ],
+  "importedAt": "2026-12-08T21:32:06.791Z"
+}
