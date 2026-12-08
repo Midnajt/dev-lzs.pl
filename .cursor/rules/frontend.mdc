@@ -8,8 +8,9 @@ alwaysApply: false
 
 - Źródło aplikacji jest wyłącznie w `client/`. Alias `@/` → `client/src`.
 - Nawigacja: hash (`#`, `#/404`). Bez React Router, dopóki hash + `.htaccess` wystarczają.
-- Widoki: home, 404 (kolejne dopisuj według checklisty niżej).
-- Nowa strona: plik w `components/pages/` (lub blok w `components/sections/`), `ViewName` + `parseHash` + `viewHref` w `lib/hash-view.tsx`, gałąź w `App.tsx`, klucze `meta.*` w `DocumentMeta.tsx` i `pl.json`, hash w `HASH_PAGES` w `vite.config.ts`.
+- Widoki: home, 404 i strony z manifestu `client/src/config/pages.ts` (szablon treści dostaje etap 10).
+- Strona redakcyjna: wpis w `pages.ts` (hash, grupa, klucz tytułu w `pl.json`, slugi WordPressa). Parser, sitemap i `.htaccess` biorą ten manifest. Nie dodawaj osobnego `ViewName`.
+- Nowy widok (osobny komponent, nie szablon treści): plik w `components/pages/`, `ViewName` + `parseHash` + `viewHref` w `lib/hash-view.tsx`, gałąź w `App.tsx`, klucze `meta.*` w `DocumentMeta.tsx` i `pl.json`, wpis w `pages.ts`.
 - Linki wewnętrzne przez `HashLink`, nie `<a href>` na ślepo. Kotwica w obrębie widoku = `id` na elemencie. Po zmianie hash zamykaj menu mobilne, potem scroll.
 - Każdy hash, który nie jest widokiem, parser zamienia na 404 — nie używaj gołych `href="#id"` do przewijania.
 - Komponenty UI: shadcn. Nie edytuj stylu „na dziko”. Wygląd marki: istniejące klasy + tokeny.
@@ -20,19 +21,20 @@ alwaysApply: false
 
 # Pasek dostępności (cyfrowa dostępność)
 
-Pływające menu przy prawej krawędzi: ikona Facebooka + przycisk „Narzędzia dostępności”. Wzór: rzadowyprogramklub.pl. Pełny opis: `DOCS/pasek-dostepnosci.md`.
+Pływający stos przy prawej krawędzi: cztery kafelki social (Facebook, X, Instagram, TikTok), a pod nimi przycisk „Narzędzia dostępności”. Na telefonie social jest zwinięty. Wzór ośmiu narzędzi: rzadowyprogramklub.pl. Pełny opis: `DOCS/pasek-dostepnosci.md`.
 
-- Facebook 52×52 px, `position: fixed`, `top: 140px`, `right: 0`. **Nie jedzie** z panelem. `href` z `site.facebook`, `target="_blank"`, `rel="noopener noreferrer"`.
-- Przycisk dostępności 52×52 px, `top: 200px` (8 px pod Facebookiem). Oba mają `border-radius` tylko po lewej (`12px 0 0 12px`).
-- Przycisk i panel siedzą w `.a11y-toolbar__slide`: zamknięty `translateX(100%)`, otwarty `translateX(0)` (0,45 s, `cubic-bezier(0.22, 1, 0.36, 1)`). Przycisk wisi na lewej krawędzi slajdu (`position: absolute; right: 100%; top: 0`).
-- Kotwicznik `.a11y-toolbar` to `position: fixed; width: 0; height: 0; overflow: visible; pointer-events: none` — **bez** `transform` na rodzicu (inaczej Facebook jedzie razem z panelem). `z-index: 1102`.
-- Klasy na `<html>`: `a11y-scaled` + `--a11y-scale`, `a11y-grayscale` / `a11y-contrast` / `a11y-light`, `a11y-underline`, `a11y-readable`. Sam pasek wyłącz z filtrów i trybów (`:not(.a11y-toolbar)`). Rozmiary w pasku w **px**, żeby skala strony go nie powiększała.
+- Moduł: kafelek 52×52 px, odstęp 8 px, start `top: 140px`. Krok = 60 px. `top` licz od startu (`--a11y-start` + n × `--a11y-step`), nie wpisuj luźnych 140/200 bez tego kroku.
+- Desktop (`min-width: 768px`): Facebook 140, X 200, Instagram 260, TikTok 320, slajd dostępności 380 (140 + 4×60). Każdy kafelek social ma `position: fixed; right: 0` i **nie jedzie** z panelem. `href` wyłącznie z `site.facebook` / `site.x` / `site.instagram` / `site.tiktok`, `target="_blank"`, `rel="noopener noreferrer"`.
+- Przycisk dostępności siedzi w `.a11y-toolbar__slide` (`position: absolute; right: 100%; top: 0`). Slajd zamknięty `translateX(100%)`, otwarty `translateX(0)` (0,45 s, `cubic-bezier(0.22, 1, 0.36, 1)`).
+- Kotwicznik `.a11y-toolbar` to `position: fixed; width: 0; height: 0; overflow: visible; pointer-events: none` — **bez** `transform` (inaczej social jedzie z panelem). `z-index: 1102`.
+- Telefon (`max-width: 767px`): widać przycisk dostępności (`top: 140px`) i przycisk „rozwiń media” jako pierwszy kafelek pod nim (`top: 200px`). Cztery ikony są schowane. `aria-expanded`, etykiety `a11y.socialOpen` / `a11y.socialClose`. Po rozwinięciu stos leci pod tym przyciskiem (od 260 px), przy prawej krawędzi, od y ≥ 140. Drugie kliknięcie zwija. Na desktopie przycisk rozwinięcia jest `display: none` i poza tab order; stos jest zawsze otwarty.
+- Panel: `width: min(280px, calc(100vw - 68px))`. Na desktopie `max-height: calc(100svh - 396px)` (380+16). Zaokrąglenie kafelka tylko z lewej `12px 0 0 12px`, cień `-8px 10px 24px rgba(0,0,0,.22)`, biała ikona 30×30.
+- Klasy na `<html>`: `a11y-scaled` + `--a11y-scale`, `a11y-grayscale` / `a11y-contrast` / `a11y-light`, `a11y-underline`, `a11y-readable`. Pasek wyłącz z filtrów (`:not(.a11y-toolbar):not(.a11y-toolbar *)`). Rozmiary paska w **px**. Krój paska: Segoe UI 16 px.
 - Szarość, wysoki kontrast i jasne tło **wzajemnie się wykluczają** (jedno `schema` albo `null`). Podkreślenie linków i Verdana (`a11y-readable`) działają niezależnie.
 - Skala tekstu 100–200% co 10%. Przy 100% zdejmij klasę i zmienną. Przy 200% / 100% przyciski plus / minus dostają `aria-disabled`.
-- Stan w `localStorage` (`a11y-tools`). Pusty stan (100%, brak schematu, bez podkreślenia i Verdana) **kasuje** klucz. Skrypt w `index.html` nakłada klasy **przed** Reactem, żeby nie migało.
-- Escape zamyka panel i wraca fokus na przycisk. Klik poza `.a11y-toolbar` zamyka. Zamknięty panel ma `inert`; narzędzia w zamkniętym panelu `tabIndex={-1}`.
-- Otwarta szuflada mobilna (`#root:has(.nav.is-open)`) ukrywa Facebooka i slajd (`visibility: hidden; pointer-events: none`).
+- Stan w `localStorage` (`a11y-tools`), kształt `{font, schema, underline, readable}`. Pusty stan kasuje klucz. Skrypt w `client/index.html` w `<head>` przed Reactem.
+- Escape zamyka najpierw panel i wraca fokus na przycisk dostępności. Gdy panel jest zamknięty, a social na telefonie rozwinięty — zwija social i wraca fokus na przycisk rozwinięcia. `pointerdown` poza `nav.a11y-toolbar` zamyka panel. Zamknięty panel ma `inert`; narzędzia `tabIndex={-1}`.
+- Otwarta szuflada (`#root:has(.nav.is-open)`) ukrywa cały stos: social, przycisk mediów i slajd (`visibility: hidden; pointer-events: none`). Klasa szuflady to `.nav.is-open` na `#site-nav`.
 - `prefers-reduced-motion: reduce` — bez animacji slajdu.
-- Teksty narzędzi wyłącznie z locale (`a11y.*`). Przycisk ma `sr-only` („Otwórz / Zamknij pasek narzędzi”).
-- Wygląd: przycisk i tytuł panelu zieleń `#417212` z kreską `#2e5410` u dołu; Facebook `#1877f2`. Włączona pozycja: zielona ikona, kreska akcentu z lewej. W wysokim kontraście pasek zostaje zielony i biały; linki strony `#ffff40` na czarnym. Nie używaj granatu ani czerwieni Programu KLUB.
-- Nie dokładaj drugiego paska LZS obok Facebooka i dostępności — na tamtej stronie znak LZS zszedł z tego rzędu.
+- Teksty wyłącznie z locale (`a11y.*`, etykiety social `footer.facebookLabel`, `footer.xLabel`, `footer.instagramLabel`, `footer.tiktokLabel`). Przycisk dostępności ma etykietę tylko dla czytnika.
+- Kolory z tokenów (`:root` i `theme.ts`): przycisk i tytuł `--color-accent` `#006D36`, kreska i hover `--color-forest` `#102C23`; Facebook `#1877F2` / `#0D65D9`; X `#000000` / `#171A18`; Instagram `#C13584` / `#A12C6E` (płaski kolor, nie gradient); TikTok `#111111` / `#000000`. W wysokim kontraście pasek zostaje zielony z białą ikoną. Bez granatu i czerwieni Programu KLUB. Bez logo LZS między kafelkami.

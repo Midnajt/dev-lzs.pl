@@ -1,6 +1,8 @@
 # Mapa URL: WordPress → hash SPA
 
-80 opublikowanych stron WP (`X-WP-Total: 80`, jedna strona wyników REST). Nowa SPA ma **7 widoków + 404**. Reszta nie ma hasha.
+Kanoniczne hashe, grupy menu i slugi do przekierowań 301 są w [`client/src/config/pages.ts`](../../client/src/config/pages.ts). Ten plik zostaje inwentarzem produkcji. Sitemap i `client/public/.htaccess` generują się z manifestu (także alias `index.php/…` i wpisy `/RRRR/MM/DD/slug/` → `#/aktualnosci/<slug>`). Trzy puste strony (`test-glownej`, `strona-w-przygotowaniu`, stub igrzysk 2022) idą 301 na `/#`, bez widoku.
+
+80 opublikowanych stron WP (`X-WP-Total: 80`, jedna strona wyników REST). Poza siedmioma widokami belki reszta ma zagnieżdżony hash i na razie szkielet tytułu.
 
 `.htaccess` nowej strony ([`client/public/.htaccess`](../../client/public/.htaccess)):
 

@@ -54,6 +54,6 @@ Każdy raport: `.cursor/reports/temat_YYYYMMDD.md`.
 
 # Ostatnie zadania
 
-Plan odświeżenia strony (12 etapów, notatki klienta i decyzje) jest w `.cursor/plans/odswiezenie-lzs-pl.plan.md`; kod jeszcze nie był zmieniany.
-Kluczowe decyzje: paleta z `LZS_DESIGN_SYSTEM.md`, `motion`, social w pionowym stosie po prawej, wszystkie 80 stron WP, PDF-y jako linki do `wp-content/uploads`.
-Realizację zaczynać od Etapu 1; zasoby z `client/assets/legacy/` nadal niepodpięte, FTP bez zmian.
+Etapy 1–6 są w kodzie: paleta i manifest stron, mega-menu, pasek dostępności ze stosem social, strona główna z animowanym Bento (`motion`) oraz `DocumentCenter` z 457 komunikatami i 410 regulaminami w `client/public/content/`.
+Kafel aktualności i podstrony redakcyjne czekają na etapy 8 i 10; najbliższy jest kalendarz z `content/kalendarz.json` (etap 7).
+FTP bez zmian. Raport: `.cursor/reports/etapy_4-6_20261208.md`; przy białej stronie w dev zrestartuj `npm run dev`.

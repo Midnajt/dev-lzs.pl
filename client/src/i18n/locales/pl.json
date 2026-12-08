@@ -10,22 +10,123 @@
     "regulations": "Regulaminy",
     "calendar": "Kalendarz",
     "galleries": "Galerie",
-    "contact": "Kontakt"
+    "contact": "Kontakt",
+    "about": "O nas",
+    "sport": "Sport i programy",
+    "regions": "Zrzeszenia",
+    "downloads": "Do pobrania"
+  },
+  "pages": {
+    "about": "O nas",
+    "who": "Kim jesteśmy",
+    "statute": "Statut",
+    "authorities": "Władze",
+    "history": "Historia",
+    "docs": "Dokumentacja KZ LZS",
+    "organs": "Działalność organów statutowych",
+    "contracts": "Wykaz umów zawartych przez KZ LZS",
+    "purchases": "Zakupy",
+    "activity": "Nasza działalność",
+    "activityShort": "Nasza działalność",
+    "massSport": "Sport powszechny",
+    "eliteSport": "Sport wyczynowy",
+    "ossm": "OSSM LZS",
+    "wlks": "Wiodące LKS",
+    "centralEvents": "Imprezy centralne",
+    "games": "Ogólnopolskie Igrzyska LZS",
+    "pkczeka": "Piłkarska Kadra Czeka",
+    "goldenTower": "Ogólnopolski Masowy Turniej Szachowy o „Złotą Wieżę”",
+    "bikeRace": "Wyścig Kolarski Przyjaźni Polsko-Ukraińskiej",
+    "youth": "Współzawodnictwo dzieci i młodzieży",
+    "olympiansPage": "Uczestnicy igrzysk",
+    "msit": "Konkursy MSiT i KZ LZS – historia",
+    "plebiscites": "Plebiscyty sportowe LZS",
+    "regions": "Wojewódzkie Zrzeszenia",
+    "dolnoslaskie": "Dolnośląskie",
+    "kujawskoPomorskie": "Kujawsko-pomorskie",
+    "lubelskie": "Lubelskie",
+    "lubuskie": "Lubuskie",
+    "lodzkie": "Łódzkie",
+    "malopolskie": "Małopolskie",
+    "mazowieckie": "Mazowieckie",
+    "opolskie": "Opolskie",
+    "podkarpackie": "Podkarpackie",
+    "podlaskie": "Podlaskie",
+    "pomorskie": "Pomorskie",
+    "slaskie": "Śląskie",
+    "swietokrzyskie": "Świętokrzyskie",
+    "warminskoMazurskie": "Warmińsko-mazurskie",
+    "wielkopolskie": "Wielkopolskie",
+    "zachodniopomorskie": "Zachodniopomorskie",
+    "downloads": "Do pobrania",
+    "forms": "Druki i logotypy do pobrania",
+    "brochures": "Broszury i ulotki",
+    "banners": "Banery",
+    "publications": "Wydawnictwa",
+    "books": "Książki",
+    "guides": "Poradniki",
+    "magazine": "Wiadomości Sportowe",
+    "partnerships": "Umowy partnerskie",
+    "insurance": "Ubezpieczenia członków Zrzeszenia LZS na 2026 rok",
+    "privacy": "Polityka prywatności",
+    "archive": "Archiwum",
+    "green": "Zielone Bractwo dla Niepodległej",
+    "years70": "70 lat – plansze i wystawy",
+    "years75boards": "75 lat plansze i wystawy LZS",
+    "years75story": "75 lat Ludowych Zespołów Sportowych – „Wasza historia – naszą historią”",
+    "pleb2018": "Plebiscyt na 10 najpopularniejszych sportowców i 5 trenerów LZS w 2018 roku",
+    "pleb2019": "Plebiscyt na 10 najpopularniejszych sportowców i 5 trenerów LZS w 2019 roku",
+    "congress": "XX Krajowy Zjazd Delegatów Zrzeszenia Ludowe Zespoły Sportowe",
+    "g2016": "Galerie 2016",
+    "g2017": "Galerie 2017",
+    "g2018": "Galerie 2018",
+    "g2019": "Galerie 2019",
+    "g2020": "Galerie 2020",
+    "g2021": "Galerie 2021",
+    "g2022": "Galerie 2022",
+    "g2023": "Galerie 2023",
+    "g2024": "Galerie 2024",
+    "g2025": "Galerie 2025",
+    "g2026": "Galerie 2026"
+  },
+  "partners": {
+    "label": "Partnerzy",
+    "link": "{{name}} (otwiera się w nowej karcie)",
+    "sportGov": "Ministerstwo Sportu i Turystyki",
+    "osrodek": "Ośrodek LZS",
+    "pzk": "PZK",
+    "pzla": "PZLA",
+    "pzz": "PZZ",
+    "v4sport": "V4Sport",
+    "pzn": "PZN",
+    "pzkol": "PZKol",
+    "pzpc": "PZPC",
+    "pzts": "PZTS",
+    "zos": "ZOS",
+    "zmw": "ZMW",
+    "keeza": "Keeza",
+    "pzl": "PZL",
+    "dsj": "Deutsche Sportjugend",
+    "pnwm": "PNWM",
+    "witosa": "Instytut Witosa",
+    "krus": "KRUS",
+    "programKlub": "Rządowy Program „Klub”"
   },
   "home": {
     "kicker": "Sport na wsi od {{year}}",
     "title": "{{name}}",
     "lead": "Związek stowarzyszeń kultury fizycznej: sport, rekreacja i turystyka dla mieszkańców wsi i małych miast. Pierwszy klub, {{firstClub}}, zarejestrowano {{firstClubRegisteredOn}} {{year}}.",
     "cta": "Kontakt",
+    "aboutTitle": "O nas",
     "factsLabel": "LZS w liczbach",
     "facts": {
-      "founded": {
-        "value": "{{year}}",
-        "label": "pierwszy LZS — {{firstClub}}"
+      "clubs": {
+        "value": "{{count}} tys.",
+        "label": "klubów w zrzeszeniu"
       },
-      "regions": {
+      "years": {
         "value": "{{count}}",
-        "label": "wojewódzkich zrzeszeń"
+        "label": "lat działalności"
       },
       "members": {
         "value": "{{count}} tys.",
@@ -34,17 +135,98 @@
       "olympians": {
         "value": "{{count}}+",
         "label": "olimpijczyków związanych z LZS"
+      },
+      "medals": {
+        "value": "—",
+        "label": "medale — liczba do uzupełnienia"
+      }
+    },
+    "newsTitle": "Najnowsze aktualności",
+    "newsEmpty": "Lista aktualności pojawi się w kolejnym etapie.",
+    "newsCta": "Przejdź do aktualności",
+    "quickTitle": "Na skróty",
+    "quick": {
+      "insurance": "Ubezpieczenie członków",
+      "forms": "Druki i logotypy",
+      "pnwm": "Informacje dla wnioskodawcy PNWM",
+      "children": "Standardy ochrony dzieci",
+      "organizer": "Organizator",
+      "newTab": "(otwiera się w nowej karcie)"
+    },
+    "tiles": {
+      "loadError": "Nie udało się wczytać tej listy.",
+      "a": {
+        "kicker": "Krajowe Zrzeszenie",
+        "title": "Poznaj LZS",
+        "lead": "Sport, rekreacja i turystyka dla wsi i małych miast.",
+        "imageAlt": "Zawody lekkoatletyczne podczas Igrzysk LZS w Spale, 2021"
+      },
+      "b": {
+        "kicker": "Program",
+        "title": "Rządowy Program „Klub”",
+        "lead": "Wsparcie klubów sportowych."
+      },
+      "c": {
+        "title": "Najbliższe imprezy",
+        "empty": "Kalendarz zawodów jest w przygotowaniu.",
+        "demo": "Terminy poniżej są przykładowe."
+      },
+      "d": {
+        "title": "Komunikaty",
+        "empty": "Brak komunikatów."
+      },
+      "e": {
+        "title": "16 Wojewódzkich Zrzeszeń",
+        "lead": "Partner statutowy w każdym województwie."
+      },
+      "f": {
+        "kicker": "Wyróżnione",
+        "title": "Aktualności",
+        "empty": "Wyróżniony tekst pojawi się po imporcie aktualności."
+      },
+      "g": {
+        "title": "Regulaminy i druki",
+        "empty": "Brak regulaminów."
       }
     }
   },
   "news": {
-    "title": "Aktualności"
+    "title": "Aktualności",
+    "articleTitle": "Aktualność"
   },
   "announcements": {
-    "title": "Komunikaty"
+    "title": "Komunikaty",
+    "lead": "Wyniki, komunikaty końcowe i organizacyjne. Plik otwiera się w nowej karcie."
   },
   "regulations": {
-    "title": "Regulaminy"
+    "title": "Regulaminy",
+    "lead": "Regulaminy imprez Krajowego Zrzeszenia LZS. Plik otwiera się w nowej karcie."
+  },
+  "documents": {
+    "searchLabel": "Szukaj",
+    "yearLabel": "Rok",
+    "kindLabel": "Typ",
+    "allYears": "Wszystkie lata",
+    "allKinds": "Wszystkie typy",
+    "loading": "Wczytywanie…",
+    "error": "Nie udało się wczytać listy.",
+    "retry": "Spróbuj ponownie",
+    "empty": "Brak dokumentów dla tego filtra.",
+    "emptySource": "Lista jest pusta.",
+    "count": "Znaleziono {{count}}",
+    "download": "Pobierz, otwiera się w nowej karcie",
+    "pagination": "Strony listy",
+    "prev": "Poprzednia",
+    "next": "Następna",
+    "page": "Strona {{page}} z {{pages}}",
+    "kinds": {
+      "wyniki": "Wyniki",
+      "komunikat-koncowy": "Komunikat końcowy",
+      "komunikat-organizacyjny": "Komunikat organizacyjny",
+      "regulamin": "Regulamin",
+      "wykaz": "Wykaz",
+      "inny": "Inne"
+    }
   },
   "calendar": {
     "title": "Kalendarz"
@@ -63,13 +245,38 @@
     "lead": "Ten adres nie prowadzi do żadnej podstrony.",
     "backHome": "Wróć na stronę główną"
   },
+  "a11y": {
+    "toolbar": "Pasek narzędzi dostępności",
+    "title": "Narzędzia dostępności",
+    "textSize": "Wielkość tekstu",
+    "look": "Wygląd strony",
+    "reading": "Czytanie",
+    "scale": "{{value}}%",
+    "open": "Otwórz pasek narzędzi",
+    "close": "Zamknij pasek narzędzi",
+    "increase": "Powiększ tekst",
+    "decrease": "Pomniejsz tekst",
+    "grayscale": "Odcienie szarości",
+    "contrast": "Wysoki kontrast",
+    "light": "Jasne tło",
+    "underline": "Podkreśl linki",
+    "readable": "Czytelna czcionka",
+    "reset": "Resetuj",
+    "social": "Media społecznościowe",
+    "socialOpen": "Rozwiń media społecznościowe",
+    "socialClose": "Zwiń media społecznościowe"
+  },
   "footer": {
     "helpline": "Infolinia",
     "hours": "Godziny: {{hours}}",
     "rights": "© {{year}} {{name}}",
     "credits": "Strona w trakcie przygotowania przez firmę",
     "addPattern": "AddPattern",
-    "addPatternLabel": "AddPattern — addpattern.pl (otwiera się w nowej karcie)"
+    "addPatternLabel": "AddPattern — addpattern.pl (otwiera się w nowej karcie)",
+    "facebookLabel": "Krajowe Zrzeszenie LZS na Facebooku",
+    "xLabel": "Krajowe Zrzeszenie LZS na X",
+    "instagramLabel": "Krajowe Zrzeszenie LZS na Instagramie",
+    "tiktokLabel": "Krajowe Zrzeszenie LZS na TikToku"
   },
   "meta": {
     "homeTitle": "{{name}}",
@@ -87,6 +294,10 @@
     "contactTitle": "Kontakt — {{name}}",
     "contactDesc": "Kontakt z Krajowym Zrzeszeniem LZS.",
     "notFoundTitle": "Nie znaleziono strony — {{name}}",
-    "notFoundDesc": "Podany adres nie istnieje."
+    "notFoundDesc": "Podany adres nie istnieje.",
+    "pageTitle": "{{title}} — {{name}}",
+    "pageDesc": "{{title}} — Krajowe Zrzeszenie LZS.",
+    "articleTitle": "Aktualność — {{name}}",
+    "articleDesc": "Aktualność Krajowego Zrzeszenia LZS."
   }
 }

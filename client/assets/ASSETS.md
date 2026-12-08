@@ -8,6 +8,7 @@ Favicony leżą w `client/public/` (stały URL, `%BASE_URL%` w `index.html`).
 | `logo-lzs.png` | `logos/logo-lzs.png` | Belka i strona główna (`assets.logo`) |
 | `logo-min.png` | `logos/logo-min.png` | Wersja do bundla, jeszcze niepodpięta |
 | `addpattern-logo.png` | `rzadowyprogramklub.pl/client/assets/addpattern-logo.png` | Pasek autorstwa w stopce (`assets.addPatternLogo`) |
+| `program-klub.png` | `rzadowyprogramklub.pl/client/assets/program-logo.png` | Pasek partnerów (`partnerLogos.programKlub`), link na rzadowyprogramklub.pl |
 
 Favicony (`favicon.ico`, `favicon-32.png`, `icon-192.png`, `apple-touch-icon.png`) są kopiami z `logos/`. Źródłem znaku do favicon jest `logos/logo-lzs-min.png`.
 
@@ -15,7 +16,7 @@ Favicony (`favicon.ico`, `favicon-32.png`, `icon-192.png`, `apple-touch-icon.png
 
 ## Ze starego lzs.pl (`client/assets/legacy/`)
 
-Pobrane 8.12.2026. Jeszcze niepodpięte w `assets.ts` ani w komponentach.
+Pobrane 8.12.2026. Partnerzy są w stopce (`partnerLogos`). `spala-2021-lekka.jpg` jest zdjęciem kafla „Poznaj LZS” na stronie głównej. Pozostałe kadry slajdera i banery nie są podpięte. Baner 80-lecia nie wchodzi na stronę.
 
 ### Slajder (`legacy/slider/`)
 

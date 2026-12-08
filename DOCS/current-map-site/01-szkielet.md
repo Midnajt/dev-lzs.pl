@@ -33,7 +33,7 @@ W HTML home jest **drugi** Facebook: `https://www.facebook.com/profile.php?id=61
 
 ## Pływające elementy (nie belka)
 
-- **Pojo Accessibility** — niebieski przycisk postaci z prawej. Na nowej stronie: własny pasek, zieleń `#417212` ([`DOCS/pasek-dostepnosci.md`](../pasek-dostepnosci.md)).
+- **Pojo Accessibility** — niebieski przycisk postaci z prawej. Na nowej stronie: własny pasek, zieleń `#006D36` ([`DOCS/pasek-dostepnosci.md`](../pasek-dostepnosci.md)).
 - **Moove GDPR Cookie Compliance** — panel ciasteczek RODO.
 - Contact Form 7 jest załadowany w CSS, na home nie ma widocznego formularza POST.
 

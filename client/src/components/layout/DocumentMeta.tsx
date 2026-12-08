@@ -1,9 +1,10 @@
 import { useEffect } from "react";
 import { useTranslation } from "react-i18next";
+import { findPage } from "@/config/pages";
 import { site } from "@/config/site";
 import { hashPath, type HashView, type ViewName } from "@/lib/hash-view";
 
-const META: Record<ViewName, { title: string; desc: string }> = {
+const META: Partial<Record<ViewName, { title: string; desc: string }>> = {
   home: { title: "meta.homeTitle", desc: "meta.homeDesc" },
   news: { title: "meta.newsTitle", desc: "meta.newsDesc" },
   announcements: { title: "meta.announcementsTitle", desc: "meta.announcementsDesc" },
@@ -26,7 +27,6 @@ function setMeta(name: string, content: string, attr: "name" | "property" = "nam
 
 export function DocumentMeta({ view }: { view: HashView }) {
   const { t } = useTranslation();
-  const keys = META[view.name];
   const vars = {
     name: site.name,
     year: site.foundedYear,
@@ -34,8 +34,27 @@ export function DocumentMeta({ view }: { view: HashView }) {
     members: site.membersApproxThousands,
     olympians: site.olympiansMin,
   };
-  const title = t(keys.title, vars);
-  const description = t(keys.desc, vars);
+
+  let title: string;
+  let description: string;
+  let noindex = false;
+
+  if (view.name === "article") {
+    title = t("meta.articleTitle", vars);
+    description = t("meta.articleDesc", vars);
+    noindex = true;
+  } else if (view.name === "page" || view.pageId?.includes("/")) {
+    const entry = view.pageId ? findPage(view.pageId) : undefined;
+    const heading = t(entry?.titleKey ?? "notFound.title");
+    title = t("meta.pageTitle", { ...vars, title: heading });
+    description = t("meta.pageDesc", { title: heading });
+  } else {
+    const keys = META[view.name] ?? META.notFound!;
+    title = t(keys.title, vars);
+    description = t(keys.desc, vars);
+    noindex = view.name === "notFound";
+  }
+
   const url = `${site.url.replace(/\/$/, "")}${hashPath(view)}`;
 
   useEffect(() => {
@@ -48,7 +67,7 @@ export function DocumentMeta({ view }: { view: HashView }) {
     setMeta("twitter:description", description);
 
     let canonical = document.head.querySelector('link[rel="canonical"]');
-    if (view.name === "notFound") {
+    if (noindex) {
       canonical?.remove();
       setMeta("robots", "noindex,follow");
     } else {
@@ -60,7 +79,7 @@ export function DocumentMeta({ view }: { view: HashView }) {
       canonical.setAttribute("href", url);
       document.head.querySelector('meta[name="robots"]')?.remove();
     }
-  }, [title, description, url, view.name]);
+  }, [title, description, url, noindex]);
 
   return null;
 }

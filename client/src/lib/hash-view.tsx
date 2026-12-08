@@ -7,72 +7,95 @@ import {
   useState,
   type ReactNode,
 } from "react";
+import { findPage, type CoreView } from "@/config/pages";
 
-// New view: extend ViewName, add a case in parseHash and viewHref,
-// a branch in App.tsx, meta keys in DocumentMeta and pl.json,
-// and the hash in HASH_PAGES (vite.config.ts).
-export type ViewName =
-  | "home"
-  | "news"
-  | "announcements"
-  | "regulations"
-  | "calendar"
-  | "galleries"
-  | "contact"
-  | "notFound";
+export type ViewName = CoreView | "page" | "article" | "notFound";
 
 export type HashView = {
   name: ViewName;
-  /** In-page target, the segment after a known view. */
+  /** Manifest id, for example `o-nas/statut` or `aktualnosci`. */
+  pageId?: string;
+  /** Child segment: article slug or gallery year. */
+  slug?: string;
+  /** In-page target, when a view scrolls to an element id. */
   anchor?: string;
+  /** Raw query without `?`, for example `q=spala`. */
+  search?: string;
 };
 
+function childSlug(id: string) {
+  const slash = id.indexOf("/");
+  return slash === -1 ? undefined : id.slice(slash + 1);
+}
+
+export function splitHash(raw: string): { path: string; search: string } {
+  const withoutHash = raw.replace(/^#/, "");
+  const queryAt = withoutHash.indexOf("?");
+  const pathPart = queryAt === -1 ? withoutHash : withoutHash.slice(0, queryAt);
+  const search = queryAt === -1 ? "" : withoutHash.slice(queryAt + 1);
+  const path = pathPart.replace(/^\//, "").replace(/\/$/, "");
+  return { path, search };
+}
+
 export function parseHash(raw: string): HashView {
-  const trimmed = raw.replace(/^#/, "").replace(/^\//, "").replace(/\/$/, "");
-  if (!trimmed) return { name: "home" };
+  const { path, search } = splitHash(raw);
+  const searchField = search ? { search } : {};
+  if (!path) return { name: "home", pageId: "", ...searchField };
+  if (path === "404") return { name: "notFound" };
 
-  const [head, ...rest] = trimmed.split("/");
-  if (!head || rest.length > 0) return { name: "notFound" };
-
-  switch (head) {
-    case "aktualnosci":
-      return { name: "news" };
-    case "komunikaty":
-      return { name: "announcements" };
-    case "regulaminy":
-      return { name: "regulations" };
-    case "kalendarz":
-      return { name: "calendar" };
-    case "galerie":
-      return { name: "galleries" };
-    case "kontakt":
-      return { name: "contact" };
-    case "404":
-      return { name: "notFound" };
-    default:
-      return { name: "notFound" };
+  const entry = findPage(path);
+  if (entry?.core) {
+    return { name: entry.core, pageId: entry.id, slug: childSlug(entry.id), ...searchField };
   }
+  if (entry) return { name: "page", pageId: entry.id, ...searchField };
+
+  const [head, ...rest] = path.split("/");
+  if (head === "aktualnosci" && rest.length === 1 && rest[0]) {
+    return { name: "article", pageId: "aktualnosci", slug: rest[0], ...searchField };
+  }
+  return { name: "notFound" };
+}
+
+function withSearch(href: string, search?: string) {
+  if (!search) return href;
+  return `${href}?${search}`;
 }
 
 export function viewHref(view: HashView): string {
+  let href = "#";
   switch (view.name) {
     case "home":
-      return "#";
+      href = "#";
+      break;
     case "news":
-      return "#/aktualnosci";
+      href = "#/aktualnosci";
+      break;
+    case "article":
+      href = `#/aktualnosci/${view.slug ?? ""}`;
+      break;
     case "announcements":
-      return "#/komunikaty";
+      href = "#/komunikaty";
+      break;
     case "regulations":
-      return "#/regulaminy";
+      href = "#/regulaminy";
+      break;
     case "calendar":
-      return "#/kalendarz";
+      href = "#/kalendarz";
+      break;
     case "galleries":
-      return "#/galerie";
+      href = view.slug ? `#/galerie/${view.slug}` : "#/galerie";
+      break;
     case "contact":
-      return "#/kontakt";
+      href = "#/kontakt";
+      break;
+    case "page":
+      href = view.pageId ? `#/${view.pageId}` : "#/404";
+      break;
     case "notFound":
-      return "#/404";
+      href = "#/404";
+      break;
   }
+  return withSearch(href, view.search);
 }
 
 export function hashPath(view: HashView): string {
@@ -81,7 +104,8 @@ export function hashPath(view: HashView): string {
 }
 
 export function normalizeHash(raw: string): string {
-  return raw.replace(/^#/, "").replace(/^\//, "").replace(/\/$/, "");
+  const { path, search } = splitHash(raw);
+  return search ? `${path}?${search}` : path;
 }
 
 type HashViewContextValue = {
@@ -94,7 +118,7 @@ const HashViewContext = createContext<HashViewContextValue | null>(null);
 
 export function HashViewProvider({ children }: { children: ReactNode }) {
   const [view, setView] = useState<HashView>(() =>
-    typeof window === "undefined" ? { name: "home" } : parseHash(window.location.hash),
+    typeof window === "undefined" ? { name: "home", pageId: "" } : parseHash(window.location.hash),
   );
   const [scrollTick, setScrollTick] = useState(0);
 
@@ -113,7 +137,7 @@ export function HashViewProvider({ children }: { children: ReactNode }) {
       if (window.location.hash) {
         window.location.hash = "";
       } else {
-        setView({ name: "home" });
+        setView({ name: "home", pageId: "" });
         setScrollTick((n) => n + 1);
       }
       return;

@@ -1,5 +1,13 @@
-import { StubPage } from "@/components/pages/StubPage";
+import { DocumentCenter } from "@/components/documents/DocumentCenter";
 
 export function AnnouncementsPage() {
-  return <StubPage titleKey="announcements.title" />;
+  return (
+    <DocumentCenter
+      titleKey="announcements.title"
+      leadKey="announcements.lead"
+      file="content/komunikaty.json"
+      viewName="announcements"
+      pageId="komunikaty"
+    />
+  );
 }

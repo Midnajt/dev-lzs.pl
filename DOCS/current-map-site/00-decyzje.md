@@ -56,11 +56,11 @@ Kolumna **Decyzja** jest pusta — do Twoich notatek.
 | Social Facebook (drugi profil) | [profile.php?id=61586562795208](https://www.facebook.com/profile.php?id=61586562795208) | [01](01-szkielet.md) | — |  | W HTML home; nie w belce |
 | Social Instagram | [instagram.com/ludowe_zespoly_sportowe](https://www.instagram.com/ludowe_zespoly_sportowe/) | [01](01-szkielet.md), [03](03-fakty.md) | Z belki |  | |
 | Social TikTok | [tiktok.com/@lzs_pl](https://www.tiktok.com/@lzs_pl) | [01](01-szkielet.md), [03](03-fakty.md) | Z belki |  | |
-| Pasek dostępności Pojo | wtyczka na każdej stronie | [01](01-szkielet.md), [`pasek-dostepnosci.md`](../pasek-dostepnosci.md) | Nowa strona: własny pasek zielony `#417212`, nie niebieski Pojo |  | Zachowanie z rzadowyprogramklub.pl |
+| Pasek dostępności Pojo | wtyczka na każdej stronie | [01](01-szkielet.md), [`pasek-dostepnosci.md`](../pasek-dostepnosci.md) | Nowa strona: własny pasek zielony `#006D36`, nie niebieski Pojo |  | Zachowanie z rzadowyprogramklub.pl |
 | Baner RODO / ciasteczka | Moove GDPR | [01](01-szkielet.md) | Analityki nie dodawać bez wymagania |  | |
 | Stopka (copyright, social, 3 CTA) | `#footer-outer` | [01](01-szkielet.md), [02](02-strona-glowna.md) | Czarna stopka, zieleń brandu |  | CTA: Imprezy Centralne, Wojewódzkie Zrzeszenia, Do Pobrania |
 | Hero / slider Nectar | `/` | [02](02-strona-glowna.md) | Nie kopiować czarnego pełnoekranowego hero |  | Odświeżyć układ |
-| CTA Organizator | [wnioski.rzadowyprogramklub.pl](https://wnioski.rzadowyprogramklub.pl/) | [02](02-strona-glowna.md) | Link zewnętrzny, nie treść lzs.pl |  | Przycisk zielony `#417212` |
+| CTA Organizator | [wnioski.rzadowyprogramklub.pl](https://wnioski.rzadowyprogramklub.pl/) | [02](02-strona-glowna.md) | Link zewnętrzny, nie treść lzs.pl |  | Przycisk zielony `#006D36` |
 | CTA Program „Klub” 2026 | [rzadowyprogramklub.pl](https://rzadowyprogramklub.pl/) | [02](02-strona-glowna.md) | Link zewnętrzny, nie mieszać z lzs.pl |  | |
 | Pas „7 751 objętych dofinansowaniem” | `/` | [02](02-strona-glowna.md) | Jest na home produkcji |  | Liczba zmienna — nie twardo kodować na zawsze |
 | Infolinia 667 099 565 (10:00–15:00) | `/` i `site.ts` | [02](02-strona-glowna.md), [03](03-fakty.md) | Już w `site.ts` |  | Ten sam numer co Program KLUB |
