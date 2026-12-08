@@ -1,4 +1,4 @@
-import { useEffect, useRef } from "react";
+import { lazy, Suspense, useEffect, useRef } from "react";
 import { useTranslation } from "react-i18next";
 import { MotionConfig } from "motion/react";
 import { AccessibilityToolbar } from "@/components/layout/AccessibilityToolbar";
@@ -6,7 +6,6 @@ import { DocumentMeta } from "@/components/layout/DocumentMeta";
 import { Footer } from "@/components/layout/Footer";
 import { Navbar } from "@/components/layout/Navbar";
 import { AnnouncementsPage } from "@/components/pages/AnnouncementsPage";
-import { CalendarPage } from "@/components/pages/CalendarPage";
 import { ContactPage } from "@/components/pages/ContactPage";
 import { GalleriesPage } from "@/components/pages/GalleriesPage";
 import { HomePage } from "@/components/pages/HomePage";
@@ -18,6 +17,22 @@ import { SectionTransition } from "@/components/motion/SectionTransition";
 import { findPage } from "@/config/pages";
 import { useHashView } from "@/lib/hash-view";
 import { sectionKeyOf } from "@/lib/section-key";
+
+const loadArticle = () => import("@/components/pages/ArticlePage");
+const loadCalendar = () => import("@/components/pages/CalendarPage");
+const ArticlePage = lazy(() => loadArticle().then((module) => ({ default: module.ArticlePage })));
+const CalendarPage = lazy(() => loadCalendar().then((module) => ({ default: module.CalendarPage })));
+
+function LoadingView() {
+  const { t } = useTranslation();
+  return (
+    <main id="main" tabIndex={-1} className="page">
+      <div className="container">
+        <p aria-live="polite">{t("documents.loading")}</p>
+      </div>
+    </main>
+  );
+}
 
 function scrollToHashTarget(anchor: string | undefined) {
   const behavior: ScrollBehavior = window.matchMedia("(prefers-reduced-motion: reduce)").matches
@@ -53,7 +68,7 @@ function CurrentView() {
       return <StubPage titleKey={entry?.titleKey ?? "notFound.title"} />;
     }
     case "article":
-      return <StubPage titleKey="news.articleTitle" />;
+      return <ArticlePage />;
     case "notFound":
       return <NotFoundPage />;
   }
@@ -65,6 +80,19 @@ export default function App() {
   const { t } = useTranslation();
   const skipFocus = useRef(true);
   const sectionRef = useRef(sectionKeyOf(view));
+
+  useEffect(() => {
+    const preload = () => {
+      void loadArticle();
+      void loadCalendar();
+    };
+    if (typeof window.requestIdleCallback === "function") {
+      const handle = window.requestIdleCallback(preload, { timeout: 4000 });
+      return () => window.cancelIdleCallback(handle);
+    }
+    const handle = setTimeout(preload, 2000);
+    return () => clearTimeout(handle);
+  }, []);
 
   useEffect(() => {
     const section = sectionKeyOf({ name, pageId });
@@ -102,7 +130,9 @@ export default function App() {
         <Navbar />
       </div>
       <SectionTransition sectionKey={sectionKeyOf(view)}>
-        <CurrentView />
+        <Suspense fallback={<LoadingView />}>
+          <CurrentView />
+        </Suspense>
       </SectionTransition>
       <Footer />
       <AccessibilityToolbar />

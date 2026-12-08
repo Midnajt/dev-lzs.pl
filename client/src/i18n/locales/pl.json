@@ -142,7 +142,7 @@
       }
     },
     "newsTitle": "Najnowsze aktualności",
-    "newsEmpty": "Lista aktualności pojawi się w kolejnym etapie.",
+    "newsEmpty": "Brak aktualności do wyświetlenia.",
     "newsCta": "Przejdź do aktualności",
     "quickTitle": "Na skróty",
     "quick": {
@@ -182,7 +182,7 @@
       "f": {
         "kicker": "Wyróżnione",
         "title": "Aktualności",
-        "empty": "Wyróżniony tekst pojawi się po imporcie aktualności."
+        "empty": "Najnowsze wpisy znajdziesz w aktualnościach."
       },
       "g": {
         "title": "Regulaminy i druki",
@@ -192,7 +192,27 @@
   },
   "news": {
     "title": "Aktualności",
-    "articleTitle": "Aktualność"
+    "lead": "Wiadomości z imprez, programów i życia klubów Zrzeszenia.",
+    "articleTitle": "Aktualność",
+    "monthLabel": "Miesiąc",
+    "allMonths": "Wszystkie miesiące",
+    "count_one": "Znaleziono {{count}} wpis",
+    "count_few": "Znaleziono {{count}} wpisy",
+    "count_many": "Znaleziono {{count}} wpisów",
+    "count_other": "Znaleziono {{count}} wpisów",
+    "empty": "Brak wpisów dla tego filtra.",
+    "emptySource": "Lista aktualności jest pusta.",
+    "error": "Nie udało się wczytać aktualności.",
+    "articleError": "Nie udało się wczytać treści wpisu.",
+    "archiveNote": "Na stronie są wpisy od {{since}} roku. Starsze teksty znajdziesz w archiwum internetowym.",
+    "archiveLink": "Archiwum starszych wpisów",
+    "back": "← Wszystkie aktualności",
+    "pagerLabel": "Sąsiednie wpisy",
+    "older": "Starszy wpis",
+    "newer": "Nowszy wpis",
+    "missingTitle": "Tego wpisu nie ma na nowej stronie",
+    "missingLead": "Przenieśliśmy aktualności od {{since}} roku. Ten tekst jest starszy albo jego adres się zmienił.",
+    "missingList": "Przejdź do aktualności"
   },
   "announcements": {
     "title": "Komunikaty",
@@ -229,7 +249,50 @@
     }
   },
   "calendar": {
-    "title": "Kalendarz"
+    "title": "Kalendarz",
+    "lead": "Imprezy mistrzowskie, masowe i turystyczne Krajowego Zrzeszenia LZS. Każdą imprezę możesz dodać do swojego kalendarza.",
+    "demoTitle": "Dane przykładowe.",
+    "demo": "Terminy na tej stronie są poglądowe i zostaną zastąpione kalendarzem od Zrzeszenia.",
+    "viewLabel": "Sposób wyświetlania",
+    "viewList": "Lista",
+    "viewMonth": "Miesiąc",
+    "disciplineLabel": "Dyscyplina",
+    "allDisciplines": "Wszystkie dyscypliny",
+    "kindLabel": "Typ imprezy",
+    "allKinds": "Wszystkie typy",
+    "kinds": {
+      "mistrzowska": "Mistrzowska",
+      "masowa": "Masowa",
+      "turystyczna": "Turystyczna",
+      "inna": "Inna"
+    },
+    "dateLabel": "Termin",
+    "placeLabel": "Miejsce",
+    "attachments": "Załączniki",
+    "newTab": "(otwiera się w nowej karcie)",
+    "addToCalendar": "Dodaj do kalendarza",
+    "count_one": "{{count}} nadchodząca impreza",
+    "count_few": "{{count}} nadchodzące imprezy",
+    "count_many": "{{count}} nadchodzących imprez",
+    "count_other": "{{count}} nadchodzących imprez",
+    "empty": "Brak nadchodzących imprez dla tego filtra.",
+    "missing": "Kalendarz zawodów jest w przygotowaniu.",
+    "error": "Nie udało się wczytać kalendarza.",
+    "prevMonth": "Poprzedni miesiąc",
+    "nextMonth": "Następny miesiąc",
+    "keyboardHint": "Strzałki zmieniają dzień, Home i End — początek i koniec tygodnia, Page Up i Page Down — miesiąc.",
+    "dayLabel_one": "{{date}}, {{count}} impreza",
+    "dayLabel_few": "{{date}}, {{count}} imprezy",
+    "dayLabel_many": "{{date}}, {{count}} imprez",
+    "dayLabel_other": "{{date}}, {{count}} imprez",
+    "more_one": "+{{count}} więcej",
+    "more_few": "+{{count}} więcej",
+    "more_many": "+{{count}} więcej",
+    "more_other": "+{{count}} więcej",
+    "dayTitle": "Imprezy: {{date}}",
+    "dayEmpty": "Tego dnia nie ma imprez.",
+    "monthListTitle": "Wszystkie imprezy — {{month}}",
+    "monthEmpty": "W tym miesiącu nie ma imprez dla wybranych filtrów."
   },
   "galleries": {
     "title": "Galerie"
@@ -298,6 +361,7 @@
     "pageTitle": "{{title}} — {{name}}",
     "pageDesc": "{{title}} — Krajowe Zrzeszenie LZS.",
     "articleTitle": "Aktualność — {{name}}",
+    "articleNamed": "{{title}} — {{name}}",
     "articleDesc": "Aktualność Krajowego Zrzeszenia LZS."
   }
 }

@@ -3,6 +3,7 @@ import { useTranslation } from "react-i18next";
 import { findPage } from "@/config/pages";
 import { site } from "@/config/site";
 import { hashPath, type HashView, type ViewName } from "@/lib/hash-view";
+import { usePageMeta } from "@/lib/page-meta";
 
 const META: Partial<Record<ViewName, { title: string; desc: string }>> = {
   home: { title: "meta.homeTitle", desc: "meta.homeDesc" },
@@ -25,8 +26,14 @@ function setMeta(name: string, content: string, attr: "name" | "property" = "nam
   el.setAttribute("content", content);
 }
 
+const DEFAULT_OG_IMAGE =
+  typeof document === "undefined"
+    ? ""
+    : (document.head.querySelector('meta[property="og:image"]')?.getAttribute("content") ?? "");
+
 export function DocumentMeta({ view }: { view: HashView }) {
   const { t } = useTranslation();
+  const pageMeta = usePageMeta();
   const vars = {
     name: site.name,
     year: site.foundedYear,
@@ -39,10 +46,14 @@ export function DocumentMeta({ view }: { view: HashView }) {
   let description: string;
   let noindex = false;
 
+  let image = DEFAULT_OG_IMAGE;
+
   if (view.name === "article") {
-    title = t("meta.articleTitle", vars);
-    description = t("meta.articleDesc", vars);
-    noindex = true;
+    const loaded = pageMeta?.key === `article:${view.slug}` ? pageMeta : null;
+    title = loaded?.title ?? t("meta.articleTitle", vars);
+    description = loaded?.description ?? t("meta.articleDesc", vars);
+    image = loaded?.image ?? DEFAULT_OG_IMAGE;
+    noindex = loaded ? Boolean(loaded.noindex) : false;
   } else if (view.name === "page" || view.pageId?.includes("/")) {
     const entry = view.pageId ? findPage(view.pageId) : undefined;
     const heading = t(entry?.titleKey ?? "notFound.title");
@@ -65,6 +76,10 @@ export function DocumentMeta({ view }: { view: HashView }) {
     setMeta("og:url", url, "property");
     setMeta("twitter:title", title);
     setMeta("twitter:description", description);
+    if (image) {
+      setMeta("og:image", image, "property");
+      setMeta("twitter:image", image);
+    }
 
     let canonical = document.head.querySelector('link[rel="canonical"]');
     if (noindex) {
@@ -79,7 +94,7 @@ export function DocumentMeta({ view }: { view: HashView }) {
       canonical.setAttribute("href", url);
       document.head.querySelector('meta[name="robots"]')?.remove();
     }
-  }, [title, description, url, noindex]);
+  }, [title, description, url, noindex, image]);
 
   return null;
 }

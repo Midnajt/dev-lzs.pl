@@ -388,6 +388,24 @@ body.nav-open {
   color: var(--color-white);
 }
 
+button.btn {
+  border: 0;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn.btn--ghost {
+  background: transparent;
+  color: var(--color-accent);
+  box-shadow: inset 0 0 0 2px var(--color-accent);
+}
+
+.btn.btn--ghost:hover {
+  background: var(--color-accent);
+  color: var(--color-white);
+}
+
 .site-footer {
   background: var(--color-footer);
   color: var(--color-white);

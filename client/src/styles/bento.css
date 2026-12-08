@@ -97,6 +97,17 @@
   font-size: 0.92rem;
 }
 
+.bento-tile__list--dated li {
+  display: grid;
+  gap: 0.1rem;
+  line-height: 1.35;
+}
+
+.bento-tile__date {
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
 .bento-tile__list a {
   display: inline-flex;
   align-items: center;

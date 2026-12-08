@@ -22,10 +22,10 @@ todos:
     status: completed
   - id: e7-calendar
     content: "Etap 7: format kalendarz.json, widok miesiąca i lista, filtry, eksport .ics, dane demo oznaczone flagą"
-    status: pending
+    status: completed
   - id: e8-news
     content: "Etap 8: import wpisów 2025–2026 przez WP REST, lista aktualności i widok artykułu z DOMPurify"
-    status: pending
+    status: completed
   - id: e9-galleries
     content: "Etap 9: albumy 2016–2026 w JSON, dostępny lightbox"
     status: pending

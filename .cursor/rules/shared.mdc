@@ -54,6 +54,6 @@ Każdy raport: `.cursor/reports/temat_YYYYMMDD.md`.
 
 # Ostatnie zadania
 
-Etapy 1–6 są w kodzie: paleta i manifest stron, mega-menu, pasek dostępności ze stosem social, strona główna z animowanym Bento (`motion`) oraz `DocumentCenter` z 457 komunikatami i 410 regulaminami w `client/public/content/`.
-Kafel aktualności i podstrony redakcyjne czekają na etapy 8 i 10; najbliższy jest kalendarz z `content/kalendarz.json` (etap 7).
-FTP bez zmian. Raport: `.cursor/reports/etapy_4-6_20261208.md`; przy białej stronie w dev zrestartuj `npm run dev`.
+Etapy 1–8 są w kodzie: oprócz palety, mega-menu, paska dostępności, Bento i `DocumentCenter` działa kalendarz (`content/kalendarz.json` z flagą `demo`, lista, siatka miesiąca z klawiaturą, eksport `.ics`) i aktualności 2025–2026 (554 wpisy z `npm run import:news` w `content/news/index.json` i plikach miesięcznych, artykuł czyszczony DOMPurify).
+Następny jest etap 9 (galerie), potem 10 (podstrony `ContentPage`); klient musi dostarczyć prawdziwy kalendarz i liczbę medali, a zakres starszych wpisów można poszerzyć zmianą `after` w `scripts/import/news.mjs`.
+FTP bez zmian. Raport: `.cursor/reports/etapy_7-8_20261208.md`; przy białej stronie w dev zrestartuj `npm run dev`.

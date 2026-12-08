@@ -1,17 +1,21 @@
 import { useTranslation } from "react-i18next";
 import { HashLink } from "@/components/layout/HashLink";
 import { PartnerStrip } from "@/components/layout/PartnerStrip";
+import { NewsCard } from "@/components/news/NewsCard";
 import { BentoTile } from "@/components/motion/BentoTile";
 import { MotionGrid, type MotionTile } from "@/components/motion/MotionGrid";
 import { assets } from "@/config/assets";
 import { links } from "@/config/links";
 import { pageHashById, pagesInGroup } from "@/config/pages";
 import { site, yearsActive } from "@/config/site";
+import { formatEventRange, upcomingEvents } from "@/lib/calendar";
 import type { Event } from "@/lib/content";
-import { type DocumentFile } from "@/lib/documents";
+import { formatIsoDate, type DocumentFile } from "@/lib/documents";
 import { viewHref } from "@/lib/hash-view";
-import { useContent } from "@/lib/use-content";
+import { NEWS_INDEX, type NewsIndexFile } from "@/lib/news";
+import { useContent, type ContentState } from "@/lib/use-content";
 import "@/styles/bento.css";
+import "@/styles/news.css";
 
 const FACTS = [
   { id: "clubs", vars: { count: site.clubsApproxThousands } },
@@ -27,13 +31,6 @@ function seenHomeBento() {
   } catch {
     return false;
   }
-}
-
-function todayIso() {
-  const now = new Date();
-  const month = String(now.getMonth() + 1).padStart(2, "0");
-  const day = String(now.getDate()).padStart(2, "0");
-  return `${now.getFullYear()}-${month}-${day}`;
 }
 
 function DocumentPeek({ file, emptyKey }: { file: string; emptyKey: string }) {
@@ -64,27 +61,73 @@ function CalendarPeek() {
   const missing = content.status === "error" && content.error.status === 404;
   if (content.status === "error" && !missing) return <p>{t("home.tiles.loadError")}</p>;
   const events = content.status === "ready" ? (content.data.events ?? []) : [];
-  const today = todayIso();
-  const upcoming = events
-    .filter((event) => (event.endDate ?? event.startDate) >= today)
-    .sort((a, b) => a.startDate.localeCompare(b.startDate))
-    .slice(0, 3);
+  const upcoming = upcomingEvents(events).slice(0, 3);
   const demo = content.status === "ready" && (content.data.demo || events.some((event) => event.demo));
   if (missing || upcoming.length === 0) return <p>{t("home.tiles.c.empty")}</p>;
   return (
     <>
       {demo ? <p>{t("home.tiles.c.demo")}</p> : null}
-      <ul className="bento-tile__list">
+      <ul className="bento-tile__list bento-tile__list--dated">
         {upcoming.map((event) => (
-          <li key={event.id}>{event.title}</li>
+          <li key={event.id}>
+            <span className="bento-tile__date">{formatEventRange(event)}</span>
+            {event.title}
+          </li>
         ))}
       </ul>
     </>
   );
 }
 
+function FeaturedNews({ news }: { news: ContentState<NewsIndexFile> }) {
+  const { t } = useTranslation();
+  const latest = news.status === "ready" ? news.data.articles[0] : undefined;
+  if (!latest) {
+    return (
+      <BentoTile tone="sage" href={viewHref({ name: "news" })}>
+        <span className="bento-tile__kicker">{t("home.tiles.f.kicker")}</span>
+        <h2>{t("home.tiles.f.title")}</h2>
+        <p>{news.status === "loading" ? t("documents.loading") : t("home.tiles.f.empty")}</p>
+      </BentoTile>
+    );
+  }
+  return (
+    <BentoTile
+      tone="forest"
+      href={viewHref({ name: "article", pageId: "aktualnosci", slug: latest.slug })}
+      className={latest.thumb ? "bento-tile--photo" : undefined}
+    >
+      {latest.thumb ? <img src={latest.thumb} alt="" /> : null}
+      <span className="bento-tile__scrim">
+        <span className="bento-tile__kicker">
+          {t("home.tiles.f.kicker")} · {formatIsoDate(latest.date)}
+        </span>
+        <h2>{latest.title}</h2>
+      </span>
+    </BentoTile>
+  );
+}
+
+function LatestNews({ news }: { news: ContentState<NewsIndexFile> }) {
+  const { t } = useTranslation();
+  if (news.status === "loading") return <p>{t("documents.loading")}</p>;
+  if (news.status === "error") return <p>{t("home.tiles.loadError")}</p>;
+  const items = news.data.articles.slice(1, 4);
+  if (items.length === 0) return <p>{t("home.newsEmpty")}</p>;
+  return (
+    <ul className="news-grid">
+      {items.map((item) => (
+        <li key={item.id}>
+          <NewsCard item={item} headingLevel={3} />
+        </li>
+      ))}
+    </ul>
+  );
+}
+
 export function HomePage() {
   const { t } = useTranslation();
+  const news = useContent<NewsIndexFile>(NEWS_INDEX);
   const regions = pagesInGroup("regions").filter((entry) => entry.id.includes("/"));
   const tiles: MotionTile[] = [
     {
@@ -159,13 +202,7 @@ export function HomePage() {
     {
       id: "aktualnosc",
       className: "tile--wide",
-      content: (
-        <BentoTile tone="sage" href={viewHref({ name: "news" })}>
-          <span className="bento-tile__kicker">{t("home.tiles.f.kicker")}</span>
-          <h2>{t("home.tiles.f.title")}</h2>
-          <p>{t("home.tiles.f.empty")}</p>
-        </BentoTile>
-      ),
+      content: <FeaturedNews news={news} />,
     },
     {
       id: "regulaminy",
@@ -208,7 +245,7 @@ export function HomePage() {
 
         <section className="home-block" aria-labelledby="home-news">
           <h2 id="home-news">{t("home.newsTitle")}</h2>
-          <p>{t("home.newsEmpty")}</p>
+          <LatestNews news={news} />
           <p className="page__actions">
             <HashLink className="btn" to={viewHref({ name: "news" })}>
               {t("home.newsCta")}

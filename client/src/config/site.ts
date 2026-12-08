@@ -24,6 +24,8 @@ export const site = {
   instagram: "https://www.instagram.com/ludowe_zespoly_sportowe/",
   tiktok: "https://www.tiktok.com/@lzs_pl",
   programKlub: "https://rzadowyprogramklub.pl/",
+  /** Kopia listy wpisów WordPressa; po wdrożeniu SPA stare adresy lzs.pl przekierowują do aplikacji. */
+  newsArchive: "https://web.archive.org/web/2026/https://lzs.pl/aktualnosci/",
 } as const;
 
 /** Pełne lata od roku założenia. W 2026 zwraca 80. */
