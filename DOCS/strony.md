@@ -2,6 +2,8 @@
 
 Źródło: belka i strona główna żywej [https://lzs.pl/](https://lzs.pl/) (7 grudnia 2026). To inwentaryzacja do odświeżenia, nie treść 1:1 do wklejenia.
 
+Pełna mapa **obecnej** WordPressowej produkcji (80 stron, fakty, PDF-y, 16 WZ) i tabela decyzji „przenieść / zostawić”: [`current-map-site/00-decyzje.md`](current-map-site/00-decyzje.md). Ten plik zostaje mapą **nowej** SPA.
+
 ## Menu główne (kolejność z belki)
 
 | Etykieta | Hash startowy | Uwagi |

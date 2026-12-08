@@ -61,7 +61,8 @@ Podgląd na GitHub Pages buduje się z `main` przez [`.github/workflows/deploy-p
 | Ścieżka | Po co |
 | --- | --- |
 | [DOCS/kolory.md](DOCS/kolory.md) | Paleta zmierzona na żywej lzs.pl |
-| [DOCS/strony.md](DOCS/strony.md) | Mapa menu i bloków strony głównej |
+| [DOCS/strony.md](DOCS/strony.md) | Mapa menu i bloków **nowej** strony |
+| [DOCS/current-map-site/00-decyzje.md](DOCS/current-map-site/00-decyzje.md) | Mapa treści **obecnej** lzs.pl (WordPress) — co przenieść, co zostawić |
 | [DOCS/pasek-dostepnosci.md](DOCS/pasek-dostepnosci.md) | Pływający pasek dostępności i Facebook |
 | [logos/](logos/) | Znak LZS i favicony |
 | [podglad-kolorow.html](podglad-kolorow.html) | Statyczne próbki hex |
