@@ -6,17 +6,18 @@
     <title>Podgląd palety lzs.pl</title>
     <style>
       :root {
-        --accent: #417212;
-        --accent-dark: #2e5410;
-        --accent-soft: #26a82d;
-        --page: #ffffff;
-        --text: #444444;
-        --muted: #676767;
-        --nav: #555555;
-        --footer: #000000;
+        --accent: #006d36;
+        --accent-dark: #102c23;
+        --accent-soft: #008b45;
+        --page: #f3f5f1;
+        --text: #171a18;
+        --muted: #52655a;
+        --nav: #52655a;
+        --footer: #20332a;
         --facebook: #1877f2;
-        --surface: #f4f6f1;
-        --border: rgba(65, 114, 18, 0.18);
+        --surface: #ffffff;
+        --border: #dce5d8;
+        --lime: #c5f34d;
         --font: "Segoe UI", system-ui, sans-serif;
       }
       * { box-sizing: border-box; }
@@ -39,7 +40,7 @@
         border: 1px solid var(--border);
         border-radius: 0.75rem;
         overflow: hidden;
-        background: var(--page);
+        background: var(--surface);
       }
       .chip { height: 5.5rem; }
       .meta { padding: 0.75rem 0.85rem 1rem; }
@@ -51,7 +52,7 @@
         justify-content: space-between;
         gap: 1rem;
         padding: 0.85rem 1.25rem;
-        background: var(--page);
+        background: var(--surface);
         border: 1px solid var(--border);
         border-radius: 0.75rem;
         margin: 2rem 0 1rem;
@@ -83,7 +84,7 @@
     <main>
       <h1>Paleta nowej lzs.pl</h1>
       <p class="lead">
-        Próbki ze zmierzonych kolorów produkcji (akcent #417212). Otwórz ten plik w przeglądarce.
+        Tokeny z design systemu. Mały biały tekst stoi na #006D36. Otwórz ten plik w przeglądarce.
         To nie jest strona — tylko podgląd tokenów.
       </p>
       <div class="bar">
@@ -98,45 +99,49 @@
       </div>
       <div class="grid">
         <article class="swatch">
-          <div class="chip" style="background:#417212"></div>
-          <div class="meta"><strong>Akcent</strong><code>#417212</code></div>
+          <div class="chip" style="background:#006d36"></div>
+          <div class="meta"><strong>Akcent (biały tekst)</strong><code>#006D36</code></div>
         </article>
         <article class="swatch">
-          <div class="chip" style="background:#2e5410"></div>
-          <div class="meta"><strong>Akcent hover</strong><code>#2e5410</code></div>
+          <div class="chip" style="background:#102c23"></div>
+          <div class="meta"><strong>Las / hover</strong><code>#102C23</code></div>
         </article>
         <article class="swatch">
-          <div class="chip" style="background:#26a82d"></div>
-          <div class="meta"><strong>Zieleń miękka</strong><code>#26a82d</code></div>
+          <div class="chip" style="background:#008b45"></div>
+          <div class="meta"><strong>Zieleń marki</strong><code>#008B45</code></div>
+        </article>
+        <article class="swatch">
+          <div class="chip" style="background:#c5f34d"></div>
+          <div class="meta"><strong>Limonka</strong><code>#C5F34D</code></div>
+        </article>
+        <article class="swatch">
+          <div class="chip" style="background:#f3f5f1"></div>
+          <div class="meta"><strong>Tło strony</strong><code>#F3F5F1</code></div>
         </article>
         <article class="swatch">
           <div class="chip" style="background:#ffffff; border-bottom:1px solid var(--border)"></div>
-          <div class="meta"><strong>Tło / belka</strong><code>#ffffff</code></div>
+          <div class="meta"><strong>Belka / karta</strong><code>#FFFFFF</code></div>
         </article>
         <article class="swatch">
-          <div class="chip" style="background:#444444"></div>
-          <div class="meta"><strong>Tekst</strong><code>#444444</code></div>
+          <div class="chip" style="background:#171a18"></div>
+          <div class="meta"><strong>Tekst</strong><code>#171A18</code></div>
         </article>
         <article class="swatch">
-          <div class="chip" style="background:#676767"></div>
-          <div class="meta"><strong>Tekst stłumiony</strong><code>#676767</code></div>
+          <div class="chip" style="background:#52655a"></div>
+          <div class="meta"><strong>Tekst stłumiony</strong><code>#52655A</code></div>
         </article>
         <article class="swatch">
-          <div class="chip" style="background:#000000"></div>
-          <div class="meta"><strong>Stopka</strong><code>#000000</code></div>
+          <div class="chip" style="background:#20332a"></div>
+          <div class="meta"><strong>Stopka</strong><code>#20332A</code></div>
         </article>
         <article class="swatch">
           <div class="chip" style="background:#1877f2"></div>
-          <div class="meta"><strong>Facebook</strong><code>#1877f2</code></div>
-        </article>
-        <article class="swatch">
-          <div class="chip" style="background:#f4f6f1"></div>
-          <div class="meta"><strong>Powierzchnia</strong><code>#f4f6f1</code></div>
+          <div class="meta"><strong>Facebook</strong><code>#1877F2</code></div>
         </article>
       </div>
       <p>
         <a class="btn" href="#">Organizator</a>
-        <a class="btn" href="#">Program „Klub” 2026</a>
+        <a class="btn" href="#">Program „Klub”</a>
       </p>
       <div class="footer-preview">Krajowe Zrzeszenie LZS · <span>Infolinia 667 099 565</span></div>
     </main>

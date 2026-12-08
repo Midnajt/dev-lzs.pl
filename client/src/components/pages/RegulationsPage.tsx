@@ -1,5 +1,13 @@
-import { StubPage } from "@/components/pages/StubPage";
+import { DocumentCenter } from "@/components/documents/DocumentCenter";
 
 export function RegulationsPage() {
-  return <StubPage titleKey="regulations.title" />;
+  return (
+    <DocumentCenter
+      titleKey="regulations.title"
+      leadKey="regulations.lead"
+      file="content/regulaminy.json"
+      viewName="regulations"
+      pageId="regulaminy"
+    />
+  );
 }

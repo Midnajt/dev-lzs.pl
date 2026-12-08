@@ -1,6 +1,15 @@
 import { useTranslation } from "react-i18next";
+import { HashLink } from "@/components/layout/HashLink";
+import { PartnerStrip } from "@/components/layout/PartnerStrip";
 import { assets } from "@/config/assets";
+import { pageHashById } from "@/config/pages";
 import { site } from "@/config/site";
+
+const ACTIONS = [
+  { id: "sport/imprezy-centralne", labelKey: "pages.centralEvents" },
+  { id: "zrzeszenia", labelKey: "pages.regions" },
+  { id: "do-pobrania", labelKey: "pages.downloads" },
+] as const;
 
 export function Footer() {
   const { t } = useTranslation();
@@ -15,6 +24,14 @@ export function Footer() {
           <a href={`tel:${site.phoneNational}`}>{site.phoneNationalDisplay}</a>
         </p>
         <p>{t("footer.hours", { hours: site.helplineHours })}</p>
+        <div className="site-footer__actions">
+          {ACTIONS.map((action) => (
+            <HashLink key={action.id} className="btn" to={pageHashById(action.id)}>
+              {t(action.labelKey)}
+            </HashLink>
+          ))}
+        </div>
+        <PartnerStrip />
         <p className="site-footer__copy">{t("footer.rights", { year, name: site.name })}</p>
       </div>
       <div className="footer-credit">

@@ -1,0 +1,155 @@
+{
+  "demo": true,
+  "updatedAt": "2026-12-08",
+  "events": [
+    {
+      "id": "demo-2026-12-szachy-zlota-wieza",
+      "title": "Finał Ogólnopolskiego Masowego Turnieju Szachowego o „Złotą Wieżę”",
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-13",
+      "location": "Spała",
+      "discipline": "Szachy",
+      "kind": "masowa",
+      "demo": true
+    },
+    {
+      "id": "demo-2026-12-tenis-stolowy",
+      "title": "Mistrzostwa Polski LZS w tenisie stołowym",
+      "startDate": "2026-12-19",
+      "location": "Władysławowo",
+      "discipline": "Tenis stołowy",
+      "kind": "mistrzowska",
+      "demo": true
+    },
+    {
+      "id": "demo-2027-01-narciarstwo",
+      "title": "Mistrzostwa Polski LZS w narciarstwie biegowym",
+      "startDate": "2027-01-16",
+      "endDate": "2027-01-17",
+      "location": "Wisła",
+      "discipline": "Narciarstwo",
+      "kind": "mistrzowska",
+      "demo": true
+    },
+    {
+      "id": "demo-2027-01-rajd-zimowy",
+      "title": "Zimowy Rajd Turystyczny LZS",
+      "startDate": "2027-01-30",
+      "location": "Zakopane",
+      "discipline": "Turystyka",
+      "kind": "turystyczna",
+      "demo": true
+    },
+    {
+      "id": "demo-2027-02-zapasy",
+      "title": "Ogólnopolski Turniej Zapaśniczy LZS",
+      "startDate": "2027-02-13",
+      "location": "Radom",
+      "discipline": "Zapasy",
+      "kind": "mistrzowska",
+      "demo": true
+    },
+    {
+      "id": "demo-2027-02-halowa-pilka",
+      "title": "Halowy Turniej Piłki Nożnej Dziewcząt i Chłopców",
+      "startDate": "2027-02-27",
+      "endDate": "2027-02-28",
+      "location": "Kielce",
+      "discipline": "Piłka nożna",
+      "kind": "masowa",
+      "demo": true
+    },
+    {
+      "id": "demo-2027-03-przelajowe",
+      "title": "Mistrzostwa Polski LZS w biegach przełajowych",
+      "startDate": "2027-03-20",
+      "location": "Kwidzyn",
+      "discipline": "Lekkoatletyka",
+      "kind": "mistrzowska",
+      "demo": true
+    },
+    {
+      "id": "demo-2027-04-szkolenie",
+      "title": "Szkolenie organizatorów imprez sportowych LZS",
+      "startDate": "2027-04-10",
+      "location": "Warszawa",
+      "discipline": "Szkolenia",
+      "kind": "inna",
+      "demo": true
+    },
+    {
+      "id": "demo-2027-04-kolarstwo",
+      "title": "Wyścig Kolarski Przyjaźni Polsko-Ukraińskiej",
+      "startDate": "2027-04-24",
+      "endDate": "2027-04-26",
+      "location": "Lubelskie",
+      "discipline": "Kolarstwo",
+      "kind": "mistrzowska",
+      "demo": true
+    },
+    {
+      "id": "demo-2027-05-pkczeka",
+      "title": "Turniej finałowy Piłkarskiej Kadry Czeka",
+      "startDate": "2027-05-15",
+      "endDate": "2027-05-16",
+      "location": "Mielec",
+      "discipline": "Piłka nożna",
+      "kind": "masowa",
+      "demo": true
+    },
+    {
+      "id": "demo-2027-05-rajd-rowerowy",
+      "title": "Rajd Rowerowy Szlakiem Ludowych Zespołów Sportowych",
+      "startDate": "2027-05-29",
+      "location": "Kazimierz Dolny",
+      "discipline": "Turystyka",
+      "kind": "turystyczna",
+      "demo": true
+    },
+    {
+      "id": "demo-2027-06-igrzyska",
+      "title": "Ogólnopolskie Igrzyska LZS",
+      "startDate": "2027-06-11",
+      "endDate": "2027-06-13",
+      "location": "Spała",
+      "discipline": "Wiele dyscyplin",
+      "kind": "masowa",
+      "attachments": [
+        {
+          "title": "Regulamin igrzysk (przykład)",
+          "url": "https://lzs.pl/regulamin-imprez/"
+        }
+      ],
+      "demo": true
+    },
+    {
+      "id": "demo-2027-06-lekkoatletyka",
+      "title": "Mistrzostwa Polski LZS w lekkiej atletyce",
+      "startDate": "2027-06-26",
+      "endDate": "2027-06-27",
+      "location": "Biała Podlaska",
+      "discipline": "Lekkoatletyka",
+      "kind": "mistrzowska",
+      "demo": true
+    },
+    {
+      "id": "demo-2027-07-kajaki",
+      "title": "Spływ kajakowy LZS",
+      "startDate": "2027-07-10",
+      "endDate": "2027-07-11",
+      "location": "Krutynia",
+      "discipline": "Kajakarstwo",
+      "kind": "turystyczna",
+      "demo": true
+    },
+    {
+      "id": "demo-2027-09-podnoszenie",
+      "title": "Mistrzostwa Polski LZS w podnoszeniu ciężarów",
+      "startDate": "2027-09-18",
+      "location": "Ciechanów",
+      "discipline": "Podnoszenie ciężarów",
+      "kind": "mistrzowska",
+      "demo": true
+    }
+  ]
+}

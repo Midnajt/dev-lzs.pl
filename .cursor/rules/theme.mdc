@@ -8,19 +8,23 @@ alwaysApply: false
 
 - Kolory i fonty zmieniaj w **dwóch** miejscach: `theme.ts` oraz `:root` w `index.css`.
 - Nie rozrzucaj hexów w komponentach.
-- Fakty (nazwa, URL, adres, linki, Facebook) — `site.ts`, interpolacja w i18n (`{{name}}`).
+- Fakty (nazwa, URL, adres, linki, social, partnerzy) — `site.ts`, interpolacja w i18n (`{{name}}`).
 - Zdjęcia: `assets.ts` + `client/assets/ASSETS.md`. Kadr: `objectPosition` gdy potrzeba.
 - `color-scheme: only light` na `:root`, żeby przeglądarka nie przyciemniała jasnej strony sama.
-- Paleta: `DOCS/kolory.md` (zmierzona na żywej lzs.pl). Czerwieni i granatu Programu KLUB nie używaj.
+- Paleta: `DOCS/kolory.md` (design system LZS). Czerwieni i granatu Programu KLUB nie używaj jako kolorów interfejsu. Znak Programu w pasku partnerów zostaje.
 
 # Paleta lzs.pl
 
-- Akcent: `#417212` (`--color-accent`) — przyciski, pasy, pasek dostępności
-- Hover akcentu: `#2e5410` (`--color-accent-dark`)
-- Jaśniejszy zielony: `#26a82d` (`--color-accent-soft`) — drugi akcent, nie tło sekcji
-- Tekst: `#444444`, stłumiony `#676767`, linki belki `#555555`
-- Tło i belka: `#ffffff`; stopka `#000000`
-- Facebook: `#1877f2` / hover `#0d65d9`
-- Krój: `--font-display` = `--font-body` (`"Segoe UI", system-ui, sans-serif`). Bez Georgii i bez Open Sans na start.
+- Las: `#102C23` (`--color-forest`, `--color-accent-dark`) — hover, aktywne menu, tekst na limonce i szałwii
+- Zieleń tekstu: `#006D36` (`--color-accent`) — mały biały tekst (przyciski, skip-link, pasek dostępności)
+- Zieleń marki: `#008B45` (`--color-accent-soft`) — duże pola i kafle, nie tło małego białego tekstu
+- Tekst: `#171A18`, stłumiony `#52655A`, linki belki ten sam stłumiony
+- Tło strony: `#F3F5F1`; belka i karty `#FFFFFF`; stopka `#20332A`
+- Limonka `#C5F34D`, szałwia `#94B7A0`, pale `#DCE7DC` — kafle, nie tekst biały
+- Facebook: `#1877F2` / hover `#0D65D9` (`--color-facebook`, `--color-facebook-dark`)
+- X: `#000000` / hover `#171A18` (`--color-x`, `--color-x-dark`)
+- Instagram: `#C13584` / hover `#A12C6E` (`--color-instagram`, `--color-instagram-dark`) — płaski fiolet, nie gradient
+- TikTok: `#111111` / hover `#000000` (`--color-tiktok`, `--color-tiktok-dark`)
+- Nagłówki: Manrope (`--font-display`). Tekst: Inter (`--font-body`). Oba hostowane lokalnie (`@fontsource-variable`).
 
-Znak LZS: pliki w zestawie `LZS/logos/` (opis w `LOGOS.md`).
+Znak LZS: pliki w zestawie `logos/` (opis w `LOGOS.md`).

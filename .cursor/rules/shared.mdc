@@ -54,6 +54,6 @@ Każdy raport: `.cursor/reports/temat_YYYYMMDD.md`.
 
 # Ostatnie zadania
 
-Plan odświeżenia strony (12 etapów, notatki klienta i decyzje) jest w `.cursor/plans/odswiezenie-lzs-pl.plan.md`; kod jeszcze nie był zmieniany.
-Kluczowe decyzje: paleta z `LZS_DESIGN_SYSTEM.md`, `motion`, social w pionowym stosie po prawej, wszystkie 80 stron WP, PDF-y jako linki do `wp-content/uploads`.
-Realizację zaczynać od Etapu 1; zasoby z `client/assets/legacy/` nadal niepodpięte, FTP bez zmian.
+Etapy 1–8 są w kodzie: oprócz palety, mega-menu, paska dostępności, Bento i `DocumentCenter` działa kalendarz (`content/kalendarz.json` z flagą `demo`, lista, siatka miesiąca z klawiaturą, eksport `.ics`) i aktualności 2025–2026 (554 wpisy z `npm run import:news` w `content/news/index.json` i plikach miesięcznych, artykuł czyszczony DOMPurify).
+Następny jest etap 9 (galerie), potem 10 (podstrony `ContentPage`); klient musi dostarczyć prawdziwy kalendarz i liczbę medali, a zakres starszych wpisów można poszerzyć zmianą `after` w `scripts/import/news.mjs`.
+FTP bez zmian. Raport: `.cursor/reports/etapy_7-8_20261208.md`; przy białej stronie w dev zrestartuj `npm run dev`.

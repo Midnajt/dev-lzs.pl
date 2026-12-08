@@ -1,43 +1,51 @@
 # Paleta lzs.pl
 
-Zmierzona 7 grudnia 2026 na żywej [https://lzs.pl/](https://lzs.pl/) (WordPress + Nectar/Salient). To computed style, nie zgadywanie.
-
-Cel nowej strony: **odświeżenie** — te same zielenie brandu, nowy schludny układ. Nie kopiuj czarnego hero Visual Composera ani zatłoczenia obecnej produkcji.
+Od 8 grudnia 2026 nowa strona bierze kolory z [LZS_DESIGN_SYSTEM.md](LZS_DESIGN_SYSTEM.md), nie ze zmierzonej zieleni WordPressa `#417212`.
 
 Hexy trzymaj w `client/src/config/theme.ts` i w `:root` w `client/src/index.css`. Nie rozrzucaj ich w komponentach.
 
 ## Tokeny
 
-| Token | Hex | Skąd na produkcji | Rola na nowej stronie |
-| --- | --- | --- | --- |
-| `--color-accent` | `#417212` | `.nectar-button.accent-color`, zielone pasy (CTA „Organizator”, „Program Klub 2026”) | Przyciski, kreska paska dostępności, aktywne stany, akcent w menu |
-| `--color-accent-dark` | `#2e5410` | Ciemniejszy cień `#417212` (hover; na WP nie ma osobnego tokenu) | Hover przycisków |
-| `--color-accent-soft` | `#26a82d` | `--moove-gdpr-primary-colour`, część linków wtyczek | Jaśniejszy zielony (RODO, sukces, drugi akcent). Nie jako tło całych sekcji |
-| `--color-page` | `#ffffff` | `body` | Tło strony |
-| `--color-header` | `#ffffff` | `#header-outer` | Belka nawigacji |
-| `--color-text` | `#444444` | nagłówki `h2`/`h3` | Tytuły i główny tekst (czytelniejszy niż body WP) |
-| `--color-text-muted` | `#676767` | `body` color | Lead, podpisy, menu |
-| `--color-nav` | `#555555` | linki w belce | Linki nawigacji |
-| `--color-footer` | `#000000` | `#footer-outer`, `#copyright` | Stopka |
-| `--color-white` | `#ffffff` | — | Tekst na zieleni i na stopce |
-| `--color-black` | `#000000` | — | Stopka, kontrast a11y |
-| `--color-facebook` | `#1877f2` | standard FB | Kafelek Facebooka |
-| `--color-facebook-dark` | `#0d65d9` | — | Hover Facebooka |
-| `--color-surface` | `#f4f6f1` | nowy (lekko zielonkawy off-white) | Karty, tło regulatora a11y |
-| `--color-border` | `rgba(65, 114, 18, 0.18)` | nowy | Linie, obwódki |
+| Token | Hex | Rola |
+| --- | --- | --- |
+| `--forest` / `--color-forest` / `--color-accent-dark` | `#102C23` | Hover, aktywne menu, tekst na limonce i szałwii |
+| `--color-accent` / `--green-text` | `#006D36` | Mały biały tekst: przyciski, skip-link, pasek dostępności |
+| `--green` / `--color-accent-soft` | `#008B45` | Duże pola marki i kafle. Nie jako tło małego białego tekstu |
+| `--forest-tile` | `#153B2C` | Ciemny kafel |
+| `--green-tile` | `#008747` | Zielony kafel |
+| `--lime` | `#C5F34D` | Wyróżnienia. Tekst na limonce: forest |
+| `--sage` | `#94B7A0` | Kafel pomocniczy. Tekst: forest |
+| `--pale` | `#DCE7DC` | Sekcje pomocnicze |
+| `--canvas` / `--color-page` | `#F3F5F1` | Tło strony |
+| `--color-header` / `--color-surface` | `#FFFFFF` | Belka i karty |
+| `--graphite` / `--color-text` | `#171A18` | Tekst główny |
+| `--color-text-muted` / `--color-nav` | `#52655A` | Metadane i linki belki |
+| `--color-border` | `#DCE5D8` | Separatory |
+| `--dark` / `--color-footer` | `#20332A` | Stopka |
+| `--color-facebook` | `#1877F2` | Kafelek Facebooka |
+| `--color-facebook-dark` | `#0D65D9` | Hover Facebooka |
+| `--color-x` | `#000000` | Kafelek X |
+| `--color-x-dark` | `#171A18` | Hover X (ten sam hex co `--graphite`) |
+| `--color-instagram` | `#C13584` | Kafelek Instagrama, płaski fiolet |
+| `--color-instagram-dark` | `#A12C6E` | Hover Instagrama |
+| `--color-tiktok` | `#111111` | Kafelek TikToka |
+| `--color-tiktok-dark` | `#000000` | Hover TikToka |
 
-Krój: `--font-display` = `--font-body` = `"Segoe UI", system-ui, sans-serif`. Produkcja ma Open Sans — na start **nie** dokładaj webfontu.
+Krój: nagłówki Manrope (`--font-display`), tekst Inter (`--font-body`). Pliki z `@fontsource-variable`, bez Google Fonts. Polskie znaki są w podzbiorze latin-ext.
 
 `color-scheme: only light` na `:root`.
+
+Focus: obrys 3 px, offset 3 px, kolor forest.
 
 Próbki hex: `podglad-kolorow.html` w korzeniu repo.
 
 ## Pasek dostępności
 
-Na obecnej lzs.pl wtyczka Pojo, przycisk niebieski. Na nowej stronie układ z `DOCS/pasek-dostepnosci.md`, kolor przycisku i tytułu panelu = **`#417212`**, kreska u dołu ciemniejsza zieleń `#2e5410`. Facebook zostaje `#1877f2`.
+Pasek jest w etapie 4: stos Facebook, X, Instagram i TikTok, a pod nim przycisk dostępności. Przycisk i tytuł panelu = `#006D36` (`--color-accent`), kreska i hover `#102C23` (`--color-forest`). Social bierze tokeny z tabeli wyżej. Szczegóły: `DOCS/pasek-dostepnosci.md`.
 
 ## Czego nie przenosić
 
-- Czerwień `#c8102e` i granat `#0f2341` z rzadowyprogramklub.pl
-- Czarne pełnoekranowe hero i żółty `#eeee22` z przycisku „Ubezpieczenie”
-- Presety Gutenberg (`--wp--preset--color--vivid-green-cyan` itd.) — to nie brand LZS
+- Starej zieleni produkcji `#417212` / `#2e5410` / `#26a82d`
+- Czerwieni `#c8102e` i granatu `#0f2341` z rzadowyprogramklub.pl jako kolorów interfejsu (znak Programu w pasku partnerów zostaje)
+- Czarnego pełnoekranowego hero i żółtego `#eeee22` z przycisku „Ubezpieczenie”
+- Presetów Gutenberg — to nie brand LZS

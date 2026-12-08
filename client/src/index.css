@@ -1,5 +1,6 @@
 @import "tailwindcss";
 @import "./styles/base.css";
+@import "./styles/a11y.css";
 
 /* Mirror of client/src/config/theme.ts. Change both together.
    only light keeps the page light even when the browser prefers a dark scheme. */
@@ -7,28 +8,56 @@
   color-scheme: light;
   color-scheme: only light;
 
-  --color-accent: #417212;
-  --color-accent-dark: #2e5410;
-  --color-accent-soft: #26a82d;
-  --color-page: #ffffff;
+  --forest: #102c23;
+  --forest-tile: #153b2c;
+  --green: #008b45;
+  --green-tile: #008747;
+  --green-text: #006d36;
+  --lime: #c5f34d;
+  --sage: #94b7a0;
+  --pale: #dce7dc;
+  --canvas: #f3f5f1;
+  --motion-canvas: #e8eee8;
+  --graphite: #171a18;
+  --dark: #20332a;
+
+  --color-forest: var(--forest);
+  --color-accent: var(--green-text);
+  --color-accent-dark: var(--forest);
+  --color-accent-soft: var(--green);
+  --color-page: var(--canvas);
   --color-header: #ffffff;
-  --color-text: #444444;
-  --color-text-muted: #676767;
-  --color-nav: #555555;
-  --color-footer: #000000;
+  --color-text: var(--graphite);
+  --color-text-muted: #52655a;
+  --color-nav: #52655a;
+  --color-footer: var(--dark);
   --color-white: #ffffff;
   --color-black: #000000;
   --color-facebook: #1877f2;
   --color-facebook-dark: #0d65d9;
-  --color-surface: #f4f6f1;
-  --color-border: rgba(65, 114, 18, 0.18);
+  --color-x: #000000;
+  --color-x-dark: var(--graphite);
+  --color-instagram: #c13584;
+  --color-instagram-dark: #a12c6e;
+  --color-tiktok: #111111;
+  --color-tiktok-dark: #000000;
+  --color-surface: #ffffff;
+  --color-border: #dce5d8;
+  --color-lime: var(--lime);
+  --color-sage: var(--sage);
+  --color-pale: var(--pale);
 
-  --font-body: "Segoe UI", system-ui, sans-serif;
-  --font-display: var(--font-body);
+  --font-body: "Inter Variable", "Inter", system-ui, sans-serif;
+  --font-display: "Manrope Variable", "Manrope", system-ui, sans-serif;
 
   --header-h: 4.75rem;
-  --container: min(1120px, calc(100% - 2rem));
+  --page-max: 1440px;
+  --page-padding: clamp(16px, 4vw, 64px);
+  --container: min(var(--page-max), calc(100% - 2 * var(--page-padding)));
+  --radius-card: 16px;
+  --radius-control: 8px;
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --motion-ease: cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 html {

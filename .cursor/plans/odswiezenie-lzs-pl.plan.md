@@ -4,28 +4,28 @@ overview: Etapowy plan przebudowy SPA lzs.pl według LZS_DESIGN_SYSTEM.md (nowa 
 todos:
   - id: e1-tokens
     content: "Etap 1: tokeny i fonty z design systemu (index.css i theme.ts), aktualizacja reguł i dokumentów kolorów, logo-lzs.png w nagłówku, fakty w site.ts"
-    status: pending
+    status: completed
   - id: e2-routing
     content: "Etap 2: zagnieżdżone hashe, manifest stron, lib/content.ts z typami, przekierowania 301 w .htaccess dla 80 slugów i wpisów, sitemap z manifestu"
-    status: pending
+    status: completed
   - id: e3-layout
     content: "Etap 3: nagłówek z mega-menu, menu mobilne, stopka z trzema przyciskami i paskiem partnerów (legacy i Program KLUB)"
-    status: pending
+    status: completed
   - id: e4-a11y
     content: "Etap 4: panel dostępności (subagent a11y-toolbar) z pionowym stosem social FB, X, IG, TikTok po prawej"
-    status: pending
+    status: completed
   - id: e5-bento
     content: "Etap 5: motion, MotionGrid i BentoTile, strona główna z kaflami A–G, pas O nas, szybkie linki (Ubezpieczenie, Druki, PNWM), przejścia między sekcjami"
-    status: pending
+    status: completed
   - id: e6-documents
     content: "Etap 6: import TablePress do JSON, DocumentCenter z wyszukiwarką i filtrami dla Komunikatów i Regulaminów"
-    status: pending
+    status: completed
   - id: e7-calendar
     content: "Etap 7: format kalendarz.json, widok miesiąca i lista, filtry, eksport .ics, dane demo oznaczone flagą"
-    status: pending
+    status: completed
   - id: e8-news
     content: "Etap 8: import wpisów 2025–2026 przez WP REST, lista aktualności i widok artykułu z DOMPurify"
-    status: pending
+    status: completed
   - id: e9-galleries
     content: "Etap 9: albumy 2016–2026 w JSON, dostępny lightbox"
     status: pending
