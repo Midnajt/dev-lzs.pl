@@ -390,6 +390,7 @@
     "calendarDesc": "Kalendarz zawodów Krajowego Zrzeszenia LZS.",
     "galleriesTitle": "Galerie — {{name}}",
     "galleriesDesc": "Galerie zdjęć Krajowego Zrzeszenia LZS.",
+    "galleriesYearDesc": "Galerie zdjęć {{year}} — {{name}}.",
     "contactTitle": "Kontakt — {{name}}",
     "contactDesc": "Kontakt z Krajowym Zrzeszeniem LZS.",
     "notFoundTitle": "Nie znaleziono strony — {{name}}",

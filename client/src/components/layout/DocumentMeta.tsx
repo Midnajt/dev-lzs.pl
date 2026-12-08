@@ -26,10 +26,10 @@ function setMeta(name: string, content: string, attr: "name" | "property" = "nam
   el.setAttribute("content", content);
 }
 
-const DEFAULT_OG_IMAGE =
-  typeof document === "undefined"
-    ? ""
-    : (document.head.querySelector('meta[property="og:image"]')?.getAttribute("content") ?? "");
+function defaultOgImage() {
+  const origin = site.url.replace(/\/$/, "");
+  return `${origin}/assets/images/og-image.jpg`;
+}
 
 export function DocumentMeta({ view }: { view: HashView }) {
   const { t } = useTranslation();
@@ -41,29 +41,36 @@ export function DocumentMeta({ view }: { view: HashView }) {
     members: site.membersApproxThousands,
     olympians: site.olympiansMin,
   };
+  const ogFallback = defaultOgImage();
+  const entry = view.pageId ? findPage(view.pageId) : undefined;
 
   let title: string;
   let description: string;
-  let noindex = false;
-
-  let image = DEFAULT_OG_IMAGE;
+  let noindex = view.name === "notFound" || Boolean(entry && !entry.indexable);
+  let image = ogFallback;
 
   if (view.name === "article") {
     const loaded = pageMeta?.key === `article:${view.slug}` ? pageMeta : null;
     title = loaded?.title ?? t("meta.articleTitle", vars);
     description = loaded?.description ?? t("meta.articleDesc", vars);
-    image = loaded?.image ?? DEFAULT_OG_IMAGE;
+    image = loaded?.image || ogFallback;
     noindex = loaded ? Boolean(loaded.noindex) : false;
-  } else if (view.name === "page" || view.pageId?.includes("/")) {
-    const entry = view.pageId ? findPage(view.pageId) : undefined;
+  } else if (pageMeta?.key === `page:${view.pageId}`) {
+    title = pageMeta.title;
+    description = pageMeta.description;
+    image = pageMeta.image || ogFallback;
+    noindex = pageMeta.noindex ?? noindex;
+  } else if (view.name === "page" || (view.name === "galleries" && view.pageId?.includes("/"))) {
     const heading = t(entry?.titleKey ?? "notFound.title");
     title = t("meta.pageTitle", { ...vars, title: heading });
-    description = t("meta.pageDesc", { title: heading });
+    description =
+      view.name === "galleries"
+        ? t("meta.galleriesYearDesc", { year: view.slug ?? "", name: site.name })
+        : t("meta.pageDesc", { title: heading });
   } else {
     const keys = META[view.name] ?? META.notFound!;
     title = t(keys.title, vars);
     description = t(keys.desc, vars);
-    noindex = view.name === "notFound";
   }
 
   const url = `${site.url.replace(/\/$/, "")}${hashPath(view)}`;
@@ -74,12 +81,10 @@ export function DocumentMeta({ view }: { view: HashView }) {
     setMeta("og:title", title, "property");
     setMeta("og:description", description, "property");
     setMeta("og:url", url, "property");
+    setMeta("og:image", image, "property");
     setMeta("twitter:title", title);
     setMeta("twitter:description", description);
-    if (image) {
-      setMeta("og:image", image, "property");
-      setMeta("twitter:image", image);
-    }
+    setMeta("twitter:image", image);
 
     let canonical = document.head.querySelector('link[rel="canonical"]');
     if (noindex) {

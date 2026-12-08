@@ -54,6 +54,6 @@ Każdy raport: `.cursor/reports/temat_YYYYMMDD.md`.
 
 # Ostatnie zadania
 
-Etapy 1–10 są w kodzie: po kalendarzu i aktualnościach działają galerie 2016–2026 (`content/galerie/`, lightbox, `npm run import:galleries`) oraz `ContentPage` z 60 stronami WP (`content/pages/`, `npm run import:pages`, bloki html/documents/links/region).
-Następny jest etap 11 (SEO, brand-guard/motion-reviewer, testy szerokości i klawiatury), potem 12 (PR / Pages / FTP za zgodą); `ContactPage` nadal stub, kalendarz demo i medale czekają na klienta.
-FTP bez zmian. Raport: `.cursor/reports/etapy_9-10_20261208.md`; przy białej stronie w dev zrestartuj `npm run dev`.
+Etapy 1–12 są w kodzie: etap 11 domknął SEO (`og-image.jpg`, DocumentMeta, sitemap z aktualnościami), brand-guard OK, Lighthouse a11y/SEO/BP 100; etap 12 ma instrukcję FTP w `DOCS/ftp-wdrozenie.md` i PR `cursor-agent` → `main` pod Pages.
+FTP na lzs.pl **bez zgody** — nie wdrażać; podgląd: https://midnajt.github.io/dev-lzs.pl/ po merge.
+`ContactPage` stub, kalendarz demo i medale od klienta; raport: `.cursor/reports/etapy_11-12_20261208.md`.

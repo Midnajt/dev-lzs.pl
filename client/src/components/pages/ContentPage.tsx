@@ -1,6 +1,8 @@
+import { useEffect } from "react";
 import { useTranslation } from "react-i18next";
 import { HashLink } from "@/components/layout/HashLink";
 import { findPage } from "@/config/pages";
+import { site } from "@/config/site";
 import type {
   ContactsBlock,
   DocumentsBlock,
@@ -12,11 +14,23 @@ import type {
   StatsBlock,
 } from "@/lib/content";
 import { useHashView } from "@/lib/hash-view";
+import { setPageMeta } from "@/lib/page-meta";
 import { sanitizeArticleHtml } from "@/lib/sanitize-article";
 import { useContent } from "@/lib/use-content";
 import "@/styles/documents.css";
 import "@/styles/content-page.css";
 import "@/styles/news.css";
+
+function cleanMetaDescription(raw: string | undefined, fallback: string) {
+  if (!raw) return fallback;
+  const cleaned = raw
+    .replace(/\[[^\]]+\]/g, " ")
+    .replace(/https?:\/\/\S+/gi, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+  if (cleaned.length < 48 || /^vc[_-]/i.test(cleaned)) return fallback;
+  return cleaned.length > 160 ? `${cleaned.slice(0, 157).trimEnd()}…` : cleaned;
+}
 
 function pageContentPath(pageId: string) {
   return `content/pages/${pageId}.json`;
@@ -199,7 +213,27 @@ export function ContentPage() {
   const content = useContent<Page>(path);
 
   const heading = t(titleKey);
-  const pageTitle = content.status === "ready" && content.data?.title ? content.data.title : heading;
+  const readyPage = content.status === "ready" ? content.data : undefined;
+  const pageTitle = readyPage?.title ? readyPage.title : heading;
+  const missing =
+    content.status === "error"
+      ? content.error.status === 404
+      : content.status === "ready" && (!readyPage || !readyPage.blocks?.length);
+  const lead = readyPage?.lead;
+  const indexable = entry?.indexable ?? true;
+
+  useEffect(() => {
+    if (!view.pageId) return;
+    const fallbackDesc = t("meta.pageDesc", { title: pageTitle });
+    setPageMeta({
+      key: `page:${view.pageId}`,
+      title: t("meta.pageTitle", { title: pageTitle, name: site.name }),
+      description: cleanMetaDescription(lead, fallbackDesc),
+      noindex: missing || !indexable,
+    });
+  }, [indexable, lead, missing, pageTitle, t, view.pageId]);
+
+  useEffect(() => () => setPageMeta(null), []);
 
   return (
     <main id="main" tabIndex={-1} className="page content-page">

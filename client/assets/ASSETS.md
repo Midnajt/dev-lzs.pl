@@ -12,7 +12,7 @@ Favicony leżą w `client/public/` (stały URL, `%BASE_URL%` w `index.html`).
 
 Favicony (`favicon.ico`, `favicon-32.png`, `icon-192.png`, `apple-touch-icon.png`) są kopiami z `logos/`. Źródłem znaku do favicon jest `logos/logo-lzs-min.png`.
 
-`og-image.jpg` nie jest jeszcze w repozytorium. Meta w `index.html` wskazuje `https://lzs.pl/assets/images/og-image.jpg`.
+`client/public/assets/images/og-image.jpg` (1200×630) — kadr Spała 2021 + logo LZS; regeneracja: `node scripts/make-og-image.mjs`. Meta w `index.html` i `DocumentMeta` wskazują absolutny URL `/assets/images/og-image.jpg` względem `VITE_SITE_URL`.
 
 ## Ze starego lzs.pl (`client/assets/legacy/`)
 
