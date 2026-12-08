@@ -54,6 +54,6 @@ Każdy raport: `.cursor/reports/temat_YYYYMMDD.md`.
 
 # Ostatnie zadania
 
-Nad nawigacją jest belka deweloperska: Klasyczny zostawia obecny wygląd, Glass włącza szkło i tło z `dev-assets/set1`.
-Wybór jest w `localStorage` (`dev-theme`). Na wąskim ekranie tło jest dosunięte w lewo, a menu mobilne w szkle jest kryjące.
-Zmiany są tylko lokalne, bez commita. FTP, pasek dostępności i adres z produkcji nadal nietknięte.
+W `DOCS/current-map-site/` stoi mapa żywej lzs.pl: 80 stron WP, 2467 aktualności, PDF-y komunikatów i regulaminów, 16 WZ.
+Spina je `00-decyzje.md` — tabela z pustą kolumną Decyzja do oznaczenia, co przenieść, a co zostawić.
+`DOCS/strony.md` zostaje mapą nowej SPA. Kod, FTP i `site.ts` nietknięte.
