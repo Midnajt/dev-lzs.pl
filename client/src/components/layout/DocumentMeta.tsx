@@ -27,8 +27,15 @@ function setMeta(name: string, content: string, attr: "name" | "property" = "nam
 export function DocumentMeta({ view }: { view: HashView }) {
   const { t } = useTranslation();
   const keys = META[view.name];
-  const title = t(keys.title, { name: site.name });
-  const description = t(keys.desc, { name: site.name });
+  const vars = {
+    name: site.name,
+    year: site.foundedYear,
+    regions: site.voivodeshipCount,
+    members: site.membersApproxThousands,
+    olympians: site.olympiansMin,
+  };
+  const title = t(keys.title, vars);
+  const description = t(keys.desc, vars);
   const url = `${site.url.replace(/\/$/, "")}${hashPath(view)}`;
 
   useEffect(() => {

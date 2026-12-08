@@ -54,6 +54,6 @@ Każdy raport: `.cursor/reports/temat_YYYYMMDD.md`.
 
 # Ostatnie zadania
 
-W `DOCS/current-map-site/` stoi mapa żywej lzs.pl: 80 stron WP, 2467 aktualności, PDF-y komunikatów i regulaminów, 16 WZ.
-Spina je `00-decyzje.md` — tabela z pustą kolumną Decyzja do oznaczenia, co przenieść, a co zostawić.
-`DOCS/strony.md` zostaje mapą nowej SPA. Kod, FTP i `site.ts` nietknięte.
+Hero na stronie głównej pokazuje cztery trwałe fakty z `/kim-jestesmy/`: 1946 (LZS Czarnowąsy), 16 WZ, ok. 200 tys. osób, 350+ olimpijczyków.
+Wartości są w `site.ts` i wchodzą do locale przez interpolację; w motywie Glass kicker i liczby biorą `--glass-link`.
+Na hero nie ma „7 751” z Programu KLUB ani dat zawodów. FTP, pasek dostępności i produkcja bez zmian.

@@ -21,8 +21,9 @@ Social w belce (ikony, `target="_blank"`): X (Twitter), Facebook, Instagram, Tik
 ## Strona główna — bloki z produkcji
 
 - Logo KZ LZS (plik z `logos/`, na produkcji też `https://lzs.pl/wp-content/uploads/2026/02/logo-1-1-2026_2.png`).
+- Hero (nowa SPA): cztery trwałe fakty z `/kim-jestesmy/` — **1946** (Czarnowąsy), **16** WZ, **200 tys.** osób, **350+** olimpijczyków. Nie wstawiać tu „7 751 dofinansowanych” (Program KLUB, liczba zmienna) ani dat zawodów.
 - CTA zielone `#417212`: **Organizator**, **Program „Klub” 2026** (drugi prowadzi na stronę programu — ustal href z produkcji).
-- Pas statystyk: m.in. „7 751 klubów objętych dofinansowaniem”, „Wyniki naboru wniosków”.
+- Pas statystyk na WP: m.in. „7 751 klubów objętych dofinansowaniem”, „Wyniki naboru wniosków” — nie twardo kodować na hero.
 - Infolinia: **667 099 565**, godz. 10:00–15:00 (ten sam numer co na Programie KLUB).
 - Lista zawodów / zaproszeń (warcaby, podnoszenie ciężarów, kolarstwo przełajowe, tenis stołowy — daty grudzień 2026; nie twardo koduj kalendarza na zawsze).
 - Najnowsze aktualności (3–4 karty).

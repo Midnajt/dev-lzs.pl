@@ -289,6 +289,56 @@ body.nav-open {
   margin-bottom: 1.5rem;
 }
 
+.home-intro__kicker {
+  margin: 0 0 0.65rem;
+  color: var(--color-accent);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.home-facts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1px;
+  margin: 2.25rem 0 0;
+  padding: 0;
+  list-style: none;
+  background: var(--color-border);
+  border: 1px solid var(--color-border);
+  border-radius: 1rem;
+  overflow: hidden;
+}
+
+.home-facts li {
+  margin: 0;
+  background: var(--color-surface);
+  padding: 1.15rem 1.2rem 1.25rem;
+}
+
+.home-facts__value {
+  margin: 0;
+  color: var(--color-accent);
+  font-size: clamp(1.75rem, 4vw, 2.35rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+}
+
+.home-facts__label {
+  margin: 0.4rem 0 0;
+  color: var(--color-text-muted);
+  font-size: 0.92rem;
+  line-height: 1.35;
+}
+
+@media (min-width: 800px) {
+  .home-facts {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
 .page__actions {
   margin-top: 1.75rem;
 }
@@ -458,6 +508,11 @@ html[data-dev-theme="glass"] .site-footer > .container {
 
 html[data-dev-theme="glass"] .nav a:hover,
 html[data-dev-theme="glass"] .nav a[aria-current="page"] {
+  color: var(--glass-link);
+}
+
+html[data-dev-theme="glass"] .home-intro__kicker,
+html[data-dev-theme="glass"] .home-facts__value {
   color: var(--glass-link);
 }
 
