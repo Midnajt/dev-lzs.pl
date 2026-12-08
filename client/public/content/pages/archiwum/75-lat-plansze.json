@@ -1,0 +1,22 @@
+{
+  "id": "archiwum/75-lat-plansze",
+  "slug": "75-lat-plansze-i-wystawy-lzs",
+  "title": "75 lat plansze i wystawy LZS",
+  "lead": "75 lat LZS – Plansze wystawy 16 marca 2021 roku w Muzeum Sportu i Turystyki (siedziba PKOl) w Warszawie otworzono wystawę „75 lat Ludowych Zespołów Sportowych”. Poniżej przedstawiamy plansze zamieszczone",
+  "blocks": [
+    {
+      "type": "documents",
+      "items": [
+        {
+          "title": "pobierz",
+          "url": "https://lzs.pl/wp-content/uploads/Wydawnictwa/Wystawy/Wystawa_75_lat_LZS_16_03_2021.pdf"
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<div>\n<p>16 marca 2021 roku w Muzeum Sportu i Turystyki (siedziba PKOl) w Warszawie otworzono wystawę „75 lat Ludowych Zespołów Sportowych”. Poniżej przedstawiamy plansze zamieszczone na tej wystawie.</p>\n</div>\n<div>\n<div>\n<p><img src=\"https://lzs.pl/wp-content/uploads/Wydawnictwa/Wystawy/Wystawa_75_lat_LZS_16_03_2021-mini.jpg\" />  <span>Plansze wystawy<br />\n</span>75 lat LZS<br />\n</p>\n</div>\n</div>\n<div></div>"
+    }
+  ],
+  "importedAt": "2026-12-08T21:32:38.662Z"
+}

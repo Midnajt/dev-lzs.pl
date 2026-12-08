@@ -110,7 +110,7 @@ function FeaturedNews({ news }: { news: ContentState<NewsIndexFile> }) {
 
 function LatestNews({ news }: { news: ContentState<NewsIndexFile> }) {
   const { t } = useTranslation();
-  if (news.status === "loading") return <p>{t("documents.loading")}</p>;
+  if (news.status === "loading" || news.status === "idle") return <p>{t("documents.loading")}</p>;
   if (news.status === "error") return <p>{t("home.tiles.loadError")}</p>;
   const items = news.data.articles.slice(1, 4);
   if (items.length === 0) return <p>{t("home.newsEmpty")}</p>;

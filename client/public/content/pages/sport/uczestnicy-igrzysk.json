@@ -1,0 +1,23 @@
+{
+  "id": "sport/uczestnicy-igrzysk",
+  "slug": "uczestnicy-igrzysk",
+  "title": "Uczestnicy igrzysk",
+  "lead": "Uczest­ni­cy Igrzysk Olim­pij­ski­ch Naj­więk­szym ma­rze­niem każ­de­go spor­tow­ca jest udział w igrzy­skach olim­pij­skich, a zdo­by­cie me­da­lu to wpi­sa­nie się do hi­sto­rii świa­to­we­go spor­tu. Me­da­le…",
+  "blocks": [
+    {
+      "type": "documents",
+      "items": [
+        {
+          "title": "Sportowcy_LZS_olimpijczycy_1952-2020",
+          "url": "https://lzs.pl/wp-content/uploads/2022/01/Sportowcy_LZS_olimpijczycy_1952-2020.pdf",
+          "year": 2022
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p>Naj­więk­szym ma­rze­niem każ­de­go spor­tow­ca jest udział w&nbsp;igrzy­skach olim­pij­skich, a&nbsp;zdo­by­cie me­da­lu to&nbsp;wpi­sa­nie się do&nbsp;hi­sto­rii świa­to­we­go spor­tu. Me­da­le zdo­by­wa­ne na&nbsp;igrzy­skach olim­pij­skich – let­nich i&nbsp;zi­mo­wych – ce­nio­ne są naj­wy­żej. Mi­strzo­wie olim­pij­scy bu­dzą po­dziw ki­bi­ców i&nbsp;są au­to­ry­te­tem dla mło­dych za­wod­ni­ków. Spo­śród dzie­siąt­ków ty­się­cy spor­tow­ców zwią­za­nych z&nbsp;Lu­do­wy­mi Ze­spo­ła­mi Lu­do­wy­mi w&nbsp;igrzy­skach olim­pij­skich uczest­ni­czy­ło ich po­nad 300. Pierw­szym był <strong>An­to­ni Wie­czo­rek</strong>, sko­czek nar­ciar­ski z&nbsp;LKS Szczyrk (1952 rok Oslo). Pierw­szy me­dal olim­pij­ski – zło­ty – w&nbsp;hi­sto­rii LZS zdo­był <strong>Ire­ne­usz Pa­liń­ski</strong> w&nbsp;pod­no­sze­niu cię­ża­rów (1960 Rzym) re­pre­zen­tu­ją­cy Ma­zo­vię Cie­cha­nów, a&nbsp;ostat­ni – Wojciech Nowicki z KS Podlasie Białystok w rzucie młotem (Rio de Janeiro 2016). Naj­czę­ściej na­sze Zrze­sze­nie na&nbsp;olim­pia­dach re­pre­zen­to­wa­li za­wod­ni­cy upra­wia­ją­cy na­stę­pu­ją­ce dys­cy­pli­ny spor­to­we: sko­ki nar­ciar­skie, pod­no­sze­nie cię­ża­rów, za­pa­sy, jeź­dziec­two, lek­ko­atle­ty­ka, ko­lar­stwo, łucz­nic­two, bad­min­ton. War­to jesz­cze wie­dzieć, że&nbsp;w&nbsp;bar­wach KS Wi­sła Ustro­nian­ka, klu­bu na­sze­go Zrze­sze­nia, przez ca­łą swo­ją ka­rie­rę spor­to­wą wy­stę­po­wał <strong>Adam Ma­łysz</strong>, mul­ti­me­da­li­sta olim­pij­ski, je­den z&nbsp;naj­bar­dziej uty­tu­ło­wa­nych skocz­ków nar­ciar­skich w&nbsp;hi­sto­rii tej dys­cy­pli­ny, jego „następca” <strong>Kamil Stoch</strong> wychował się w klubach LZS – LKS Ząb i LKS Poroniec Poronin.</p>\n<p>Po­ni­żej li­sta za­wod­ni­ków, uczest­ni­ków igrzysk let­nich i&nbsp;zi­mo­wych, człon­ków lub wy­cho­wan­ków LZS i lista medalistów olimpijskich.</p>"
+    }
+  ],
+  "importedAt": "2026-12-08T21:32:16.177Z"
+}

@@ -7,21 +7,22 @@ import { Footer } from "@/components/layout/Footer";
 import { Navbar } from "@/components/layout/Navbar";
 import { AnnouncementsPage } from "@/components/pages/AnnouncementsPage";
 import { ContactPage } from "@/components/pages/ContactPage";
-import { GalleriesPage } from "@/components/pages/GalleriesPage";
 import { HomePage } from "@/components/pages/HomePage";
 import { NewsPage } from "@/components/pages/NewsPage";
 import { NotFoundPage } from "@/components/pages/NotFoundPage";
 import { RegulationsPage } from "@/components/pages/RegulationsPage";
-import { StubPage } from "@/components/pages/StubPage";
 import { SectionTransition } from "@/components/motion/SectionTransition";
-import { findPage } from "@/config/pages";
 import { useHashView } from "@/lib/hash-view";
 import { sectionKeyOf } from "@/lib/section-key";
 
 const loadArticle = () => import("@/components/pages/ArticlePage");
 const loadCalendar = () => import("@/components/pages/CalendarPage");
+const loadGalleries = () => import("@/components/pages/GalleriesPage");
+const loadContentPage = () => import("@/components/pages/ContentPage");
 const ArticlePage = lazy(() => loadArticle().then((module) => ({ default: module.ArticlePage })));
 const CalendarPage = lazy(() => loadCalendar().then((module) => ({ default: module.CalendarPage })));
+const GalleriesPage = lazy(() => loadGalleries().then((module) => ({ default: module.GalleriesPage })));
+const ContentPage = lazy(() => loadContentPage().then((module) => ({ default: module.ContentPage })));
 
 function LoadingView() {
   const { t } = useTranslation();
@@ -63,10 +64,8 @@ function CurrentView() {
       return <GalleriesPage />;
     case "contact":
       return <ContactPage />;
-    case "page": {
-      const entry = view.pageId ? findPage(view.pageId) : undefined;
-      return <StubPage titleKey={entry?.titleKey ?? "notFound.title"} />;
-    }
+    case "page":
+      return <ContentPage />;
     case "article":
       return <ArticlePage />;
     case "notFound":
@@ -85,6 +84,8 @@ export default function App() {
     const preload = () => {
       void loadArticle();
       void loadCalendar();
+      void loadGalleries();
+      void loadContentPage();
     };
     if (typeof window.requestIdleCallback === "function") {
       const handle = window.requestIdleCallback(preload, { timeout: 4000 });

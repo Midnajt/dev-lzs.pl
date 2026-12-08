@@ -41,16 +41,28 @@ export type Document = {
   size?: number;
 };
 
-export type PageBlock = {
-  type: string;
-  [key: string]: unknown;
+export type PageDocumentItem = {
+  title: string;
+  url: string;
+  year?: number;
 };
 
-export type Page = {
-  id: string;
-  slug: string;
-  title: string;
-  blocks?: PageBlock[];
+export type PageLinkItem = {
+  label: string;
+  href: string;
+  external?: boolean;
+};
+
+export type PageContactItem = {
+  name: string;
+  role?: string;
+  email?: string;
+  phone?: string;
+};
+
+export type PageStatItem = {
+  label: string;
+  value: string;
 };
 
 export type Region = {
@@ -60,6 +72,31 @@ export type Region = {
   address?: string;
   email?: string;
   phone?: string;
+  www?: string;
+  president?: string;
+};
+
+export type HtmlBlock = { type: "html"; html: string };
+export type DocumentsBlock = { type: "documents"; items: PageDocumentItem[] };
+export type LinksBlock = { type: "links"; items: PageLinkItem[] };
+export type ContactsBlock = { type: "contacts"; items: PageContactItem[] };
+export type StatsBlock = { type: "stats"; items: PageStatItem[] };
+export type RegionBlock = { type: "region" } & Region;
+
+export type PageBlock =
+  | HtmlBlock
+  | DocumentsBlock
+  | LinksBlock
+  | ContactsBlock
+  | StatsBlock
+  | RegionBlock;
+
+export type Page = {
+  id: string;
+  slug: string;
+  title: string;
+  lead?: string;
+  blocks?: PageBlock[];
 };
 
 export type AlbumImage = {

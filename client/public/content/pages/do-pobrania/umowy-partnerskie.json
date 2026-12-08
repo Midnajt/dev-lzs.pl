@@ -1,0 +1,23 @@
+{
+  "id": "do-pobrania/umowy-partnerskie",
+  "slug": "umowy-partnerskie",
+  "title": "Umowy Partnerskie",
+  "lead": "Poniżej trójstronne porozumienie pomiędzy Krajowym Zrzeszeniem Ludowych Zespołów Sportowych, Związkiem Młodzieży Wiejskiej oraz Związkiem Ochotniczymi Strażami Pożarnymi Rzeczpospolitej Polskiej. Związk Ochotniczych…",
+  "blocks": [
+    {
+      "type": "documents",
+      "items": [
+        {
+          "title": "Porozumienie-o-wspolpracy-LZS-OSP-ZMW.pdf",
+          "url": "https://lzs.pl/wp-content/uploads/2017/04/Porozumienie-o-wspolpracy-LZS-OSP-ZMW.pdf",
+          "year": 2017
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p>Poniżej trójstronne porozumienie pomiędzy Krajowym Zrzeszeniem Ludowych Zespołów Sportowych, Związkiem Młodzieży Wiejskiej oraz Związkiem Ochotniczymi Strażami Pożarnymi Rzeczpospolitej Polskiej.</p>\n<p>Związk Ochotniczych Straży Pożarnych Rzeczpospolitej Polskiej</p>"
+    }
+  ],
+  "importedAt": "2026-12-08T21:32:34.666Z"
+}

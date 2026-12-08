@@ -295,7 +295,43 @@
     "monthEmpty": "W tym miesiącu nie ma imprez dla wybranych filtrów."
   },
   "galleries": {
-    "title": "Galerie"
+    "title": "Galerie",
+    "lead": "Albumy zdjęć z imprez Krajowego Zrzeszenia LZS.",
+    "yearsNav": "Wybór roku galerii",
+    "allYears": "Wszystkie",
+    "photoCount_one": "{{count}} zdjęcie",
+    "photoCount_few": "{{count}} zdjęcia",
+    "photoCount_many": "{{count}} zdjęć",
+    "photoCount_other": "{{count}} zdjęć",
+    "loading": "Ładowanie galerii…",
+    "error": "Nie udało się wczytać galerii.",
+    "retry": "Spróbuj ponownie",
+    "empty": "Brak albumów dla wybranego zakresu.",
+    "albumMissing": "Nie znaleziono tego albumu.",
+    "backToYear": "Wróć do galerii {{year}}",
+    "openPhoto": "Otwórz zdjęcie {{current}} z {{total}}",
+    "lightboxLabel": "{{title}}, zdjęcie {{current}} z {{total}}",
+    "lightboxStatus": "{{current}} / {{total}}",
+    "close": "Zamknij",
+    "prev": "Poprzednie zdjęcie",
+    "next": "Następne zdjęcie"
+  },
+  "contentPage": {
+    "loading": "Ładowanie treści…",
+    "error": "Nie udało się wczytać tej strony.",
+    "retry": "Spróbuj ponownie",
+    "missing": "Treść tej strony nie jest jeszcze dostępna.",
+    "documents": "Dokumenty do pobrania",
+    "links": "Powiązane strony",
+    "contacts": "Kontakty",
+    "stats": "W liczbach",
+    "region": "Dane kontaktowe",
+    "president": "Prezes",
+    "address": "Adres",
+    "phone": "Telefon",
+    "email": "E-mail",
+    "www": "Strona WWW",
+    "newTab": "(otwiera się w nowej karcie)"
   },
   "contact": {
     "title": "Kontakt"
@@ -354,6 +390,7 @@
     "calendarDesc": "Kalendarz zawodów Krajowego Zrzeszenia LZS.",
     "galleriesTitle": "Galerie — {{name}}",
     "galleriesDesc": "Galerie zdjęć Krajowego Zrzeszenia LZS.",
+    "galleriesYearDesc": "Galerie zdjęć {{year}} — {{name}}.",
     "contactTitle": "Kontakt — {{name}}",
     "contactDesc": "Kontakt z Krajowym Zrzeszeniem LZS.",
     "notFoundTitle": "Nie znaleziono strony — {{name}}",

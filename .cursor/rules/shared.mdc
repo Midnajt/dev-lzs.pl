@@ -54,6 +54,6 @@ Każdy raport: `.cursor/reports/temat_YYYYMMDD.md`.
 
 # Ostatnie zadania
 
-Etapy 1–8 są w kodzie: oprócz palety, mega-menu, paska dostępności, Bento i `DocumentCenter` działa kalendarz (`content/kalendarz.json` z flagą `demo`, lista, siatka miesiąca z klawiaturą, eksport `.ics`) i aktualności 2025–2026 (554 wpisy z `npm run import:news` w `content/news/index.json` i plikach miesięcznych, artykuł czyszczony DOMPurify).
-Następny jest etap 9 (galerie), potem 10 (podstrony `ContentPage`); klient musi dostarczyć prawdziwy kalendarz i liczbę medali, a zakres starszych wpisów można poszerzyć zmianą `after` w `scripts/import/news.mjs`.
-FTP bez zmian. Raport: `.cursor/reports/etapy_7-8_20261208.md`; przy białej stronie w dev zrestartuj `npm run dev`.
+Etapy 1–12 są w kodzie: etap 11 domknął SEO (`og-image.jpg`, DocumentMeta, sitemap z aktualnościami), brand-guard OK, Lighthouse a11y/SEO/BP 100; etap 12 ma instrukcję FTP w `DOCS/ftp-wdrozenie.md` i PR `cursor-agent` → `main` pod Pages.
+FTP na lzs.pl **bez zgody** — nie wdrażać; podgląd: https://midnajt.github.io/dev-lzs.pl/ po merge.
+`ContactPage` stub, kalendarz demo i medale od klienta; raport: `.cursor/reports/etapy_11-12_20261208.md`.

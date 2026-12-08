@@ -1,0 +1,1762 @@
+{
+  "importedAt": "2026-12-08T21:30:09.615Z",
+  "years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "albums": [
+    {
+      "id": "2026-243",
+      "slug": "final-centralny-15-ogolnopolskiego-turnieju-lzs-chlopcow-mala-pilkarska-kadra-cz",
+      "title": "Finał Centralny 15. Ogólnopolskiego Turnieju LZS Chłopców „Mała Piłkarska Kadra Czeka” Imienia Marka Procyszyna – Reńska Wieś, 30.06.-03.07.2026",
+      "year": 2026,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Fin_Cen_15_Ogol_Tur_LZS_Chl_MPKCz_Renska_Wies_30_06-03_07_2026/Colet.jpg",
+      "count": 35
+    },
+    {
+      "id": "2026-242",
+      "slug": "final-centralny-15-ogolnopolskiego-turnieju-lzs-dziewczat-mala-pilkarska-kadra-c",
+      "title": "Finał Centralny 15. Ogólnopolskiego Turnieju LZS Dziewcząt „Mała Piłkarska Kadra Czeka” im. Marka Procyszyna – Margonin, 27-30.06.2026",
+      "year": 2026,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Fin_Cen_15_Ogol_Turnieju_LZS_Dziew_MPKCz_Margonin_27-30_06_2026/732888936_1467608775169455_6342256607805844214_n.jpg",
+      "count": 54
+    },
+    {
+      "id": "2026-245",
+      "slug": "final-centralny-26-ogolnopolskiego-turnieju-lzs-dziewczat-pilkarska-kadra-czeka-",
+      "title": "Finał Centralny 26. Ogólnopolskiego Turnieju LZS Dziewcząt „Piłkarska Kadra Czeka” – Zamość, 05-08.07.2026",
+      "year": 2026,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Fin_Cen_26_Ogol_Tur_LZS_Dziew_PKCz_Zamosc_05-08_07_2026/742876939_1641005771358545_5325520880335205265_n.jpg",
+      "count": 57
+    },
+    {
+      "id": "2026-246",
+      "slug": "final-centralny-42-ogolnopolskiego-turnieju-lzs-chlopcow-pilkarska-kadra-czeka-i",
+      "title": "Finał Centralny 42. Ogólnopolskiego Turnieju LZS Chłopców „Piłkarska Kadra Czeka” im. Stanisława Tymowicza – Słubice, 09-12.07.2026",
+      "year": 2026,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Fin_Cen_42_Og_Tur_LZS_Chl_PKCz_Slubice_09-12_07_2026/745715569_1313541730766886_9014859719632504395_n.jpg",
+      "count": 47
+    },
+    {
+      "id": "2026-252",
+      "slug": "ii-mistrzostwa-krajowego-zrzeszenia-lzs-w-taekwondo-olimpijskim-swinoujscie-13-1",
+      "title": "II Mistrzostwa Krajowego Zrzeszenia LZS w Taekwondo Olimpijskim – Świnoujście, 13-15.11.2026",
+      "year": 2026,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/II_MKZLZS_w_Taekwondo_Olimpijskim_Swinoujscie_13-15_11_2026/907318050_1459548878893648_2823027104129366544_n.jpg",
+      "count": 39
+    },
+    {
+      "id": "2026-238",
+      "slug": "lzs-aktywna-wies-sport-rekreacja-relaks-mielno-2026",
+      "title": "LZS Aktywna Wieś „Sport – Rekreacja – Relaks” – Mielno 2026",
+      "year": 2026,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/LZS_Aktywna_Wies_Sport-Rekreacja-Relaks_Mielno_2026/IMG_2908.JPG",
+      "count": 41
+    },
+    {
+      "id": "2026-241",
+      "slug": "mistrzostwa-krajowego-zrzeszenia-lzs-u18-u20-i-u23-w-lekkoatletyce-zamosc-12-14-",
+      "title": "Mistrzostwa Krajowego Zrzeszenia LZS U18, U20 i U23 w lekkoatletyce – Zamość, 12-14.06.2026",
+      "year": 2026,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MKZLZS_U18_U20_U23_w_lekkoatletyce_Zamosc_2026/Mistrzostwa-Krajowego-Zrzeszenia-LZS-w-Zamosciu-1.jpg",
+      "count": 36
+    },
+    {
+      "id": "2026-253",
+      "slug": "mistrzostwa-krajowego-zrzeszenia-lzs-w-badmintonie-miasto-i-gmina-olsztyn-14-15-",
+      "title": "Mistrzostwa Krajowego Zrzeszenia LZS w Badmintonie Miasto i Gmina – Olsztyn, 14-15.11.2026",
+      "year": 2026,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MKZLZS_w_Badmintonie_Olsztyn_14-15_11_2026/913843435_1447291290952636_5091046558652933857_n.jpg",
+      "count": 49
+    },
+    {
+      "id": "2026-239",
+      "slug": "mistrzostwa-krajowego-zrzeszenia-lzs-w-kolarstwie-gorskim-mragowo-5-6-06-2026",
+      "title": "Mistrzostwa Krajowego Zrzeszenia LZS w Kolarstwie Górskim – Mrągowo, 5-6.06.2026",
+      "year": 2026,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MKZLZS_w_kol_gor_Mragowo_2026/719491217_122104604427353065_6074404184530526713_n.jpg",
+      "count": 51
+    },
+    {
+      "id": "2026-236",
+      "slug": "mistrzostwa-krajowego-zrzeszenia-lzs-w-kolarstwie-szosowym-juniorow-zlote-kolo-d",
+      "title": "Mistrzostwa Krajowego Zrzeszenia LZS w Kolarstwie Szosowym Juniorów „Złote Koło” – Dobczyce, 29-31.05.2026",
+      "year": 2026,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MKZLZS_Kol_Szos_Jun_Zlote_Kolo_Dobczyce_29-31_05_2026/709169415_1679745146431694_2124054532972892854_n.jpg",
+      "count": 41
+    },
+    {
+      "id": "2026-240",
+      "slug": "mistrzostwa-krajowego-zrzeszenia-lzs-w-kolarstwie-szosowym-mezczyzn-do-lat-14-i-",
+      "title": "Mistrzostwa Krajowego Zrzeszenia LZS w Kolarstwie Szosowym Mężczyzn do lat 14 i 16 Memoriał J. Halupczoka – Turawa, 06-07.06.2026",
+      "year": 2026,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MKZLZS_w_Kol_Szos_Mez_Turawa_06-07_06_2026/Turawa.jpg",
+      "count": 25
+    },
+    {
+      "id": "2026-237",
+      "slug": "mistrzostwa-krajowego-zrzeszenia-lzs-w-kolarstwie-torowym-kat-zaczka-zak-mlodzic",
+      "title": "Mistrzostwa Krajowego Zrzeszenia LZS w Kolarstwie Torowym kat. Żaczka, Żak, Młodziczka, Młodzik, Juniorka Młodsza i Junior Młodszy – Kalisz, 04.06.2026",
+      "year": 2026,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MKZLZS_w_kol_tor_Kalisz_2026/714599557_1518425630078441_7632222623119697_n.jpg",
+      "count": 30
+    },
+    {
+      "id": "2026-235",
+      "slug": "mistrzostwa-krajowego-zrzeszenia-lzs-we-wrotkarstwie-szybkim-tor-200-m-rss-arena",
+      "title": "Mistrzostwa Krajowego Zrzeszenia LZS we Wrotkarstwie Szybkim – tor 200 m RSS Arena Roztocze Tomaszów Lubelski, 01-02.05.2026",
+      "year": 2026,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MKZLZS_we_Wrot_Szyb_Tomaszow_Lub_01-02_05_2026/DSC02517.jpeg",
+      "count": 48
+    },
+    {
+      "id": "2026-251",
+      "slug": "mistrzostwa-kz-lzs-w-biegach-przelajowych-zerkow-23-24-10-2026",
+      "title": "Mistrzostwa KZ LZS w Biegach Przełajowych – Żerków, 23-24.10.2026",
+      "year": 2026,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MKZLZS_w_Biegach_Przelajowych_Zerkow_23-24_10_2026/865483857_1125092510011019_3269479722414731107_n.jpg",
+      "count": 24
+    },
+    {
+      "id": "2026-232",
+      "slug": "otwarte-mistrzostwa-krajowego-zrzeszenia-lzs-w-biegach-narciarskich-tomaszow-lub",
+      "title": "Otwarte Mistrzostwa Krajowego Zrzeszenia LZS w Biegach Narciarskich – Tomaszów Lubelski/Siwa Dolina, 06.01.2026",
+      "year": 2026,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Otw_MKZLZS_w_Bieg_Nar_Tomaszow_Lubelski_06_01_2026/DSC05908.jpeg",
+      "count": 54
+    },
+    {
+      "id": "2026-244",
+      "slug": "v-ogolnopolski-turniej-mini-pilki-noznej-10-latkow-pn-wakacje-z-pilka-szukamy-pi",
+      "title": "V Ogólnopolski Turniej Mini Piłki Nożnej 10-latków pn. „Wakacje z Piłką – Szukamy Piłkarskich Janków” – Siedlce, 5-7.07.2026",
+      "year": 2026,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/V_Ogol_Tur_Mini_Pilki_Noz_10-lat_Wak_z_Pilka_Szuk_Pilk_Jank_Siedlce_5-7_07_2026/739782127_1921696075166618_7261601228630746828_n.jpg",
+      "count": 65
+    },
+    {
+      "id": "2026-247",
+      "slug": "xxvi-otwarte-mistrzostwe-krajowego-zrzeszenia-lzs-w-kajakarstwie-regaty-dzieci-o",
+      "title": "XXVI Otwarte Mistrzostwe Krajowego Zrzeszenia LZS w Kajakarstwie – Regaty Dzieci o Puchar Burmistrza Miasta Trzcianki – Trzcianka, 12.09.2026",
+      "year": 2026,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/XXVI_Otw_MKZLZS_Kajak_Regaty_Dzieci_Trzcianka_12_09_2026/808374852_1609600254204713_8480006792727744834_n.jpg",
+      "count": 49
+    },
+    {
+      "id": "2026-249",
+      "slug": "xxx-cross-trzezwosci-suchowola-27-09-2026",
+      "title": "XXX Cross Trzeźwości – Suchowola, 27.09.2026",
+      "year": 2026,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/XXX_Cross_Trzezwosci_Suchowola_27_09_2026/833779977_1743735737752640_4038608297055419250_n.jpg",
+      "count": 45
+    },
+    {
+      "id": "2026-250",
+      "slug": "xxxi-ogolnopolskie-masowe-biegi-przelajowe-zrzeszenia-lzs-im-wojciecha-swiatka-w",
+      "title": "XXXI Ogólnopolskie Masowe Biegi Przełajowe Zrzeszenia LZS im. Wojciecha Świątka – Wolbórz, 03.10.2026",
+      "year": 2026,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/XXXI_Ogol_Mas_Bieg_Przel_ZLZS_Wolborz_03_10_2026/835014434_1552872273533300_7426005927025007624_n.jpg",
+      "count": 29
+    },
+    {
+      "id": "2025-205",
+      "slug": "14-ogolnopolski-turniej-lzs-w-pilce-noznej-dziewczat-mala-pilkarska-kadra-czeka-",
+      "title": "14. Ogólnopolski Turniej LZS w Piłce Nożnej Dziewcząt Mała Piłkarska Kadra Czeka im. Marka Procyszyna – Finał Centralny – Reńska Wieś, 01-04.07.2025",
+      "year": 2025,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MPKCz_%20Renska_Wies_Final_Centralny_2025/516415730_1459089572100017_5685527314692596089_n.jpg",
+      "count": 48
+    },
+    {
+      "id": "2025-207",
+      "slug": "41-ogolnopolski-turniej-lzs-chlopcow-pilkarska-kadra-czeka-im-stanislawa-tymowic",
+      "title": "41. Ogólnopolski Turniej LZS Chłopców Piłkarska Kadra Czeka im. Stanisława Tymowicza – Finał Centralny – Słubice, 10-13.07.2025",
+      "year": 2025,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/41_PKCz_Chl_Slubice_2025/517341365_1306915168103622_1758937757472425394_n.jpg",
+      "count": 43
+    },
+    {
+      "id": "2025-211",
+      "slug": "69-miedzynarodowy-wyscig-kolarski-orlikow-przyjazni-polsko-ukrainskiej-im-mieczy",
+      "title": "69. Międzynarodowy Wyścig Kolarski „Orlików” Przyjaźni Polsko–Ukraińskiej im. Mieczysława Brzezińskiego – Zamość, 17-20.08.2025",
+      "year": 2025,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/69_Miedz_Wysc_Kol_Orlikow_Przyj_Pol-Ukr_2025/536272349_1169795595174488_2859365912164302460_n.jpg",
+      "count": 43
+    },
+    {
+      "id": "2025-231",
+      "slug": "druzynowe-mistrzostwa-polski-ludowych-zespolow-sportowych-w-kickboxingu-luzino-5",
+      "title": "Drużynowe Mistrzostwa Polski Ludowych Zespołów Sportowych w Kickboxingu – Luzino, 5-6.12.2025",
+      "year": 2025,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Druzynowe_MPLZS_w_Kickboxingu_Luzino_5-6_12_2025/596654251_1408423667741977_2389070778141390337_n.jpg",
+      "count": 37
+    },
+    {
+      "id": "2025-208",
+      "slug": "final-centralny-14-ogolnopolskiego-turnieju-lzs-chlopcow-mala-pilkarska-kadra-cz",
+      "title": "Finał Centralny 14. Ogólnopolskiego Turnieju LZS Chłopców „Mała Piłkarska Kadra Czeka” im. Marka Procyszyna – Nidzica, 07-10.07.2025",
+      "year": 2025,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MPKCz_Chlopcow_Nidzica_7-10_07_2025/514338314_750037290914988_9056631502971100864_n.jpg",
+      "count": 51
+    },
+    {
+      "id": "2025-209",
+      "slug": "final-centralny-25-ogolnopolskiego-turnieju-lzs-dziewczat-pilkarska-kadra-czeka-",
+      "title": "Finał Centralny 25. Ogólnopolskiego Turnieju LZS Dziewcząt „Piłkarska Kadra Czeka” – Zamość, 08-11.07.2025",
+      "year": 2025,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/PKCz_Dziewczat_Zamosc_08-11_07_2025/518007637_1138471394973575_4551602554357574755_n.jpg",
+      "count": 50
+    },
+    {
+      "id": "2025-230",
+      "slug": "final-centralny-42-ogolnopolskiej-olimpiady-wiedzy-turystyczno-krajoznawczej-lzs",
+      "title": "Finał Centralny 42. Ogólnopolskiej Olimpiady Wiedzy Turystyczno-Krajoznawczej LZS pn. „POLSKA – UNIA EUROPEJSKA – FRANCJA” – Zakopane, 7-9.11.2025",
+      "year": 2025,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Olimpiada_Zakopane_7-9_11_2025/581770336_1403312335132760_8676779984590512378_n.jpg",
+      "count": 60
+    },
+    {
+      "id": "2025-210",
+      "slug": "final-centralny-67-ogolnopolskiego-masowego-turnieju-szachowego-lzs-o-zlota-wiez",
+      "title": "Finał Centralny 67. Ogólnopolskiego Masowego Turnieju Szachowego LZS o „Złotą Wieżę” – Augustów, 20-26.07.2025",
+      "year": 2025,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Zlota_Wieza_20-26_07_2025/521661298_1302741371856524_5214375780408667414_n.jpg",
+      "count": 53
+    },
+    {
+      "id": "2025-212",
+      "slug": "final-centralny-iv-ogolnopolskiego-turnieju-mini-pilki-noznej-10-latkow-pn-wakac",
+      "title": "Finał Centralny IV Ogólnopolskiego Turnieju Mini Piłki Nożnej 10-latków pn. „Wakacje z Piłką – Szukamy Piłkarskich Janków” – Białystok, 05-07.08.2025",
+      "year": 2025,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/IV_Og_Tur_Mini_Pilki_Noznej_Szukamy_Pilkarskich_Jankow_Bialystok_2025/529794487_1311894070941254_89561387528441003_n.jpg",
+      "count": 40
+    },
+    {
+      "id": "2025-206",
+      "slug": "i-mistrzostwa-kz-lzs-dzieci-w-skokach-na-igelicie-i-kombinacji-norweskiej-memori",
+      "title": "I Mistrzostwa KZ LZS Dzieci w skokach na igelicie i kombinacji norweskiej „Memoriał Henryka Pasko” – Wisła, 11.07.2025",
+      "year": 2025,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MKZLZS_Dzieci_w_skokach_narciarskich_i_komb_nor_2025/504379821_774122364956527_6553487445777109503_n.jpg",
+      "count": 58
+    },
+    {
+      "id": "2025-227",
+      "slug": "ii-ogolnopolski-zlot-sportowo-turystyczny-lzs-aktywna-wies-podlasie-piekne-i-bez",
+      "title": "II Ogólnopolski Zlot Sportowo-Turystyczny LZS AKTYWNA WIEŚ Podlasie Piękne i Bezpieczne – Zielony Żubr – Sokółka, 3-5.10.2025",
+      "year": 2025,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/II_Ogol_Zlot_Sport-Tur_LZS_Akt_Wies_Zielony_Zubr_Sokolka_2025/556633846_1364926822304645_1637052537628605271_n.jpg",
+      "count": 38
+    },
+    {
+      "id": "2025-216",
+      "slug": "iii-biebrzanski-roller-cup-mikicin-14-09-2025",
+      "title": "III Biebrzański Roller Cup – Mikicin, 14.09.2025",
+      "year": 2025,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/III_Biebrzanski_Roller_Cup_Mikicin_14_09_2025/547409031_1202599898577826_8658732959007030501_n.jpg",
+      "count": 37
+    },
+    {
+      "id": "2025-213",
+      "slug": "iv-ogolnopolskie-igrzyska-lzs-aktywna-wies-wladyslawowo-starzyna-lebcz-12-14-09-",
+      "title": "IV Ogólnopolskie Igrzyska LZS Aktywna Wieś – Władysławowo-Starzyna-Łebcz, 12-14.09.2025",
+      "year": 2025,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/IV_Ogol_Ig_LZS_Akt_Wies_Wladyslawowo-Starzyna-Lebcz_2025/Rozpoczecie/547105719_1348571573940170_1140153501614002430_n.jpg",
+      "count": 79
+    },
+    {
+      "id": "2025-204",
+      "slug": "mistrzostwa-krajowego-zrzeszenia-lzs-w-kolarstwie-gorskim-tuchow-21-22-06-2025",
+      "title": "Mistrzostwa Krajowego Zrzeszenia LZS w Kolarstwie Górskim – Tuchów, 21-22.06.2025",
+      "year": 2025,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MKZLZS_w_kol_gorskim_Tuchow_2025/DSC_3705_Watermarked.jpg",
+      "count": 30
+    },
+    {
+      "id": "2025-228",
+      "slug": "mistrzostwa-krajowego-zrzeszenia-lzs-w-kolarstwie-przelajowym-slubice-25-26-10-2",
+      "title": "Mistrzostwa Krajowego Zrzeszenia LZS w Kolarstwie Przełajowym – Słubice, 25-26.10.2025",
+      "year": 2025,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MKZLZS_w_Kol_Przel_Slubice_25-26_10_2025/571360577_1172410294984141_3724546264317405900_n.jpg",
+      "count": 38
+    },
+    {
+      "id": "2025-196",
+      "slug": "mistrzostwa-krajowego-zrzeszenia-lzs-w-kolarstwie-szosowym-kobiet-puchar-polski-",
+      "title": "Mistrzostwa Krajowego Zrzeszenia LZS w Kolarstwie Szosowym Kobiet, Puchar Polski w Kolarstwie Szosowym, EOOM – Dąbki–Barzowice, 23-25.05.2025",
+      "year": 2025,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MKZLZS_Kol_Szos_Kob_Puch_Pol_Kol_Szos_EOOM_Dabki–Barzowice_23-25_05_2025/493410589_1268504755284711_4110480285661378980_n.jpg",
+      "count": 31
+    },
+    {
+      "id": "2025-197",
+      "slug": "mistrzostwa-krajowego-zrzeszenia-lzs-w-lekkiej-atletyce-bialystok-30-05-1-06-202",
+      "title": "Mistrzostwa Krajowego Zrzeszenia LZS w Lekkiej Atletyce – Białystok, 30.05-1.06.2025",
+      "year": 2025,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MKZLZS_LA_Bialystok_30_05-1_06_2025/503569021_1146650673931425_2404368564126193213_n.jpg",
+      "count": 55
+    },
+    {
+      "id": "2025-198",
+      "slug": "mistrzostwa-krajowego-zrzeszenia-lzs-w-podnoszeniu-ciezarow-do-lat-15-i-17-ciech",
+      "title": "Mistrzostwa Krajowego Zrzeszenia LZS w Podnoszeniu Ciężarów do lat 15 i 17 – Ciechanów, 28.05-31.05.2025",
+      "year": 2025,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MKZLZS_Pod_Ciez_U15_U17_k_m_Ciechanow_28_05-31_05_2025/502481029_3197097573780068_2490214000591846263_n.jpg",
+      "count": 26
+    },
+    {
+      "id": "2025-199",
+      "slug": "mistrzostwa-krajowego-zrzeszenia-lzs-w-tenisie-stolowym-do-lat-11-13-15-19-i-22-",
+      "title": "Mistrzostwa Krajowego Zrzeszenia LZS w Tenisie Stołowym do lat 11, 13, 15, 19 i 22 – Brzeg Dolny, 13-15.06.2025",
+      "year": 2025,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MKZLZS_Ten_St_Brzeg_Dolny_13-15_06_2025/IMG_0695.JPG",
+      "count": 27
+    },
+    {
+      "id": "2025-194",
+      "slug": "mistrzostwa-krajowego-zrzeszenia-lzs-we-wrotkarstwie-szybkim-tomaszow-lubelski-0",
+      "title": "Mistrzostwa Krajowego Zrzeszenia LZS we Wrotkarstwie Szybkim – Tomaszów Lubelski, 01-02.05.2025",
+      "year": 2025,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MKZLZS_Wrotk_Szyb_Tomaszow_Lub_01-02_05_2025/DSC08296.jpg",
+      "count": 44
+    },
+    {
+      "id": "2025-181",
+      "slug": "mistrzostwa-kz-lzs-w-biegach-narciarskich-tomaszow-lubelski-14-15-02-2025",
+      "title": "Mistrzostwa KZ LZS w Biegach Narciarskich – Tomaszów Lubelski, 14-15.02.2025",
+      "year": 2025,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Mistrzostwa_LZS_w%20Bieg_Nar_Siwa_Dolina_14-15_02_2025/481174237_1164436375687025_2897461123373747403_n.jpg",
+      "count": 18
+    },
+    {
+      "id": "2025-195",
+      "slug": "mistrzostwa-kz-lzs-w-kolarstwie-szosowym-juniorow-xliii-edycja-wyscigu-kolarskie",
+      "title": "Mistrzostwa KZ LZS w Kolarstwie Szosowym Juniorów – XLIII Edycja Wyścigu Kolarskiego „Złote Koło” – Dobczyce, 23-25.05.2025",
+      "year": 2025,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MKZLZS_Kol_Szos_Jun_XLIII_Zlote_Kolo_Dobczyce_23-25_05_2025/500640816_687703484047400_1123993764989723177_n.jpg",
+      "count": 36
+    },
+    {
+      "id": "2025-201",
+      "slug": "ogolnopolski-zlot-rodzinny-lzs-aktywna-wies-mielno-12-15-06-2025",
+      "title": "Ogólnopolski Zlot Rodzinny LZS – Aktywna Wieś – Mielno, 12-15.06.2025",
+      "year": 2025,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Og_Zlot_Rodz_LZS_Akt_Wies_Mielno_12-15_06_2025/IMG_0705.JPG",
+      "count": 57
+    },
+    {
+      "id": "2025-229",
+      "slug": "ogolnopolskie-zawody-mistrzostwa-kz-lzs-w-biegach-przelajowych-do-lat-15-17-19-2",
+      "title": "Ogólnopolskie Zawody – Mistrzostwa KZ LZS w Biegach Przełajowych do lat 15, 17, 19, 22 i Dzieci – Biała Podlaska, 7-8.11.2025",
+      "year": 2025,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Ogol_Zaw_MKZLZS_w_Bieg_Przel_Biala_Podlaska_7-8_11_2025/il20251110_948976173_xlarge.jpg",
+      "count": 21
+    },
+    {
+      "id": "2025-234",
+      "slug": "podsumowanie-roku-2025-kz-lzs-wspolzawodnictwo-sportowe-warszawa-15-12-2025",
+      "title": "Podsumowanie roku 2025 KZ LZS – współzawodnictwo sportowe – Warszawa, 15.12.2025",
+      "year": 2025,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Podsum_roku_2025_KZLZS_wspolzaw_sport_Warszawa_15_12_2025/598656539_1432422015555125_6324610176268138129_n.jpg",
+      "count": 26
+    },
+    {
+      "id": "2025-233",
+      "slug": "podsumowanie-rzadowego-programu-klub-2025-warszawa-14-15-12-2025",
+      "title": "Podsumowanie Rządowego Programu KLUB 2025 – Warszawa, 14-15.12.2025",
+      "year": 2025,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Podsum_Rzad_Prog_KLUB_2025_Warszawa/20251215175517-small.jpg",
+      "count": 67
+    },
+    {
+      "id": "2025-214",
+      "slug": "xvi-bieg-rolnika-toczylowo-20-09-2025",
+      "title": "XVI Bieg Rolnika – Toczyłowo, 20.09.2025",
+      "year": 2025,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/XVI_Bieg_Rolnika_Toczylowo_20_09_2025/551982294_1268121815342691_6131580566771080096_n.jpg",
+      "count": 24
+    },
+    {
+      "id": "2025-215",
+      "slug": "xxix-cross-trzezwosci-szlakiem-bl-ks-jerzego-popieluszki-suchowola-21-09-2025",
+      "title": "XXIX Cross Trzeźwości Szlakiem bł. ks. Jerzego Popiełuszki – Suchowola, 21.09.2025",
+      "year": 2025,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/XXIX_Cross_Trzezwosci_Suchowola_21_09_2025/550470778_736470959347207_8183006043062326730_n.jpg",
+      "count": 51
+    },
+    {
+      "id": "2025-202",
+      "slug": "xxv-otwarte-mistrzostwa-kz-lzs-w-kajakarstwie-wolsztyn-20-21-06-2025",
+      "title": "XXV Otwarte Mistrzostwa KZ LZS w Kajakarstwie – Wolsztyn, 20-21.06.2025",
+      "year": 2025,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/XXV_Ot_MKZLZS_Kajak_Wolsztyn_20-21_06_2025/510530821_1140337771457925_596540574716865023_n.jpg",
+      "count": 36
+    },
+    {
+      "id": "2025-219",
+      "slug": "xxvii-ogolnopolski-pieszy-zlot-ekologiczny-bory-tucholskie-2025-pila-mlyn-26-28-",
+      "title": "XXVII Ogólnopolski Pieszy Zlot Ekologiczny „Bory Tucholskie 2025” – Piła Młyn, 26-28.09.2025",
+      "year": 2025,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/XXVII_Ogol_Piesz_Zlot_Eko_Bory_Tucholskie_Pila_Mlyn_26-28_09_2025/554045483_778588748360303_5299673248120944752_n.jpg",
+      "count": 36
+    },
+    {
+      "id": "2025-226",
+      "slug": "xxviii-ogolnopolskie-igrzyska-lzs-final-centralny-wloclawek-rozpoczecie-28-30-08",
+      "title": "XXVIII Ogólnopolskie Igrzyska LZS – Finał Centralny – Włocławek – Rozpoczęcie – 28-30.08.2025",
+      "year": 2025,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Igrzyska_LZS_Wloclawek_2025_Rozpoczecie/540711318_2880381142161028_4767146725004674606_n.jpg",
+      "count": 17
+    },
+    {
+      "id": "2025-224",
+      "slug": "xxviii-ogolnopolskie-igrzyska-lzs-wloclawek-2025-mistrzostwa-kz-lzs-w-lekkiej-at",
+      "title": "XXVIII Ogólnopolskie Igrzyska LZS Włocławek 2025 – Mistrzostwa KZ LZS w Lekkiej Atletyce do lat 16 – 28-30.08.2025",
+      "year": 2025,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Igrzyska_LZS_Wloclawek_2025_Lekkoatletyka/541902030_1333311955466132_3117196209306506195_n.jpg",
+      "count": 36
+    },
+    {
+      "id": "2025-222",
+      "slug": "xxviii-ogolnopolskie-igrzyska-lzs-wloclawek-2025-mistrzostwa-kz-lzs-w-podnoszeni",
+      "title": "XXVIII Ogólnopolskie Igrzyska LZS Włocławek 2025 – Mistrzostwa KZ LZS w Podnoszeniu Ciężarów do lat 20 i Open – 28-30.08.2025",
+      "year": 2025,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Igrzyska_LZS_Wloclawek_2025_Podnoszenie_ciezarow/541266599_1218048143685392_4123832030872389569_n.jpg",
+      "count": 11
+    },
+    {
+      "id": "2025-223",
+      "slug": "xxviii-ogolnopolskie-igrzyska-lzs-wloclawek-2025-mistrzostwa-kz-lzs-w-zapasach-s",
+      "title": "XXVIII Ogólnopolskie Igrzyska LZS Włocławek 2025 – Mistrzostwa KZ LZS w Zapasach styl wolny, klasyczny i Kobiet do lat 17, 20 i 23 – 28-30.08.2025",
+      "year": 2025,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Igrzyska_LZS_Wloclawek_2025_Zapasy/539781670_1332213638909297_5111482219333020825_n.jpg",
+      "count": 38
+    },
+    {
+      "id": "2025-225",
+      "slug": "xxviii-ogolnopolskie-igrzyska-lzs-wloclawek-2025-rekreacja-i-integracja-28-30-08",
+      "title": "XXVIII Ogólnopolskie Igrzyska LZS Włocławek 2025 – Rekreacja i Integracja, 28-30.08.2025",
+      "year": 2025,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Igrzyska_LZS_Wloclawek_2025_Rekreacja/541717282_1333330498797611_3750302842636461723_n.jpg",
+      "count": 37
+    },
+    {
+      "id": "2025-193",
+      "slug": "xxx-ogolnopolski-podhalanski-rajd-narciarski-bialy-dunajec-6-9-03-2025",
+      "title": "XXX Ogólnopolski Podhalański Rajd Narciarski – Biały Dunajec, 6-9.03.2025",
+      "year": 2025,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/XXX_Ogol_Podh_Rajd_Nar_Bialy_Dunajec_6-9_03_2025/480749642_1081666190666892_5037529108836528795_n.jpg",
+      "count": 18
+    },
+    {
+      "id": "2025-221",
+      "slug": "xxx-ogolnopolskie-masowe-biegi-przelajowe-lzs-im-wojciecha-swiatka-wolborz-04-10",
+      "title": "XXX Ogólnopolskie Masowe Biegi Przełajowe LZS im. Wojciecha Świątka – Wolbórz 04.10.2025",
+      "year": 2025,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/XXX_Ogol_Mas_Bieg_Przel_LZS_Wolborz_2025/557635101_1234419298711934_2646609030316921293_n.jpg",
+      "count": 24
+    },
+    {
+      "id": "2024-170",
+      "slug": "13-ogolnopolski-turniej-lzs-w-pilce-noznej-chlopcow-mala-pilkarska-kadra-czeka-i",
+      "title": "13. Ogólnopolski Turniej LZS w Piłce Nożnej Chłopców Mała Piłkarska Kadra Czeka im. Marka Procyszyna – Reńska Wieś, 3-6.07.2024",
+      "year": 2024,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/13_Ogol_Tur_LZS_w_PN_Chlop_MPKCz_Renska_Wies_3-6_07_2024/449992296_892556766241803_4208477054859991728_n.jpg",
+      "count": 32
+    },
+    {
+      "id": "2024-169",
+      "slug": "13-ogolnopolski-turniej-lzs-w-pilce-noznej-dziewczat-mala-pilkarska-kadra-czeka-",
+      "title": "13. Ogólnopolski Turniej LZS w Piłce Nożnej Dziewcząt Mała Piłkarska Kadra Czeka im. Marka Procyszyna – Siedlce, 27-30.06.2024",
+      "year": 2024,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/13_Ogol_Tur_LZS_w_PN_Dziew_MPKCz_Siedlce_27-30_06_2024/20240627-202130_n.jpg",
+      "count": 37
+    },
+    {
+      "id": "2024-191",
+      "slug": "40-jubileuszowy-ogolnopolski-turniej-chlopcow-pilkarska-kadra-czeka-im-stanislaw",
+      "title": "40. Jubileuszowy Ogólnopolski Turniej Chłopców „Piłkarska Kadra Czeka” im. Stanisława Tymowicza - Finał Centralny pod honorowym patronatem Marszałka Województwa Lubuskiego Marcina Jabłońskiego i Wojewody Lubuskiego Marka Cebuli – Słubice, 11-14.07.2024",
+      "year": 2024,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/40_jub_og_tur_chl_pkcz_fin_cen_slubice_11-14_07_2024/dsc03063_easy-resize_com_.jpg",
+      "count": 26
+    },
+    {
+      "id": "2024-178",
+      "slug": "aktywny-senior-lzs-mielno-26-29-09-2024",
+      "title": "AKTYWNY SENIOR LZS – Mielno, 26-29.09.2024",
+      "year": 2024,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Aktywny_senior_Mielno_2024/IMG_6918.JPG",
+      "count": 40
+    },
+    {
+      "id": "2024-192",
+      "slug": "final-centralny-24-ogolnopolskiego-turnieju-lzs-w-pilce-noznej-dziewczat-pilkars",
+      "title": "Finał Centralny 24 Ogólnopolskiego Turnieju LZS w Piłce Nożnej Dziewcząt „Piłkarska Kadra Czeka” – Zamość, 14-17.07.2024",
+      "year": 2024,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/fin_cen_24_ogol_tur_lzs_pn_dziew_pkcz_zamosc_14-17_07_2024/451499282_1010439257748536_3152791238709768355_n.jpg",
+      "count": 23
+    },
+    {
+      "id": "2024-172",
+      "slug": "final-centralny-66-ogolnopolskiego-masowego-turnieju-szachowego-lzs-o-zlota-wiez",
+      "title": "Finał Centralny 66. Ogólnopolskiego Masowego Turnieju Szachowego LZS o „Złotą Wieżę” – Zamość, 17-23.07.2024",
+      "year": 2024,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Zlota_Wieza_Zamosc_2024/20240719_090225.jpg",
+      "count": 38
+    },
+    {
+      "id": "2024-171",
+      "slug": "iii-ogolnopolski-turniej-mini-pilki-noznej-10-latkow-pn-wakacje-z-pilka-szukamy-",
+      "title": "III Ogólnopolski Turniej Mini Piłki Nożnej 10-latków pn. „Wakacje z Piłką – Szukamy Piłkarskich Janków” – Łódź (Stadion RTS Widzew), 12-14.07.2024",
+      "year": 2024,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/III_Ogol_Tur_Mini_PN_10-latko_Janki_Lodz_12-14_07_2024/450534951_888786286608572_5973389973354712477_n.jpg",
+      "count": 51
+    },
+    {
+      "id": "2024-177",
+      "slug": "iii-ogolnopolskie-igrzyska-aktywna-wies-wolsztyn-20-22-09-2024",
+      "title": "III Ogólnopolskie Igrzyska Aktywna Wieś – Wolsztyn, 20-22.09.2024",
+      "year": 2024,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Aktywna_Wies_Wolsztyn_2024/Rozpoczecie/460989213_935844695236064_7726035403117057374_n.jpg",
+      "count": 68
+    },
+    {
+      "id": "2024-187",
+      "slug": "mistrzostwa-krajowego-zrzeszenia-lzs-do-lat-17-w-podnoszeniu-ciezarow-nowy-tomys",
+      "title": "Mistrzostwa Krajowego Zrzeszenia LZS do lat 17 w Podnoszeniu Ciężarów – Nowy Tomyśl, 8-10.11.2024",
+      "year": 2024,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/mkzlzs_w_podn_ciezar_nowy_tomysl_8-10_11_2024/467235495_1075150784620439_144626892365033686_n.jpg",
+      "count": 10
+    },
+    {
+      "id": "2024-185",
+      "slug": "mistrzostwa-krajowego-zrzeszenia-lzs-w-kolarstwie-przelajowym-slubice-26-27-10-2",
+      "title": "Mistrzostwa Krajowego Zrzeszenia LZS w Kolarstwie Przełajowym – Słubice, 26-27.10.2024",
+      "year": 2024,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/mkzlzs_w_kol_przel_slubice_26-27_10_2024/465040616_1077312317732765_2865333633230781844_n.jpg",
+      "count": 33
+    },
+    {
+      "id": "2024-163",
+      "slug": "mistrzostwa-krajowego-zrzeszenia-lzs-w-zapasach-kobiet-do-lat-17-20-i-23-siedlce",
+      "title": "Mistrzostwa Krajowego Zrzeszenia LZS w Zapasach Kobiet do lat 17, 20 i 23 – Siedlce – Stok Lacki, 22-24.03.2024",
+      "year": 2024,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MKZLZS_Zap_Kob_17_20_23_Siedlce_Stok_Lacki_22-24_03_2024/432472989_914225540708111_3311035858027783097_n.jpg",
+      "count": 19
+    },
+    {
+      "id": "2024-186",
+      "slug": "ogolnopolskie-zawody-mistrzostwa-krajowego-zrzeszenia-lzs-w-kolarstwie-torowym-d",
+      "title": "Ogólnopolskie Zawody – Mistrzostwa Krajowego Zrzeszenia LZS w Kolarstwie Torowym do lat 15, 17 i 23 – Pruszków, 19-20.10.2024",
+      "year": 2024,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/og_zaw_mkzlzs_w_kol_tor_pruszkow_19-20_10_2024/463832242_1095168569283336_5174507638339589464_n.jpg",
+      "count": 13
+    },
+    {
+      "id": "2024-173",
+      "slug": "ogolnopolskie-zawody-mistrzostwa-krajowego-zrzeszenia-lzs-w-lucznictwie-do-lat-1",
+      "title": "Ogólnopolskie Zawody – Mistrzostwa Krajowego Zrzeszenia LZS w Łucznictwie do lat 17, 20 i 23 – Bukowiec, 24-25.08.2024",
+      "year": 2024,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Ogol_Zaw_MKZLZS_w_Luczn_Bukowiec_24-25_08_2024/456672514_418919417873127_357912110368446620_n.jpg",
+      "count": 34
+    },
+    {
+      "id": "2024-168",
+      "slug": "ogolnopolskie-zawody-mistrzostwa-kz-lzs-w-kolarstwie-gorskim-do-lat-14-16-18-i-2",
+      "title": "Ogólnopolskie Zawody – Mistrzostwa KZ LZS w Kolarstwie Górskim do lat 14, 16, 18 i 22 – Tuchów – Siedliska, 08.06.2024",
+      "year": 2024,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MKZLZS_Kol_Gor_Siedliska_08_06_2024/IMG_4243.jpg",
+      "count": 37
+    },
+    {
+      "id": "2024-182",
+      "slug": "ogolnopolskie-zawody-mistrzostwa-kz-lzs-w-kolarstwie-szosowym-do-lat-23-68-miedz",
+      "title": "Ogólnopolskie Zawody – Mistrzostwa KZ LZS w Kolarstwie Szosowym do lat 23 – 68. Międzynarodowy Wyścig Kolarski Przyjaźni Polsko-Ukraińskiej im. Mieczysława Brzezińskiego – Zamość, 06-09.08.2024",
+      "year": 2024,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/68_miedz_wys_kol_przyjaz_pol-ukr_zamosc_06-09_08_2024/454737662_888795416607842_7426658168459119269_n.jpg",
+      "count": 18
+    },
+    {
+      "id": "2024-166",
+      "slug": "ogolnopolskie-zawody-mistrzostwa-kz-lzs-w-kolarstwie-szosowym-kobiet-do-lat-16-i",
+      "title": "Ogólnopolskie Zawody – Mistrzostwa KZ LZS w Kolarstwie Szosowym Kobiet do lat 16 i 23 – Darłowo, 31.05-02.06.2024",
+      "year": 2024,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MKZLZS_w_Kol_Szos_K_do_16_23_Darlowo_31_05-02_06_2024/441889474_973979584517173_3308209898312504532_n.jpg",
+      "count": 35
+    },
+    {
+      "id": "2024-184",
+      "slug": "ogolnopolskie-zawody-mistrzostwa-kz-lzs-w-kolarstwie-szosowym-mezczyzn-do-lat-14",
+      "title": "Ogólnopolskie Zawody – Mistrzostwa KZ LZS w Kolarstwie Szosowym mężczyzn do lat 14 i 16 – Memoriał J. Halupczoka – Turawa, 01-02.06.2024",
+      "year": 2024,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/og_zaw_mkzlzs_w_kol_szos_mez_m_halupczoka_turawa_01-02_06_2024/memorial_halupczoka_2024_6.jpg",
+      "count": 17
+    },
+    {
+      "id": "2024-190",
+      "slug": "ogolnopolskie-zawody-mistrzostwa-kz-lzs-w-lekkiej-atletyce-do-lat-18-20-i-23-wlo",
+      "title": "Ogólnopolskie Zawody – Mistrzostwa KZ LZS w Lekkiej Atletyce do lat 18, 20 i 23 – Włocławek, 07-08.06.2024",
+      "year": 2024,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/og_zaw_mkzlzs_la_wloclawek_07-08_06_2024/il20240608_849539499_large.jpg",
+      "count": 23
+    },
+    {
+      "id": "2024-176",
+      "slug": "ogolnopolskie-zawody-mistrzostwa-kz-lzs-w-zapasach-w-stylu-klasycznym-do-lat-14-",
+      "title": "Ogólnopolskie Zawody – Mistrzostwa KZ LZS w Zapasach w stylu klasycznym do lat 14 – Żary, 6-7.09.2024",
+      "year": 2024,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Ogol_Zaw_MKZLZS_w_Zap_st_kl_do_lat_14_Zary_6-7_09_2024/458557290_1021220799804283_6677780613248154461_n.jpg",
+      "count": 14
+    },
+    {
+      "id": "2024-165",
+      "slug": "ogolnopolskie-zawody-mistrzostwa-kz-lzs-w-kolarstwie-szosowym-do-lat-18-zlote-ko",
+      "title": "Ogólnopolskie Zawody Mistrzostwa KZ LZS w Kolarstwie Szosowym do lat 18 „Złote Koło” XLII edycja – Dobczyce, 24-26.05.2024",
+      "year": 2024,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Ogol_Zaw_MKZLZS_Kol_Szos_Zlote_Kolo_Dobczyce_%2024-26_05_2024/441462416_1044147687365562_4204704121136676578_n.jpg",
+      "count": 38
+    },
+    {
+      "id": "2024-188",
+      "slug": "ogolnopolskie-zawody-mistrzostwa-kz-lzs-w-zapasach-mlodzikow-w-stylu-wolnym-plew",
+      "title": "Ogólnopolskie Zawody Mistrzostwa KZ LZS w Zapasach Młodzików w Stylu Wolnym – Plewiska, 20-21.09.2024",
+      "year": 2024,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/ogol_zaw_mkzlzs_w_zap_mlodz_st_wol_plewiska_20-21_09_2024/460926245_1006151884856863_6893584803876470977_n.jpg",
+      "count": 12
+    },
+    {
+      "id": "2024-183",
+      "slug": "ogolnopolskie-zawody-xxiv-otwarte-mistrzostwa-kz-lzs-w-kajakarstwie-do-lat-14-16",
+      "title": "Ogólnopolskie Zawody XXIV Otwarte Mistrzostwa KZ LZS w Kajakarstwie do lat 14, 16 i 18 – Chełmża, 13-14.09.2024",
+      "year": 2024,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/og_zaw_xxiv_ot_mkzlzs_w_kajak_do_lat_14_16_18_chelmza_13-14_09_2024/il20240916_868191209_xlarge.jpg",
+      "count": 12
+    },
+    {
+      "id": "2024-180",
+      "slug": "otwarte-mistrzostwa-krajowego-zrzeszenia-lzs-w-warcabach-100-polowych-lututow-27",
+      "title": "Otwarte Mistrzostwa Krajowego Zrzeszenia LZS w Warcabach 100. polowych – Lututów, 27-30.12.2024",
+      "year": 2024,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MKZLZS_w_Warc_100-pol_Lututow_27-30_12_2024/Warcaby_310.jpg",
+      "count": 21
+    },
+    {
+      "id": "2024-162",
+      "slug": "otwarte-mistrzostwa-polski-zrzeszenia-lzs-w-biegach-narciarskich-siwa-dolina-tom",
+      "title": "Otwarte Mistrzostwa Polski Zrzeszenia LZS w Biegach Narciarskich — Siwa Dolina/Tomaszów Lubelski, 27.01.2024",
+      "year": 2024,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MP_LZS_w_Bieg_Nar_Tomaszow_Lubelski_27_01_2024/421677771_767179105436141_3945974465128794866_n.jpg",
+      "count": 34
+    },
+    {
+      "id": "2024-164",
+      "slug": "torowe-otwarte-ogolnopolskie-zawody-mistrzostwa-kz-lzs-we-wrotkarstwie-szybkim-t",
+      "title": "Torowe Otwarte Ogólnopolskie Zawody – Mistrzostwa KZ LZS we Wrotkarstwie Szybkim – Tomaszów Lubelski, 1-2.05.2024",
+      "year": 2024,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Tor_Ot_Og_Zaw_MKZLZS_Wrotk_Szybkim_Tomaszow_Lub_2024/20240501_115234(0).jpg",
+      "count": 42
+    },
+    {
+      "id": "2024-179",
+      "slug": "xxix-ogolnopolskie-masowe-biegi-przelajowe-zrzeszenia-ludowych-zespolow-sportowy",
+      "title": "XXIX Ogólnopolskie Masowe Biegi Przełajowe Zrzeszenia Ludowych Zespołów Sportowych im. Wojciecha Świątka – Wolbórz, 05.10.2024",
+      "year": 2024,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/XXIX_Ogol_Mas_Bieg_Przel_ZLZS_Wolborz_05_10_2024/462445178_948151800672020_4868337971817831114_n.jpg",
+      "count": 19
+    },
+    {
+      "id": "2024-189",
+      "slug": "xxvii-ogolnopolskie-igrzyska-lzs-bloki-rekreacyjny-sportowy-i-integracyjny-spala",
+      "title": "XXVII Ogólnopolskie Igrzyska LZS (bloki: rekreacyjny, sportowy i integracyjny) – Spała, 29-31.08.2024",
+      "year": 2024,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/xxvii_ogol_ig_lzs_blok_rek_sport_integ_spala_29-31_08_2024/inne/457440107_939062028262512_5180118038170069083_n.jpg",
+      "count": 57
+    },
+    {
+      "id": "2023-156",
+      "slug": "12-ogolnopolski-turniej-lzs-dziewczat-w-pilce-noznej-mala-pilkarska-kadra-czeka-",
+      "title": "12 Ogólnopolski Turniej LZS Dziewcząt w Piłce Nożnej „Mała Piłkarska Kadra Czeka” imienia Marka Procyszyna – Reńska Wieś, 4-7.07.2023",
+      "year": 2023,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/12_Ogol_Tur_LZS_Dziew_MPKCz_Renska_Wies_4-7_07_2023/347410974_950719292937050_8015006615093221220_n.jpg",
+      "count": 29
+    },
+    {
+      "id": "2023-152",
+      "slug": "aktywny-senior-lzs-mielno-18-21-05-2023",
+      "title": "Aktywny Senior LZS – Mielno, 18-21.05.2023",
+      "year": 2023,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Aktywny_Senior_LZS_Mielno_18-21_05_2023/20230519_100454.jpg",
+      "count": 27
+    },
+    {
+      "id": "2023-153",
+      "slug": "aktywny-senior-lzs-mielno-8-11-06-2023",
+      "title": "Aktywny Senior LZS – Mielno, 8-11.06.2023",
+      "year": 2023,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Aktywny_Senior_LZS_Mielno_8-11_06_2023/20230610_122814.jpg",
+      "count": 16
+    },
+    {
+      "id": "2023-159",
+      "slug": "aktywny-senior-lzs-mielno-28-09-1-10-2023",
+      "title": "Aktywny Senior LZS — Mielno, 28.09-1.10.2023",
+      "year": 2023,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Aktywny_Senior_LZS_28_09-1_10_2023/384993426_797316899065643_6206352032270387043_n.jpg",
+      "count": 22
+    },
+    {
+      "id": "2023-161",
+      "slug": "final-centralny-40-ogolnopolskiej-olimpiady-wiedzy-turystyczno-krajoznawczej-lzs",
+      "title": "Finał Centralny 40 Ogólnopolskiej Olimpiady Wiedzy Turystyczno-Krajoznawczej LZS pn. „POLSKA – UNIA EUROPEJSKA i KRAJE EUROPY” – Zakopane, 10-12.11.2023",
+      "year": 2023,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Final_Cen_40_Ogol_Olimpiady_Wiedzy_Tur-Kraj_LZS_Zakopane_10-12_11_2023/367475696_823866409744025_1507499314932647139_n.jpg",
+      "count": 34
+    },
+    {
+      "id": "2023-157",
+      "slug": "final-centralny-65-ogolnopolskiego-masowego-turnieju-szachowego-lzs-o-zlota-wiez",
+      "title": "Finał Centralny 65. Ogólnopolskiego Masowego Turnieju Szachowego LZS o „Złotą Wieżę” – Opinogóra, 10-16.07.2023",
+      "year": 2023,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Fin_Cen_65_Zlota_Wieza_Opinogora_10-16_07_2023/359250490_727289629201094_1894632045248324949_n.jpg",
+      "count": 36
+    },
+    {
+      "id": "2023-175",
+      "slug": "final-centralny-xxvi-ogolnopolskich-igrzysk-lzs-oraz-ogolnopolskich-imprez-sport",
+      "title": "Finał Centralny XXVI Ogólnopolskich Igrzysk LZS oraz Ogólnopolskich Imprez Sportowych – Mistrzostw Polski Zrzeszenia LZS – Białystok, 24-26.08.2023",
+      "year": 2023,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Igrzyska_LZS_Bialystok_2023/Rozpoczecie/366976139_667401165413936_4882136194742654983_n.jpg",
+      "count": 134
+    },
+    {
+      "id": "2023-143",
+      "slug": "mistrzostwa-polski-zrzeszenia-lzs-w-biegach-przelajowych-stargard-10-11-03-2023",
+      "title": "Mistrzostwa Polski Zrzeszenia LZS w Biegach Przełajowych – Stargard, 10-11.03.2023",
+      "year": 2023,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MP_ZLZS_w_Bieg_Przelaj_Stargard_10-11_03_2023/334962334_173707495434125_7179550121507588121_n.jpg",
+      "count": 40
+    },
+    {
+      "id": "2023-155",
+      "slug": "mistrzostwa-polski-zrzeszenia-lzs-w-kolarstwie-gorskim-kobiet-i-mezczyzn-w-kat-m",
+      "title": "Mistrzostwa Polski Zrzeszenia LZS w Kolarstwie Górskim kobiet i mężczyzn w kat. młodzik, junior młodszy, junior i orlik – Siedliska, 02.07.2023",
+      "year": 2023,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MP_ZLZS_Kol_Gor_K_i_M_Siedliska_02_07_2023/347277652_294244049663387_1513450735551913832_n.jpg",
+      "count": 28
+    },
+    {
+      "id": "2023-160",
+      "slug": "mistrzostwa-polski-zrzeszenia-lzs-w-kolarstwie-przelajowym-turawa-27-28-10-2023",
+      "title": "Mistrzostwa Polski Zrzeszenia LZS w Kolarstwie Przełajowym – Turawa, 27-28.10.2023",
+      "year": 2023,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MPZLZS_w_Kol_Przel_Turawa_27-28_10_2023/396716056_817463640384302_3310252016926778036_n.jpg",
+      "count": 24
+    },
+    {
+      "id": "2023-146",
+      "slug": "mistrzostwa-polski-zrzeszenia-lzs-w-kolarstwie-szosowym-junior-oacute-w-dobczyce",
+      "title": "Mistrzostwa Polski Zrzeszenia LZS w Kolarstwie Szosowym Junior&oacute;w – Dobczyce, 26-28.05.2023 Fot. Krzywański Photography — http://dkpcycling.com",
+      "year": 2023,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MPZLZS_w_Kol_Szos_Jun_Dobczyce_26-28_05_2023/348654980_558484723147451_3609423764721550206_n.jpg",
+      "count": 30
+    },
+    {
+      "id": "2023-151",
+      "slug": "mistrzostwa-polski-zrzeszenia-lzs-w-kolarstwie-szosowym-kobiet-dabki-jaroslawiec",
+      "title": "Mistrzostwa Polski Zrzeszenia LZS w Kolarstwie Szosowym Kobiet – Dąbki-Jarosławiec 2-4.06.2023",
+      "year": 2023,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MPZLZS_Kol_Szos_Kob_Dabki-Jaroslawiec_2-4_06_2023/351392750_551793743818797_3976563843948139110_n.jpg",
+      "count": 24
+    },
+    {
+      "id": "2023-150",
+      "slug": "mistrzostwa-polski-zrzeszenia-lzs-w-kolarstwie-szosowym-mezczyzn-w-kat-junior-ml",
+      "title": "Mistrzostwa Polski Zrzeszenia LZS w Kolarstwie Szosowym Mężczyzn w kat. Junior Młodszy i Młodzik, Memoriał Joachima Halupczoka – Turawa, 3-4.06.2023",
+      "year": 2023,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MPZLZS_w_Kol_Szos_M_Turawa_3-4_06_2023/PP-Turawa_RR_0101.jpg",
+      "count": 31
+    },
+    {
+      "id": "2023-154",
+      "slug": "mistrzostwa-polski-zrzeszenia-lzs-w-lekkiej-atletyce-u-18-i-u-20-pila-09-11-06-2",
+      "title": "Mistrzostwa Polski Zrzeszenia LZS w Lekkiej Atletyce U-18 i U-20 – Piła, 09-11.06.2023",
+      "year": 2023,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MPZLZS_LA_U-18_U-20_Pila_09-11_06_2023/Rozpoczecie_i_wreczanie_medali/353632992_294797839549138_1294760190795033647_n.jpg",
+      "count": 43
+    },
+    {
+      "id": "2023-158",
+      "slug": "mistrzostwa-polski-zrzeszenia-lzs-w-lucznictwie-mlodziezowcow-juniorow-i-junioro",
+      "title": "Mistrzostwa Polski Zrzeszenia LZS w Łucznictwie Młodzieżowców, Juniorów i Juniorów Młodszych – Kielce, 19-20.08.2023",
+      "year": 2023,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MP_ZLZS_w_Lucznictwie_Kielce_19-20_08_2023/367433978_769307055199961_9170717348250565163_n.jpg",
+      "count": 17
+    },
+    {
+      "id": "2023-144",
+      "slug": "mistrzostwa-polski-zrzeszenia-lzs-w-zapasach-mlodzik-oacute-w-w-stylu-wolnym-ple",
+      "title": "Mistrzostwa Polski Zrzeszenia LZS w Zapasach Młodzik&oacute;w w Stylu Wolnym – Plewiska, 17-18.03.2023",
+      "year": 2023,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MPZLZS_Zap_Mlodz_St_Wol_Plewiska_17-18_03_2023/337302621_748679910238154_4406522132959926304_n.jpg",
+      "count": 36
+    },
+    {
+      "id": "2023-145",
+      "slug": "mistrzostwa-zrzeszenia-ludowe-zespoly-sportowe-w-kolarstwie-torowym-pruszk-oacut",
+      "title": "Mistrzostwa Zrzeszenia Ludowe Zespoły Sportowe w Kolarstwie Torowym – Pruszk&oacute;w, 4-5.04.2023",
+      "year": 2023,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MZLZS_w_Kol_Tor_Pruszkow_4-5_04_2023/339805570_919206845990138_500823494306181585_n.jpg",
+      "count": 30
+    },
+    {
+      "id": "2023-139",
+      "slug": "otwarte-mistrzostwa-polski-zrzeszenia-lzs-w-biegach-narciarskich-siwa-dolina-osi",
+      "title": "Otwarte Mistrzostwa Polski Zrzeszenia LZS w Biegach Narciarskich – Siwa Dolina – OSiR Tomasovia, 18.02.2023",
+      "year": 2023,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MPZLZS_w_Bieg_Nar_Siwa_Dolina_OSiR_Tomasovia_18_02_2023/DSC00008.jpg",
+      "count": 39
+    },
+    {
+      "id": "2022-119",
+      "slug": "11-og-oacute-lnopolski-turniej-lzs-w-pilce-noznej-chlopc-oacute-w-mala-pilkarska",
+      "title": "11 Og&oacute;lnopolski Turniej LZS w Piłce Nożnej Chłopc&oacute;w Mała Piłkarska Kadra Czeka im. Marka Procyszyna – Reńska Wieś, 6-9.07.2022",
+      "year": 2022,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/11_Ogol_Tur_LZS_PN_Chlop_MPKCz_Renska_Wies_6-9_07_2022/292031401_556982182812454_3181389767138420135_n.jpg",
+      "count": 13
+    },
+    {
+      "id": "2022-118",
+      "slug": "11-og-oacute-lnopolski-turniej-lzs-w-pilce-noznej-dziewczat-mala-pilkarska-kadra",
+      "title": "11 Og&oacute;lnopolski Turniej LZS w Piłce Nożnej Dziewcząt Mała Piłkarska Kadra Czeka im. Marka Procyszyna – Zamość, 10-13.07.2022",
+      "year": 2022,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/11_Ogol_Tur_LZS_w_PN_Dziew_MPKCz_Zamosc_10-13_07_2022/293780948_5592420757444380_4516148823944145110_n.jpg",
+      "count": 34
+    },
+    {
+      "id": "2022-121",
+      "slug": "22-og-oacute-lnopolski-turniej-lzs-dziewczat-bdquo-pilkarska-kadra-czeka-rdquo-z",
+      "title": "22 Og&oacute;lnopolski Turniej LZS Dziewcząt &bdquo;Piłkarska Kadra Czeka&rdquo; – Zamość, 18-21.07.2022",
+      "year": 2022,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/22_Ogol_Tur_LZS_Dziew_PKCz_Zamosc_18-21_07_2022/294924167_5616325175053938_8431103389978172353_n.jpg",
+      "count": 41
+    },
+    {
+      "id": "2022-120",
+      "slug": "38-og-oacute-lnopolski-turniej-lzs-chlopc-oacute-w-bdquo-pilkarska-kadra-czeka-r",
+      "title": "38. Og&oacute;lnopolski Turniej LZS Chłopc&oacute;w &bdquo;Piłkarska Kadra Czeka&rdquo; im. Stanisława Tymowicza – Zamość, 25-29.07.2022",
+      "year": 2022,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/38_Ogol_Tur_LZS_Chlop_PKCz_Zamosc_25-29_07_2022/294924901_5626946993991756_119562267024113583_n.jpg",
+      "count": 37
+    },
+    {
+      "id": "2022-141",
+      "slug": "64-og-oacute-lnopolski-masowy-turniej-szachowy-lzs-o-bdquo-zlota-wieze-rdquo-opi",
+      "title": "64. Og&oacute;lnopolski Masowy Turniej Szachowy LZS o &bdquo;Złotą Wieżę&rdquo; – Opinog&oacute;ra, 11-17.07.2022",
+      "year": 2022,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/64_Ogol_Mas_Tur_Szach_LZS_o_Zlota_Wieze_Opinogora_11-17_07_2022/293460907_2022164451299499_1979628646433563658_n.jpg",
+      "count": 37
+    },
+    {
+      "id": "2022-122",
+      "slug": "66-miedzynarodowy-wyscig-kolarski-orlik-oacute-w-bdquo-przyjazni-polsko-ukrainsk",
+      "title": "66 Międzynarodowy Wyścig Kolarski Orlik&oacute;w &bdquo;Przyjaźni Polsko-Ukraińskiej&rdquo;– Zamość, 09-12.08.2022",
+      "year": 2022,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/66_Miedzy_Wys_Kol_Orlik_Przyj_Pol-Ukr_Zamosc_09-12_08_2022/Otwarcie/298502267_5668741143145674_8225262333849670368_n.jpg",
+      "count": 34
+    },
+    {
+      "id": "2022-111",
+      "slug": "aktywny-senior-lzs-mielno-26-29-05-2022",
+      "title": "Aktywny Senior LZS – Mielno 26-29.05.2022",
+      "year": 2022,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Akt_Senior_LZS_Mielno_26-29_05_2022/IMG_9003.JPG",
+      "count": 31
+    },
+    {
+      "id": "2022-142",
+      "slug": "final-centralny-xxxix-og-oacute-lnopolskiej-olimpiady-wiedzy-turystyczno-krajozn",
+      "title": "Finał Centralny XXXIX Og&oacute;lnopolskiej Olimpiady Wiedzy Turystyczno-Krajoznawczej LZS pn. &bdquo;POLSKA – CZECHY – UNIA EUROPEJSKA&rdquo; – Zakopane, 4-6.11.2022",
+      "year": 2022,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Fin_Cen_XXXIX_Ogol_Olimp_Wiedz_Tur-Kraj_Zakopane_4-6_11_2022/313189816_552295040234498_1273861974815940767_n.jpg",
+      "count": 28
+    },
+    {
+      "id": "2022-130",
+      "slug": "final-zadania-pn-bdquo-promowanie-i-upowszechnianie-aktywnosci-fizycznej-poprzez",
+      "title": "Finał zadania pn. &bdquo;Promowanie i upowszechnianie aktywności fizycznej poprzez wyr&oacute;żnienie najlepszych projekt&oacute;w realizowanych w środowisku wiejskim&rdquo; – zawody sportowe Białowieża, 10. 12. 2022. Fot. Stanisław Wrzesiński",
+      "year": 2022,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Final_konkursu_Promowanie_i_upowszech_Bialowieza_2022/DSC_0027.JPG",
+      "count": 27
+    },
+    {
+      "id": "2022-113",
+      "slug": "i-og-oacute-lnopolski-turniej-pilki-noznej-kzlzs-orlik-oacute-w-e1-bdquo-wakacje",
+      "title": "I Og&oacute;lnopolski Turniej Piłki Nożnej KZLZS Orlik&oacute;w E1 &bdquo;Wakacje z piłką – szukamy piłkarskich Jank&oacute;w…&rdquo; – Chorz&oacute;w, 18-20.08.2022",
+      "year": 2022,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Pilkarskie_Janki_2022/Piłkarskie_Janki_cz_I/DSC00002.JPG",
+      "count": 82
+    },
+    {
+      "id": "2022-103",
+      "slug": "mistrzostwa-krajowego-zrzeszenia-lzs-junior-oacute-w-bdquo-zlote-kolo-rdquo-xl-w",
+      "title": "Mistrzostwa Krajowego Zrzeszenia LZS Junior&oacute;w &bdquo;Złote Koło&rdquo; XL Wyścig Kolarski – Dobczyce, 27.05–29.05.2022 – Fot. Dariusz Krzywański — DKPCYCLING.COM",
+      "year": 2022,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Mistrzostwa_KZLZS_Jun_Zlote_Kolo_Dobczyce_27_05_29_05_2022/Dobczyce-IV__1475_1989.jpg",
+      "count": 31
+    },
+    {
+      "id": "2022-114",
+      "slug": "mistrzostwa-krajowego-zrzeszenia-lzs-w-biegach-przelajowych-zerk-oacute-w-4-5-03",
+      "title": "Mistrzostwa Krajowego Zrzeszenia LZS w Biegach Przełajowych – Żerk&oacute;w, 4-5.03.2022",
+      "year": 2022,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MKZLZS_Bieg_Przel_Zerkow_4-5_03_2022/DSC_0704.JPG.jpg",
+      "count": 20
+    },
+    {
+      "id": "2022-117",
+      "slug": "mistrzostwa-krajowego-zrzeszenia-lzs-w-kolarstwie-g-oacute-rskim-orawka-03-07-20",
+      "title": "Mistrzostwa Krajowego Zrzeszenia LZS w Kolarstwie G&oacute;rskim – Orawka, 03.07.2022",
+      "year": 2022,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MKZLZS_Kol_Gor_Orawka_03_07_2022/Puchar2022069.jpeg",
+      "count": 20
+    },
+    {
+      "id": "2022-104",
+      "slug": "mistrzostwa-krajowego-zrzeszenia-lzs-w-kolarstwie-szosowym-kobiet-dabki-jaroslaw",
+      "title": "Mistrzostwa Krajowego Zrzeszenia LZS w Kolarstwie Szosowym Kobiet – Dąbki–Jarosławiec, 3-5.06.2022",
+      "year": 2022,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MKZLZS_w_Kol_Szos_Kob_Dabki_Jaroslawiec_3-5_06_2022/286328801_5173144356055893_4157000974850165264_n.jpg",
+      "count": 20
+    },
+    {
+      "id": "2022-115",
+      "slug": "mistrzostwa-krajowego-zrzeszenia-lzs-w-lekkiej-atletyce-bialystok-03-05-06-2022",
+      "title": "Mistrzostwa Krajowego Zrzeszenia LZS w Lekkiej Atletyce – Białystok, 03-05.06.2022",
+      "year": 2022,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MKZLZS_LA_Bialystok_03-05_06_2022/DSC_0826.JPG",
+      "count": 38
+    },
+    {
+      "id": "2022-106",
+      "slug": "mistrzostwa-kz-lzs-w-zapasach-mlodzik-oacute-w-w-stylu-wolnym-stasz-oacute-w-10-",
+      "title": "Mistrzostwa KZ LZS w Zapasach Młodzik&oacute;w w Stylu Wolnym – Stasz&oacute;w, 10-11.06.2022",
+      "year": 2022,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MKZLZS_w_Zap_Mlodz_St_Wol_Staszow_10-11_06_2022/287511563_4958640300913380_4502913802131732811_n.jpg",
+      "count": 21
+    },
+    {
+      "id": "2022-116",
+      "slug": "mistrzostwa-polski-krajowego-zrzeszenia-lzs-w-tenisie-stolowym-ostr-oacute-da-17",
+      "title": "Mistrzostwa Polski Krajowego Zrzeszenia LZS w Tenisie Stołowym – Ostr&oacute;da, 17-18.06.2022",
+      "year": 2022,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MP_KZLZS_Ten_Stol_Ostroda_17-18_06_2022/288420220_3114207512242736_432825969897125554_n.jpg",
+      "count": 19
+    },
+    {
+      "id": "2022-128",
+      "slug": "og-oacute-lnopolskie-igrzyska-aktywna-wies-krasnobr-oacute-d-16-18-09-2022",
+      "title": "Og&oacute;lnopolskie Igrzyska Aktywna Wieś – Krasnobr&oacute;d, 16-18.09.2022",
+      "year": 2022,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Igrzyska_Aktywna_Wies_Krasnobrod_16-18_09_2022/rozne/307922585_1787502091594692_4517841251462755153_n.jpg",
+      "count": 65
+    },
+    {
+      "id": "2022-112",
+      "slug": "otwarcie-muzeum-sportu-wiejskiego-w-lebczu-zapraszamy-wszystkich-do-zwiedzania-3",
+      "title": "Otwarcie Muzeum Sportu Wiejskiego w Łebczu! Zapraszamy wszystkich do zwiedzania – 31.07.2022",
+      "year": 2022,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Otwarcie_Muzeum_Sportu_Wiejskiego_w_Lebczu_31_07_2022/Fot_z_otwarcia/296165776_2243936965774129_4740318226513846890_n.jpg",
+      "count": 34
+    },
+    {
+      "id": "2022-102",
+      "slug": "otwarte-mistrzostwa-krajowego-zrzeszenia-lzs-w-biegach-narciarskich-tomasz-oacut",
+      "title": "Otwarte Mistrzostwa Krajowego Zrzeszenia LZS w Biegach Narciarskich — Tomasz&oacute;w Lubelski/Siwa Dolina, 22.01.2022",
+      "year": 2022,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Otwarte_MKZLZS_w_bieg_nar_Tomaszow_Lubelski_Siwa_Dolina_22_01_2022/272055583_5091539337532527_1888134061171003690_n.jpg",
+      "count": 38
+    },
+    {
+      "id": "2022-129",
+      "slug": "otwarte-mistrzostwa-polski-ludowych-zespol-oacute-w-sportowych-we-wrotkarstwie-s",
+      "title": "Otwarte Mistrzostwa Polski Ludowych Zespoł&oacute;w Sportowych we Wrotkarstwie Szybkim – Suchowola, 24.09.2022",
+      "year": 2022,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MPLZS_we_Wrotkar_Szybkim_Suchowola_24_09_2022/293714516_5592398147446641_5342450507543208812_n.jpg",
+      "count": 32
+    },
+    {
+      "id": "2022-138",
+      "slug": "podsumowanie-roku-2022-kz-lzs-bialowieza-9-12-12-fot-s-wrzesinski-e-skalimowska-",
+      "title": "Podsumowanie roku 2022 KZ LZS – Białowieża 9-12.12. Fot. S.Wrzesiński, E.Skalimowska, J.Bernatowicz i WZ LZS w Poznaniu",
+      "year": 2022,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Podsumowanie_roku_2022_w_Bialowiezy/DSC_0239.JPG",
+      "count": 65
+    },
+    {
+      "id": "2022-105",
+      "slug": "xxii-otwarte-mistrzostwa-krajowego-zrzeszenia-lzs-junior-oacute-w-i-mlodzik-oacu",
+      "title": "XXII Otwarte Mistrzostwa Krajowego Zrzeszenia LZS Junior&oacute;w i Młodzik&oacute;w w Kajakarstwie – Wolsztyn-Molo, 04.06.2022",
+      "year": 2022,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/XXII_MKZLZS_Jun_i_Mlodz_w_Kajak_Wolsztyn-Molo_04_06_2022/20220604_103328.jpg",
+      "count": 30
+    },
+    {
+      "id": "2022-127",
+      "slug": "xxv-jubileuszowe-og-oacute-lnopolskie-igrzyska-lzs-slubice-2022-mistrzostwa-kraj-4",
+      "title": "XXV Jubileuszowe Og&oacute;lnopolskie Igrzyska LZS – Słubice 2022 – Mistrzostwa Krajowego Zrzeszenia LZS w lekkoatletyce U23 – fot. slubice24 Marcin Kiedrowicz, 25-27.08.2022",
+      "year": 2022,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/XXV_Jub_Ogol_Ig_LZS_Slubice2022_LA_23_25-27_08_2022/302101830_202853452085583_9042046588465516161_n.jpg",
+      "count": 26
+    },
+    {
+      "id": "2022-125",
+      "slug": "xxv-jubileuszowe-og-oacute-lnopolskie-igrzyska-lzs-slubice-2022-mistrzostwa-kraj-2",
+      "title": "XXV Jubileuszowe Og&oacute;lnopolskie Igrzyska LZS – Słubice 2022 – Mistrzostwa Krajowego Zrzeszenia LZS w podnoszeniu ciężar&oacute;w do lat 20 i 23 – fot. Wojew&oacute;dzkie Zrzeszenia LZS, 25-27.08.2022",
+      "year": 2022,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/XXV_Jub_Ogol_Ig_LZS_Slubice2022_pod_ciez_23_25-27_08_2022/302040296_5150105578431492_8832700746225735345_n.jpg",
+      "count": 12
+    },
+    {
+      "id": "2022-124",
+      "slug": "xxv-jubileuszowe-og-oacute-lnopolskie-igrzyska-lzs-slubice-2022-mistrzostwa-kraj",
+      "title": "XXV Jubileuszowe Og&oacute;lnopolskie Igrzyska LZS – Słubice 2022 – Mistrzostwa Krajowego Zrzeszenia LZS w siatk&oacute;wce plażowej – fot. slubice24 Marcin Kiedrowicz, 25-27.08.2022",
+      "year": 2022,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/XXV_Jub_Ogol_Ig_LZS_Slubice2022_w_siat_plaz_25-27_08_2022/olimpiada_lzs_rano_030.jpg",
+      "count": 17
+    },
+    {
+      "id": "2022-126",
+      "slug": "xxv-jubileuszowe-og-oacute-lnopolskie-igrzyska-lzs-slubice-2022-mistrzostwa-kraj-3",
+      "title": "XXV Jubileuszowe Og&oacute;lnopolskie Igrzyska LZS – Słubice 2022 – Mistrzostwa Krajowego Zrzeszenia LZS w zapasach kobiet, w zapasach mężczyzn styl wolny i klasyczny, fot. Wojew&oacute;dzkie Zrzeszenia LZS, 25-27.08.2022",
+      "year": 2022,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/XXV_Jub_Ogol_Ig_LZS_Slubice2022_zap_mez_st_wolny_i_klas_23_25-27_08_2022/301775993_576479547600271_7816673500780821160_n.jpg",
+      "count": 7
+    },
+    {
+      "id": "2022-123",
+      "slug": "xxv-jubileuszowe-og-oacute-lnopolskie-igrzyska-lzs-slubice-2022-uroczystosc-otwa",
+      "title": "XXV Jubileuszowe Og&oacute;lnopolskie Igrzyska LZS – Słubice 2022 – Uroczystość otwarcia, blok rekreacyjny i integracyjny – fot. slubice24 Marcin Kiedrowicz, Grzegorz Garbaciak, Wojew&oacute;dzkie Zrzeszenia LZS, 25-27.08.2022",
+      "year": 2022,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/XXV_Jub_Ogol_Ig_LZS_Slubice2022_otwar_rekr_integ_25-27_08_2022/Rozpoczecie/302094143_202855782085350_5791784464313269149_n.jpg",
+      "count": 73
+    },
+    {
+      "id": "2021-96",
+      "slug": "65-jubileuszowy-miedzynarodowy-wyscigu-kolarski-orlik-oacute-w-przyjazni-polsko-",
+      "title": "65. Jubileuszowy Międzynarodowy Wyścigu Kolarski Orlik&oacute;w Przyjaźni Polsko-Ukraińskiej – Zamość, 3-6.08.2021",
+      "year": 2021,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/65_Jub_Miedz_Wyscig_Kolar_Orlikow_Przyj_Pol-Ukr_Zamosc_3-6_08_2021/234044589_4518044528215347_6708131575965334740_n.jpg",
+      "count": 24
+    },
+    {
+      "id": "2021-78",
+      "slug": "europejska-mila-wolb-oacute-rz-07-05-2021",
+      "title": "Europejska Mila – Wolb&oacute;rz 07.05.2021",
+      "year": 2021,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Europejska_Mila_Wolborz_07_05_2021/IMG_4029.jpg",
+      "count": 48
+    },
+    {
+      "id": "2021-88",
+      "slug": "final-centralny-10-og-oacute-lnopolskiego-turnieju-lzs-dziewczat-mistrzostwa-kra",
+      "title": "Finał Centralny 10 Og&oacute;lnopolskiego Turnieju LZS Dziewcząt Mistrzostwa Krajowego Zrzeszenia LZS w Piłce Nożnej &bdquo;MPKCz&rdquo; im. Marka Procyszyna – Reńska Wieś, 30.06-02.07.2021",
+      "year": 2021,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Fin_Cen_10_Ogol_Tur_LZS_Dziew_MPKCZ_Renska_Wies_30_06-02_07_2021/Rozpoczecie/210663334_5718565124851836_9199097009918050696_n.jpg",
+      "count": 35
+    },
+    {
+      "id": "2021-91",
+      "slug": "final-centralny-10-og-oacute-lnopolskiego-turnieju-lzs-chlopc-oacute-w-mistrzost",
+      "title": "Finał Centralny 10. Og&oacute;lnopolskiego Turnieju LZS Chłopc&oacute;w Mistrzostw KZ LZS w Piłce Nożnej &bdquo;MPKCz&rdquo; im. Marka Procyszyna – Zamość, 19-21.07.2021",
+      "year": 2021,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Fin_Cen_10_Ogol_Tur_LZS_Chlop_MPKCz_Zamosc_19-21_07_2021/Rozpoczecie/220226828_4467588149927652_875444404093625019_n.jpg",
+      "count": 33
+    },
+    {
+      "id": "2021-89",
+      "slug": "final-centralny-21-og-oacute-lnopolskiego-turnieju-lzs-dziewczat-bdquo-pkcz-rdqu",
+      "title": "Finał Centralny 21 Og&oacute;lnopolskiego Turnieju LZS Dziewcząt &bdquo;PKCz&rdquo; Mistrzostw Krajowego Zrzeszenia LZS w Piłce Nożnej – Świdnica, 5-7.07.2021",
+      "year": 2021,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Fin_Cen_21_Ogol_Tur_LZS_Dziew_PKCz_Swidnica_5-7_07_2021/rozpoczecie/213357482_1758845284309446_775054224852382594_n.jpg",
+      "count": 27
+    },
+    {
+      "id": "2021-95",
+      "slug": "final-centralny-37-og-oacute-lnopolskiego-turnieju-lzs-chlopc-oacute-w-mistrzost",
+      "title": "Finał Centralny 37. Og&oacute;lnopolskiego Turnieju LZS Chłopc&oacute;w Mistrzostw KZ LZS w Piłce Nożnej &bdquo;PKCz&rdquo; im. Stanisława Tymowicza – Zamość, 27-29.07.2021",
+      "year": 2021,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Fin_Cen_37_Ogol_Turn_LZS_Chlop_PKCz_Zamosc_27-29_07_2021/Rozpoczecie/227521645_4490967760923024_7817872414113088648_n.jpg",
+      "count": 43
+    },
+    {
+      "id": "2021-90",
+      "slug": "finalu-centralnego-63-og-oacute-lnopolskiego-masowego-turnieju-szachowego-lzs-o-",
+      "title": "Finału Centralnego 63 Og&oacute;lnopolskiego Masowego Turnieju Szachowego LZS o &bdquo;Złotą Wieżę&rdquo; – Uniej&oacute;w, 12-17.07.2021",
+      "year": 2021,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Fin_Cen_63_Ogol_Tur_Szach_Zlota_Wieza_Uniejow_12-17_07_2021/Rozpoczecie/40211_b.jpg",
+      "count": 39
+    },
+    {
+      "id": "2021-75",
+      "slug": "komisja-kultury-fizycznej-sportu-i-turystyki-02-03-2021",
+      "title": "Komisja Kultury Fizycznej, Sportu i Turystyki – 02.03.2021",
+      "year": 2021,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Komisja_Kultury_Fizycznej_Sportu_i_Turystyki_02_03_2021/IMG_6459.jpg",
+      "count": 10
+    },
+    {
+      "id": "2021-81",
+      "slug": "mistrzostwa-krajowego-zrzeszenia-lzs-junior-oacute-w-bdquo-zlote-kolo-rdquo-w-ko",
+      "title": "Mistrzostwa Krajowego Zrzeszenia LZS Junior&oacute;w &bdquo;Złote Koło&rdquo; w Kolarstwie Szosowym XXXIX Wyścig Kolarski – Dobczyce, 28.05.2021",
+      "year": 2021,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MKZ_LZS_Jun_Zlote_Kolo_Kol_Szos_Dobczyce_28_05_2021/191245495_1984977344993030_8399953143783686026_n.jpg",
+      "count": 25
+    },
+    {
+      "id": "2021-79",
+      "slug": "mistrzostwa-krajowego-zrzeszenia-lzs-juniorek-i-junior-oacute-w-do-15-i-17-lat-w",
+      "title": "Mistrzostwa Krajowego Zrzeszenia LZS Juniorek i Junior&oacute;w do 15 i 17 lat w Podnoszeniu Ciężar&oacute;w – Siedlce, 13-16.05.2021 Fot. KZ LZS i Janusz Mazurek &bdquo;Życie Siedleckie&rdquo;",
+      "year": 2021,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MKZLZS_Jun_do_15_i_17_lat_w_Pod_Ciez_Siedlce_13-16_05_2021/IMG_6481.jpg",
+      "count": 46
+    },
+    {
+      "id": "2021-74",
+      "slug": "mistrzostwa-krajowego-zrzeszenia-lzs-w-biegach-przelajowych-zerk-oacute-w-5-6-03",
+      "title": "Mistrzostwa Krajowego Zrzeszenia LZS w Biegach Przełajowych – Żerk&oacute;w, 5-6.03.2021",
+      "year": 2021,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MKZLZS_w_biegach_przelaj_Zerkow_5-6_03_2021/dodatkowe_Zerkow/157821878_3649243308457966_7847215200416539990_o.jpg",
+      "count": 39
+    },
+    {
+      "id": "2021-99",
+      "slug": "mistrzostwa-krajowego-zrzeszenia-lzs-w-kolarstwie-przelajowym-szczekociny-14-11-",
+      "title": "Mistrzostwa Krajowego Zrzeszenia LZS w Kolarstwie Przełajowym — Szczekociny, 14.11.2021",
+      "year": 2021,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MKZLZS_w_Kol_Przel_Szczekociny_14_11_2021/257808350_3132402030324479_1368409571728746763_n.jpg",
+      "count": 30
+    },
+    {
+      "id": "2021-80",
+      "slug": "mistrzostwa-krajowego-zrzeszenia-lzs-w-kolarstwie-szosowym-kobiet-puchar-polski-",
+      "title": "Mistrzostwa Krajowego Zrzeszenia LZS w Kolarstwie Szosowym Kobiet, Puchar Polski w Kolarstwie Szosowym Kobiet – Dąbki – Jarosławiec, 29-30.05.2021",
+      "year": 2021,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MZ_LZS_w_Kol_Szos_Kob_Dabki_Jaroslawiec_2021/193674105_2407331059399349_5735556425804907844_n.jpg",
+      "count": 27
+    },
+    {
+      "id": "2021-83",
+      "slug": "mistrzostwa-krajowego-zrzeszenia-lzs-w-zapasach-mlodzik-oacute-w-w-stylu-wolnym-",
+      "title": "Mistrzostwa Krajowego Zrzeszenia LZS w Zapasach Młodzik&oacute;w w Stylu Wolnym – Milicz, 18-19.06.2021",
+      "year": 2021,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MKZ_LZS_w_Zap_Mlodzik_Styl_Wol_Milicz)18-19_06_2021/60d066e627c7a_p.jpg",
+      "count": 23
+    },
+    {
+      "id": "2021-82",
+      "slug": "mistrzostwa-polski-zrzeszenia-lzs-w-lekkiej-atletyce-u18-i-u20-slubice-04-06-06-",
+      "title": "Mistrzostwa Polski Zrzeszenia LZS w Lekkiej Atletyce U18 i U20 – Słubice, 04-06.06.2021",
+      "year": 2021,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MP_ZLZS_w_LA_U18_U20_Slubice_04-06_06_2021/IMG_6480.jpg",
+      "count": 47
+    },
+    {
+      "id": "2021-76",
+      "slug": "obchody-75-lecia-lzs-16-03-2021",
+      "title": "Obchody 75-lecia LZS – 16.03.2021",
+      "year": 2021,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Obchody_75_lecia_LZS_16_03_2021/Audycja_on-line_z_muzeum/01_134.jpg",
+      "count": 41
+    },
+    {
+      "id": "2021-84",
+      "slug": "obchody-75-lecia-lzs-na-pomorzu-luzino-18-06-2021",
+      "title": "Obchody 75-lecia LZS na Pomorzu – Luzino, 18.06.2021",
+      "year": 2021,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Obchody_75-lecia_LZS_na_Pomorzu_Luzino_18_06_2021/203012350_4652894148077420_3640584291597980722_n.jpg",
+      "count": 27
+    },
+    {
+      "id": "2021-101",
+      "slug": "podsumowanie-i-ogloszenie-wynik-oacute-w-zadania-pn-promowanie-i-upowszechnianie",
+      "title": "Podsumowanie i ogłoszenie wynik&oacute;w zadania pn. Promowanie i upowszechnianie aktywności fizycznej poprzez wyr&oacute;żnienie najlepszych projekt&oacute;w realizowanych w środowisku wiejskim – Uniej&oacute;w, 10-12.12.2021",
+      "year": 2021,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Podsum_i_oglosz_wynik_zad_Prom_i_upow_akt_fiz_Uniejow_10-12_12_2021/Wreczanie_nagrod/268283000_1589549941389909_8743835424452911864_n.jpg",
+      "count": 34
+    },
+    {
+      "id": "2021-100",
+      "slug": "podsumowanie-roku-2021-w-uniejowie-najlepsze-kluby-i-wojew-oacute-dzkie-zrzeszen",
+      "title": "Podsumowanie roku 2021 w Uniejowie — najlepsze kluby i wojew&oacute;dzkie zrzeszenia w sporcie wyczynowym – 12.12.2021",
+      "year": 2021,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Podsumowanie_2021_w_Uniejowie_12_12_2021/267791077_1589550214723215_534703219704294023_n.jpg",
+      "count": 23
+    },
+    {
+      "id": "2021-85",
+      "slug": "v-wojew-oacute-dzkie-igrzyska-lzs-o-puchar-marszalka-wojew-oacute-dztwa-pomorski",
+      "title": "V Wojew&oacute;dzkie Igrzyska LZS o Puchar Marszałka Wojew&oacute;dztwa Pomorskiego – Luzino, 19.06.2021",
+      "year": 2021,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/V_Woj_Igrzyska_LZS_Luzino_19_06_2021/203630994_4652893848077450_3127277088760818879_n.jpg",
+      "count": 28
+    },
+    {
+      "id": "2021-97",
+      "slug": "xxi-otwarte-mistrzostwa-krajowego-zrzeszenia-lzs-junior-oacute-w-i-mlodzik-oacut",
+      "title": "XXI Otwarte Mistrzostwa Krajowego Zrzeszenia LZS Junior&oacute;w i Młodzik&oacute;w w Kajakarstwie – Wolsztyn, 17-18.09.2021",
+      "year": 2021,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/XXI_Otwarte_MKZLZS_Jun_i_Mlodz_w_Kajak_Wolsztyn_17-18_09_2021/242421238_1528699707474933_952426626260151398_n.jpg",
+      "count": 28
+    },
+    {
+      "id": "2020-52",
+      "slug": "62-ogolnopolski-masowy-turniej-szachowy-lzs-o-zlota-wieze-kokotek-k-lublinca-27-",
+      "title": "62. Ogólnopolski Masowy Turniej Szachowy LZS o „Złotą Wieżę” – Kokotek k. Lublińca, 27.09-02.10.2020",
+      "year": 2020,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Zlota_Wieza_Kokotek_27_09-02_10_2020/1/P1150874.JPG",
+      "count": 41
+    },
+    {
+      "id": "2020-47",
+      "slug": "final-centralnych-xxiii-ogolnopolskich-igrzysk-lzs-ciechanow-27-29-08-2020",
+      "title": "Finał Centralnych XXIII Ogólnopolskich Igrzysk LZS – Ciechanów, 27-29.08.2020",
+      "year": 2020,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Igrzyska_Ciechanow_27-29_08_2020/Rozpoczecie/118603828_1241896376155269_9047548942410380942_o.jpg",
+      "count": 46
+    },
+    {
+      "id": "2020-57",
+      "slug": "glks-jezow-sudecki",
+      "title": "GLKS „Jeżów Sudecki”",
+      "year": 2020,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Fin_Online_impr_zdalnej_Prom_i_upowszech_akt_fiz_21_11_2020/GLKS_Jezow_Sudecki/jezow_1_68.jpg",
+      "count": 5
+    },
+    {
+      "id": "2020-58",
+      "slug": "glks-lot-konopiska",
+      "title": "GLKS „LOT” Konopiska",
+      "year": 2020,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Fin_Online_impr_zdalnej_Prom_i_upowszech_akt_fiz_21_11_2020/GLKS_LOT_Konopiska/lot_1_51.jpg",
+      "count": 15
+    },
+    {
+      "id": "2020-59",
+      "slug": "ks-orleta-gorzow-wielkopolski",
+      "title": "KS „Orlęta” Gorzów Wielkopolski",
+      "year": 2020,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Fin_Online_impr_zdalnej_Prom_i_upowszech_akt_fiz_21_11_2020/KS_Orleta_Gorzow_Wielkopolski/lubuskie_1_437.jpg",
+      "count": 14
+    },
+    {
+      "id": "2020-60",
+      "slug": "kts-k-gosrit-luzino",
+      "title": "KTS-K GOSRIT Luzino",
+      "year": 2020,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Fin_Online_impr_zdalnej_Prom_i_upowszech_akt_fiz_21_11_2020/KTS-KGOSRIT_Luzino/Luzino_247.jpg",
+      "count": 5
+    },
+    {
+      "id": "2020-66",
+      "slug": "l-uks-luks-w-borkowie-koscielnym",
+      "title": "L-UKS „LUKS” w Borkowie Kościelnym",
+      "year": 2020,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Fin_Online_impr_zdalnej_Prom_i_upowszech_akt_fiz_21_11_2020/L-UKS_LUKS_w_Borkowie_Koscielnym/Borkowo_97.jpg",
+      "count": 14
+    },
+    {
+      "id": "2020-72",
+      "slug": "lks-lotnik-kryspinow",
+      "title": "LKS „Lotnik” Kryspinów",
+      "year": 2020,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Fin_Online_impr_zdalnej_Prom_i_upowszech_akt_fiz_21_11_2020/LKS_Lotnik_Kryspinow/IMG_6883.JPG",
+      "count": 12
+    },
+    {
+      "id": "2020-61",
+      "slug": "lkt-mazury-mragowo",
+      "title": "LKT „Mazury” Mrągowo",
+      "year": 2020,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Fin_Online_impr_zdalnej_Prom_i_upowszech_akt_fiz_21_11_2020/LKT_Mazury_Mragowo/lkt_1_60.jpg",
+      "count": 12
+    },
+    {
+      "id": "2020-62",
+      "slug": "ludowy-klub-biegacza-rudnik",
+      "title": "Ludowy Klub Biegacza Rudnik",
+      "year": 2020,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Fin_Online_impr_zdalnej_Prom_i_upowszech_akt_fiz_21_11_2020/Ludowy_Klub_Biegacza_Rudnik/rudnik_93.jpg",
+      "count": 8
+    },
+    {
+      "id": "2020-63",
+      "slug": "luks-baltyk-dziwnow",
+      "title": "LUKS „Bałtyk” Dziwnów",
+      "year": 2020,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Fin_Online_impr_zdalnej_Prom_i_upowszech_akt_fiz_21_11_2020/LUKS_Baltyk_Dziwnow/baltyk_61.jpg",
+      "count": 20
+    },
+    {
+      "id": "2020-64",
+      "slug": "luks-goksit-suchowola",
+      "title": "LUKS „GOKSIT” Suchowola",
+      "year": 2020,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Fin_Online_impr_zdalnej_Prom_i_upowszech_akt_fiz_21_11_2020/LUKS_GOKSIT_Suchowola/Suchowola_1_110.jpg",
+      "count": 20
+    },
+    {
+      "id": "2020-65",
+      "slug": "luks-gryf-bujny",
+      "title": "LUKS „Gryf” Bujny",
+      "year": 2020,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Fin_Online_impr_zdalnej_Prom_i_upowszech_akt_fiz_21_11_2020/LUKS_Gryf_Bujny/gryf_105.jpg",
+      "count": 12
+    },
+    {
+      "id": "2020-67",
+      "slug": "lzs-tor-dobrzen-wielki",
+      "title": "LZS „TOR” Dobrzeń Wielki",
+      "year": 2020,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Fin_Online_impr_zdalnej_Prom_i_upowszech_akt_fiz_21_11_2020/LZS_TOR_Dobrzen_Wielki/tor_1_123.jpg",
+      "count": 10
+    },
+    {
+      "id": "2020-43",
+      "slug": "mistrzostwa-krajowego-zrzeszenia-lzs-juniorow-zlote-kolo-xxxviii-wyscig-kolarski",
+      "title": "Mistrzostwa Krajowego Zrzeszenia LZS juniorów „Złote Koło” XXXVIII Wyścig Kolarski – Dobczyce, 31.07–02.08.2020",
+      "year": 2020,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Wyscig_kolar_Dobczyce_2020/117181380_3115140591856000_3061263846160430669_n.jpg",
+      "count": 26
+    },
+    {
+      "id": "2020-39",
+      "slug": "mistrzostwa-krajowego-zrzeszenia-lzs-w-biegach-przelajowych-stargard-7-03-2020-2",
+      "title": "Mistrzostwa Krajowego Zrzeszenia LZS w biegach przełajowych – Stargard, 7.03.2020-2",
+      "year": 2020,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MKZLZS_w_biegach_przel_Stargard_7_03_2020/87799450_2441165242880846_2017803497113649152_o.jpg",
+      "count": 20
+    },
+    {
+      "id": "2020-44",
+      "slug": "mistrzostwa-krajowego-zrzeszenia-lzs-w-kolarstwie-gorskim-w-kategoriach-mlodzicz",
+      "title": "Mistrzostwa Krajowego Zrzeszenia LZS w Kolarstwie Górskim w kategoriach: Młodziczka, Młodzik, Juniorka Młodsza, Junior Młodszy, Juniorka, Junior, Orliczka, Orlik. – Orawka, 26.07.2020",
+      "year": 2020,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MTB_Orawka_2020/7c03c7f1f8f68c341ba2a0e9273ad5d4.jpg",
+      "count": 19
+    },
+    {
+      "id": "2020-55",
+      "slug": "mistrzostwa-krajowego-zrzeszenia-lzs-w-kolarstwie-szosowym-kobiet-dabki-jaroslaw",
+      "title": "Mistrzostwa Krajowego Zrzeszenia LZS w Kolarstwie Szosowym Kobiet – Dąbki – Jarosławiec, 10-11.10.2020",
+      "year": 2020,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MKZLZS_w_Kolar_Szos_Kob_Dabki_Jaroslawiec_10-11_10_2020/121166665_3384021834968163_5250095657974993240_o.jpg",
+      "count": 30
+    },
+    {
+      "id": "2020-49",
+      "slug": "mistrzostwa-krajowego-zrzeszenia-lzs-w-lucznictwie-zamosc-5-6-09-2020",
+      "title": "Mistrzostwa Krajowego Zrzeszenia LZS w Łucznictwie – Zamość, 5-6.09.2020",
+      "year": 2020,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MKZLZS_w_Lucznictwie_Zamosc_5-6_09_2020/119041872_3291141020923544_8596768887148053226_o.jpg",
+      "count": 22
+    },
+    {
+      "id": "2020-46",
+      "slug": "mistrzostwa-krajowego-zrzeszenia-lzs-w-pilce-noznej-chlopcow-mala-pilkarska-kadr",
+      "title": "Mistrzostwa Krajowego Zrzeszenia LZS w Piłce Nożnej Chłopców Mała Piłkarska Kadra Czeka im. Marka Procyszyna – Reńska Wieś, 24-26.08.2020",
+      "year": 2020,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MPKCZ_Renska_Wies_24-26_08_2020/118283782_2626428194337345_7841471027751144129_n.jpg",
+      "count": 19
+    },
+    {
+      "id": "2020-41",
+      "slug": "mistrzostwa-krajowego-zrzeszenia-lzs-w-pilce-noznej-chlopcow-pilkarska-kadra-cze",
+      "title": "Mistrzostwa Krajowego Zrzeszenia LZS w Piłce Nożnej Chłopców Piłkarska Kadra Czeka – Zamość, 20-23.07.2020",
+      "year": 2020,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/PKCZ_Chlop_%20Zamosc_2020/110331987_3392719887414489_7114728516027937291_n.jpg",
+      "count": 32
+    },
+    {
+      "id": "2020-40",
+      "slug": "mistrzostwa-krajowego-zrzeszenia-lzs-w-pilce-noznej-dziewczat-mala-pilkarska-kad",
+      "title": "Mistrzostwa Krajowego Zrzeszenia LZS w Piłce Nożnej Dziewcząt Mała Piłkarska Kadra Czeka im. Marka Procyszyna – Zamość, 13-15.07.2020",
+      "year": 2020,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MPKCz_Dziewczat_Zamosc_2020/109622512_3376904955662649_2383513318288508275_n.jpg",
+      "count": 29
+    },
+    {
+      "id": "2020-42",
+      "slug": "mistrzostwa-krajowego-zrzeszenia-lzs-w-pilce-noznej-dziewczat-pilkarska-kadra-cz",
+      "title": "Mistrzostwa Krajowego Zrzeszenia LZS w Piłce Nożnej Dziewcząt Piłkarska Kadra Czeka – Siedlce, 22-24.07.2020 Fot. Janusz Mazurek",
+      "year": 2020,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/PKCz_Dziewczat_Siedlce_2020/116096118_3258852017543170_1293979330516184936_o.jpg",
+      "count": 28
+    },
+    {
+      "id": "2020-45",
+      "slug": "mistrzostwa-krajowego-zrzeszenia-lzs-w-podnoszeniu-ciezarow-15-i-17-lat-zamosc-2",
+      "title": "Mistrzostwa Krajowego Zrzeszenia LZS w Podnoszeniu Ciężarów 15 i 17 lat – Zamość, 20–23.08.2020",
+      "year": 2020,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MZLZS_podnoszeniu_Ciezarow_do_lat_15_17_Zamosc_20–23_08_2020/118457627_3248980748472905_5560566117858589856_o.jpg",
+      "count": 27
+    },
+    {
+      "id": "2020-50",
+      "slug": "mistrzostwa-polski-kz-lzs-w-kolarstwie-szosowym-oraz-finalu-pucharu-polski-na-sz",
+      "title": "Mistrzostwa Polski KZ LZS w Kolarstwie Szosowym oraz Finału Pucharu Polski na szosie – Koźminek, 4-6.09.2020",
+      "year": 2020,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MPKZLZS_w_Kol_Szos_Kozminek_4-6_09_2020/118807975_1250343301977243_7454434757961397449_n.jpg",
+      "count": 13
+    },
+    {
+      "id": "2020-56",
+      "slug": "mistrzostwa-polski-zrzeszenia-lzs-w-tenisie-stolowym-brzeg-dolny-16-18-10-2020",
+      "title": "Mistrzostwa Polski Zrzeszenia LZS w Tenisie Stołowym – Brzeg Dolny, 16-18.10.2020",
+      "year": 2020,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MPZLZS_w_Tenisie_St_Brzeg_Dolny_16-18_10_2020/Rozpoczecie/IMG_6688.JPG",
+      "count": 33
+    },
+    {
+      "id": "2020-68",
+      "slug": "stowarzyszenie-wies-przyjazna-dzieciom-hucina",
+      "title": "Stowarzyszenie Wieś Przyjazna Dzieciom Hucina",
+      "year": 2020,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Fin_Online_impr_zdalnej_Prom_i_upowszech_akt_fiz_21_11_2020/Stowarzyszenie_Wies_Przyjazna_Dzieciom_Hucina/Hucin_1_118.jpg",
+      "count": 4
+    },
+    {
+      "id": "2020-51",
+      "slug": "szkolenie-aktywny-senior-lzs-mielno-10-13-09-2020",
+      "title": "Szkolenie Aktywny Senior LZS – Mielno, 10-13.09.2020",
+      "year": 2020,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Aktywny_Senior_LZS_Mielno_10-13_09_2020/20200912_115132.jpg",
+      "count": 22
+    },
+    {
+      "id": "2020-69",
+      "slug": "ukp-suchowicz-team-wolka-panienska",
+      "title": "UKP „Suchowicz Team” Wólka Panieńska",
+      "year": 2020,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Fin_Online_impr_zdalnej_Prom_i_upowszech_akt_fiz_21_11_2020/UKP_Suchowicz_Team_Wolka_Panienska/UKP_1_38.jpg",
+      "count": 15
+    },
+    {
+      "id": "2020-71",
+      "slug": "uks-orkan-sroda-wielkopolska",
+      "title": "UKS „Orkan” Środa Wielkopolska",
+      "year": 2020,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Fin_Online_impr_zdalnej_Prom_i_upowszech_akt_fiz_21_11_2020/UKS_Orkan_Sroda_Wielkopolska/127218200_3818458521498165_8014848961700031273_n.jpg",
+      "count": 9
+    },
+    {
+      "id": "2020-70",
+      "slug": "uks-orlik-kowalewo-pomorskie",
+      "title": "UKS „Orlik” Kowalewo Pomorskie",
+      "year": 2020,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Fin_Online_impr_zdalnej_Prom_i_upowszech_akt_fiz_21_11_2020/UKS_Orlik_Kowalewo_Pomorskie/orlik_1_73.jpg",
+      "count": 3
+    },
+    {
+      "id": "2020-53",
+      "slug": "xx-mistrzostwa-krajowego-zrzeszenia-lzs-juniorow-i-mlodzikow-w-kajakarstwie-wols",
+      "title": "XX Mistrzostwa Krajowego Zrzeszenia LZS Juniorów i Młodzików w Kajakarstwie – Wolsztyn, 03-04.10.2020",
+      "year": 2020,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/XX_MKZLZS_Jun_Mlodz_w_Kajakarstwie_Wolsztyn_03-04_10_2020/img_7572.jpg",
+      "count": 48
+    },
+    {
+      "id": "2020-54",
+      "slug": "xxv-ogolnopolskie-i-wojewodzkie-masowe-biegi-przelajowe-zrzeszenia-ludowych-zesp",
+      "title": "XXV Ogólnopolskie i Wojewódzkie Masowe Biegi Przełajowe Zrzeszenia Ludowych Zespołów Sportowych im. Wojciecha Świątka – Wolbórz, 03.10.2020",
+      "year": 2020,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/XXV_Ogol_Mas_Biegi_Przelaj_Wolborz_03_10_2020/120755852_3589507941156888_7564738049008268758_o.jpg",
+      "count": 14
+    },
+    {
+      "id": "2019-28",
+      "slug": "61-ogolnopolski-masowy-turniej-szachowy-lzs-o-zlota-wieze-pultusk-17-22-05-2019",
+      "title": "61. Ogólnopolski Masowy Turniej Szachowy LZS o „Złotą Wieżę” – Pułtusk, 17-22.05.2019",
+      "year": 2019,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Zlota_Wieza_2019/P1150295.JPG",
+      "count": 33
+    },
+    {
+      "id": "2019-34",
+      "slug": "63-miedzynarodowy-wyscig-kolarski-orlikow-przyjazni-polsko-ukrainskiej-im-plk-sk",
+      "title": "63. Międzynarodowy Wyścig Kolarski „Orlików” Przyjaźni Polsko-Ukraińskiej im. płk Skopenko, Mistrzostwa Zrzeszenia LZS „Orlików” – Zamość, 7-11.08.2019",
+      "year": 2019,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Skopenko_2019/68826839_2586147238071762_784247524872421376_o.jpg",
+      "count": 28
+    },
+    {
+      "id": "2019-35",
+      "slug": "final-centralnego-8-ogolnopolskiego-turnieju-lzs-chlopcow-mala-pilkarska-kadra-c",
+      "title": "Finał Centralnego 8. Ogólnopolskiego Turnieju LZS Chłopców „Mała Piłkarska Kadra Czeka” im. Marka Procyszyna – Zamość, 9-12.07.2019",
+      "year": 2019,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MPKCz_Chlopcy_Zamosc_2019/66846138_2530844490268704_2544282924719538176_o.jpg",
+      "count": 30
+    },
+    {
+      "id": "2019-33",
+      "slug": "final-centralny-19-ogolnopolskiego-turnieju-lzs-dziewczat-pilkarska-kadra-czeka-",
+      "title": "Finał Centralny 19. Ogólnopolskiego Turnieju LZS Dziewcząt „Piłkarska Kadra Czeka” Mistrzostw Krajowego Zrzeszenia LZS w Piłce Nożnej – Siedlce, 25-27.07.2019",
+      "year": 2019,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/PKCz_Ddziewczat_2019/67766347_2445730505521996_2418068705066876928_n.jpg",
+      "count": 38
+    },
+    {
+      "id": "2019-36",
+      "slug": "final-centralny-xxii-ogolnopolskich-igrzysk-lzs-siedlce-29-31-08-2019",
+      "title": "Finał Centralny XXII Ogólnopolskich Igrzysk LZS – Siedlce, 29-31.08.2019",
+      "year": 2019,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Igrzyska_LZS_Siedlce_2019/51321_b.jpg",
+      "count": 44
+    },
+    {
+      "id": "2019-37",
+      "slug": "impreza-podsumowujaca-zadanie-pn-promowanie-i-upowszechnianie-aktywnosci-fizyczn",
+      "title": "Impreza podsumowująca zadanie pn. Promowanie i upowszechnianie aktywności fizycznej poprzez wyróżnienie najlepszych projektów w środowisku wiejskim – Uniejów k. Łodzi, 6-8.12.2019",
+      "year": 2019,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Impreza_podsu_zadanie_Uniejow_k_Lodzi_6-8_12_2019/IMG_3958.JPG",
+      "count": 40
+    },
+    {
+      "id": "2019-26",
+      "slug": "mistrzostwa-krajowego-zrzeszenia-lzs-w-kolarstwie-szosowym-kobiet-dabki-jaroslaw",
+      "title": "Mistrzostwa Krajowego Zrzeszenia LZS w Kolarstwie Szosowym Kobiet – Dąbki – Jarosławiec, 1-2.06.2019",
+      "year": 2019,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MKZLZS_Kol_Szos_Kob_Dabki_Jaroslawiec_1-2_06_2019/61670346_2228110680559290_2040713797563318272_o.jpg",
+      "count": 19
+    },
+    {
+      "id": "2019-27",
+      "slug": "mistrzostwa-krajowego-zrzeszenia-lzs-w-lekkiej-atletyce-zamosc-31-05-02-06-2019",
+      "title": "Mistrzostwa Krajowego Zrzeszenia LZS w Lekkiej Atletyce – Zamość, 31.05-02.06.2019",
+      "year": 2019,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MKZLZS_LA_Zamosc_31_05-02_06_2019/61636619_2457474174272403_4264355663922069504_n.jpg",
+      "count": 25
+    },
+    {
+      "id": "2019-32",
+      "slug": "mistrzostwa-krajowego-zrzeszenia-lzs-w-pilce-noznej-finalu-centralnego-35-ogolno",
+      "title": "Mistrzostwa Krajowego Zrzeszenia LZS w Piłce Nożnej Finału Centralnego 35. Ogólnopolskiego Turnieju LZS Chłopców „Piłkarska Kadra Czeka” im. Stanisława Tymowicza – Zamość, 14-17.07.2019",
+      "year": 2019,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/PKCZ_Chlopcow_Zamosc_2019/67236409_2543355539017599_3124705028439277568_o.jpg",
+      "count": 26
+    },
+    {
+      "id": "2019-31",
+      "slug": "mistrzostwa-krajowego-zrzeszenia-lzs-w-pilce-noznej-finalu-centralnego-8-ogolnop",
+      "title": "Mistrzostwa Krajowego Zrzeszenia LZS w Piłce Nożnej Finału Centralnego 8. Ogólnopolskiego Turnieju LZS Dziewcząt „Mała Piłkarska Kadra Czeka” im. Marka Procyszyna – Reńska Wieś, 5-7.07.2019-2",
+      "year": 2019,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MPKCz_Dziewczat_2019/66651236_1777649612337971_651882937821691904_o_590.jpg",
+      "count": 19
+    },
+    {
+      "id": "2019-29",
+      "slug": "mistrzostwa-krajowego-zrzeszenia-lzs-w-tenisie-stolowym-mlodzikow-juniorow-ml-ju",
+      "title": "Mistrzostwa Krajowego Zrzeszenia LZS w Tenisie Stołowym młodzików juniorów mł. juniorów i młodzieżowców – Brzeg Dolny, 14-16.06.2019",
+      "year": 2019,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MLZS_Tenis_Stolowy_Brzeg_Dolny_2019/IMG_9251.JPG",
+      "count": 21
+    },
+    {
+      "id": "2018-22",
+      "slug": "18-ogolnopolski-turniej-lzs-dziewczat-pilkarska-kadra-czeka-mistrzostwa-krajoweg",
+      "title": "18. Ogólnopolski Turniej LZS Dziewcząt „Piłkarska Kadra Czeka” Mistrzostwa Krajowego Zrzeszenia LZS w Piłce Nożnej – Siedlce, 18-20.07.2018",
+      "year": 2018,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/18_Ogol_Tur_LZS_Dziew_PKCz_Siedlce_18-20_07_2018/392269cc797d1b8e0c57782df63d144e_110.JPG",
+      "count": 26
+    },
+    {
+      "id": "2018-19",
+      "slug": "34-ogolnopolski-turniej-lzs-chlopcow-pilkarska-kadra-czeka-im-stanislawa-tymowic",
+      "title": "34. Ogólnopolski Turniej LZS Chłopców „Piłkarska Kadra Czeka” im. Stanisława Tymowicza – Zamość, 3-6.07.2018",
+      "year": 2018,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/PKCz_Zamosc_2018_chlopcy/Opoczno.jpg",
+      "count": 29
+    },
+    {
+      "id": "2018-15",
+      "slug": "62-miedzynarodowy-wyscig-kolarski-orlikow-przyjazni-polsko-ukrainskiej-im-plk-sk",
+      "title": "62. Międzynarodowy Wyścig Kolarski „Orlików” Przyjaźni Polsko-Ukraińskiej im. płk Skopenko – Zamość, 30.05–2.06.2018",
+      "year": 2018,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Skopenko_2018/34123096_1915066175179875_8206157948179709952_n.jpg",
+      "count": 17
+    },
+    {
+      "id": "2018-20",
+      "slug": "7-ogolnopolski-turniej-lzs-chlopcow-mistrzostwa-krajowego-zrzeszenia-lzs-w-pilce",
+      "title": "7. Ogólnopolski Turniej LZS Chłopców – Mistrzostwa Krajowego Zrzeszenia LZS w Piłce Nożnej; „Mała Piłkarska Kadra Czeka” im. Marka Procyszyna – Zamość, 8-11.07.2018",
+      "year": 2018,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/mPKCz_Zamosc_2018_chlopcy/36883289_1668436973255058_4852767742547197952_n.jpg",
+      "count": 29
+    },
+    {
+      "id": "2018-21",
+      "slug": "7-ogolnopolski-turniej-lzs-dziewczat-mala-pilkarska-kadra-czeka-im-marka-procysz",
+      "title": "7. Ogólnopolski Turniej LZS Dziewcząt „Mała Piłkarska Kadra Czeka” im. Marka Procyszyna – Mistrzostw Krajowego Zrzeszenia LZS w Piłce Nożnej – Reńska Wieś, 6-8.07.2018",
+      "year": 2018,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MPKCZ_Dziewczat_Renska_Wies_2018/20180708_123748.jpg",
+      "count": 16
+    },
+    {
+      "id": "2018-24",
+      "slug": "final-centralnej-xxxv-ogolnopolskiej-olimpiady-wiedzy-turystyczno-krajoznawczej-",
+      "title": "Finał Centralnej XXXV Ogólnopolskiej Olimpiady Wiedzy Turystyczno-Krajoznawczej LZS – Zakopane, 9-11.11.2018",
+      "year": 2018,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Fin_Cen_XXXV_Olimpiady_Wiedzy_Zakopane_9-11_11_2018/20181108_114306-copy.jpg",
+      "count": 31
+    },
+    {
+      "id": "2018-18",
+      "slug": "final-centralny-60-jubileuszowego-ogolnopolskiego-masowego-turnieju-szachowego-l",
+      "title": "Finał Centralny 60. Jubileuszowego Ogólnopolskiego Masowego Turnieju Szachowego LZS o „Złotą Wieżę” – Nidzica, 24-29.06.2018",
+      "year": 2018,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Zlota_Wieza_2018/P1140852_1.JPG",
+      "count": 30
+    },
+    {
+      "id": "2018-23",
+      "slug": "final-centralny-xxi-ogolnopolskich-igrzysk-lzs-pn-sila-niepodleglej-siedlce-23-2",
+      "title": "Finał Centralny XXI Ogólnopolskich Igrzysk LZS pn. „Siła Niepodległej” – Siedlce, 23-25.08.2018",
+      "year": 2018,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Fin_Cen_XXI_Ogol_Igrzysk_LZS_Siedlce_23-25_08_2018/Otwarcie/32563_b.jpg",
+      "count": 40
+    },
+    {
+      "id": "2018-25",
+      "slug": "konkurs-ministra-sportu-promowanie-i-upowszechnianie-aktywnosci-fizycznej-poprze",
+      "title": "Konkurs Ministra Sportu Promowanie i upowszechnianie aktywności fizycznej poprzez wyróżnienie najlepszych projektów pn. 100 lat Niepodległości na sportowo realizowanych w środowisku wiejskim, podsumowanie roku 2018 KZ LZS – Uniejów k/ Łodzi, 7-9.12.2018",
+      "year": 2018,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Konkurs_MSiT_podsumowanie_2018/konkurs/IMG_5368.JPG",
+      "count": 38
+    },
+    {
+      "id": "2018-14",
+      "slug": "mistrzostwa-krajowego-zrzeszenia-lzs-w-kolarstwie-szosowym-kobiet-dabki-jaroslaw",
+      "title": "Mistrzostwa Krajowego Zrzeszenia LZS w Kolarstwie Szosowym Kobiet – Dąbki – Jarosławiec, 02-03.06.2018",
+      "year": 2018,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MKZ_LZS_w_Kol_Szos_Kobiet_Dabki_Jaroslawiec_02-03_06_2018/34176869_1718359184867778_6438682105902792704_o.jpg",
+      "count": 22
+    },
+    {
+      "id": "2018-16",
+      "slug": "mistrzostwa-krajowego-zrzeszenia-lzs-w-lekkiej-atletyce-slubice-08-10-06-2018",
+      "title": "Mistrzostwa Krajowego Zrzeszenia LZS w Lekkiej Atletyce – Słubice, 08-10.06.2018",
+      "year": 2018,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MKZ_LZS_w_LA_Slubice_08-10_06_2018/35055125_729789163812080_2973652600596987904_n.jpg",
+      "count": 21
+    },
+    {
+      "id": "2018-17",
+      "slug": "xviii-otwarte-mistrzostwa-krajowego-zrzeszenia-lzs-juniorow-i-mlodzikow-w-kajaka",
+      "title": "XVIII Otwarte Mistrzostwa Krajowego Zrzeszenia LZS Juniorów i Młodzików w Kajakarstwie – Wolsztyn 2018",
+      "year": 2018,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Kajaki_Wolsztyn_2018/5b2529806008d_o,size,933x0,q,70,h,28416a.jpg",
+      "count": 17
+    },
+    {
+      "id": "2017-10",
+      "slug": "17-ogolnopolski-turniej-lzs-dziewczat-pilkarska-kadra-czeka-siedlce-21-23-07-201",
+      "title": "17 Ogólnopolski Turniej LZS Dziewcząt „Piłkarska Kadra Czeka” – Siedlce, 21-23.07.2017 – fot. Maciej Sztajnert",
+      "year": 2017,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/PKCz_Dziewczat_Siedlce_21–23_07_2017/DSC_5606.JPG",
+      "count": 34
+    },
+    {
+      "id": "2017-5",
+      "slug": "59-ogolnopolski-masowy-turniej-szachowy-lzs-o-zlota-wieze-chotowa-28-05-02-06-20",
+      "title": "59. Ogólnopolski Masowy Turniej Szachowy LZS o Złotą Wieżę – Chotowa, 28.05.-02.06.2017",
+      "year": 2017,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Zlota_Wieza_Chotowa_28_05-02_06_2017/foto-001.JPG",
+      "count": 24
+    },
+    {
+      "id": "2017-4",
+      "slug": "61-miedzynarodowy-wyscig-kolarski-orlikow-przyjazni-polsko-ukrainskiej-im-plk-sk",
+      "title": "61. Międzynarodowy Wyścig Kolarski „Orlików” Przyjaźni Polsko-Ukraińskiej im. płk Skopenko – Zamość, 30.05-3.06.2017",
+      "year": 2017,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Skopenko_2017/20170531_182036.jpg",
+      "count": 31
+    },
+    {
+      "id": "2017-6",
+      "slug": "badz-aktywny-trzymaj-wage-zakopane-1-4-06-2017",
+      "title": "BĄDŹ AKTYWNY – TRZYMAJ WAGĘ – Zakopane, 1-4.06.2017",
+      "year": 2017,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Aktywny_Senior_Trzymaj_Wage_Zakopane_1-4_06_2017/IMG_0035.JPG",
+      "count": 46
+    },
+    {
+      "id": "2017-11",
+      "slug": "final-centralny-33-ogolnopolskiego-turnieju-lzs-chlopcow-pilkarska-kadra-czeka-i",
+      "title": "Finał Centralny 33. Ogólnopolskiego Turnieju LZS Chłopców „Piłkarska Kadra Czeka” im. Stanisława Tymowicza – Zamość, 11-15.07.2017",
+      "year": 2017,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/PKCz_Chlopcow_Zamosc_11-15_07_2017/20157155_1588300904523072_3259841086681483041_o.jpg",
+      "count": 28
+    },
+    {
+      "id": "2017-9",
+      "slug": "final-centralny-w-ramach-programu-rodzinnej-promocji-aktywnosci-fizycznej-dla-zd",
+      "title": "Finał Centralny w Ramach Programu Rodzinnej Promocji Aktywności Fizycznej Dla Zdrowia, Sportu i LZS – Mielno, 5-8.07.2017",
+      "year": 2017,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Fin_Cen_Prog_Rodzin_Akt_Fiz_Mielno_5-8_07_2017/image002.jpg",
+      "count": 65
+    },
+    {
+      "id": "2017-12",
+      "slug": "igrzyska-spala-25-27-08-2017",
+      "title": "Igrzyska – Spała, 25-27.08.2017",
+      "year": 2017,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Igrzyska_Spala_2017/1_21055084_1499040670162379_3522852290428559618_o.jpg",
+      "count": 68
+    },
+    {
+      "id": "2017-7",
+      "slug": "mistrzostwa-krajowego-zrzeszenia-lzs-w-lekkiej-atletyce-pila-3-4-06-2017",
+      "title": "Mistrzostwa Krajowego Zrzeszenia LZS w Lekkiej Atletyce – Piła, 3-4.06.2017",
+      "year": 2017,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Mistrzostwa_LZS_w_LA_Pila_3-4_06_2017/DSC_0401.JPG.jpg",
+      "count": 24
+    },
+    {
+      "id": "2017-13",
+      "slug": "mistrzostwa-zrzeszenia-lzs-w-lucznictwie-zamosc-1-2-09-2017",
+      "title": "Mistrzostwa Zrzeszenia LZS w Łucznictwie – Zamość, 1-2.09.2017",
+      "year": 2017,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/MZLZS_w_Lucznictwie_Zamosc_1-2_09_2017/21319238_1468741176496880_4836020965365820320_o.jpg",
+      "count": 34
+    },
+    {
+      "id": "2016-2",
+      "slug": "badz-aktywny-trzymaj-wage-mielno-15-18-09-2016",
+      "title": "„BĄDŹ AKTYWNY! – TRZYMAJ WAGĘ!” – Mielno, 15-18.09.2016",
+      "year": 2016,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/BADZ_AKTYWNYTRZYMAJ_WAGE_Mielno_15-18_09_2016/DSC_0700.jpg",
+      "count": 52
+    },
+    {
+      "id": "2016-3",
+      "slug": "final-centralny-xxi-ogolnopolskich-masowych-biegow-przelajowych-zrzeszenia-lzs-w",
+      "title": "Finał Centralny XXI Ogólnopolskich Masowych Biegów Przełajowych Zrzeszenia LZS – Wolbórz, 01.10.2016",
+      "year": 2016,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/Fin_Cen_XXI_Ogol_Bieg_Przelaj_LZS_Wolborz_01_10_2016/14468615_1142707869146452_5623705546110547845_o.jpg",
+      "count": 26
+    },
+    {
+      "id": "2016-8",
+      "slug": "ii-final-centralny-w-ramach-programu-rodzinnej-promocji-aktywnosci-fizycznej-dla",
+      "title": "II Finał Centralny w ramach Programu Rodzinnej Promocji Aktywności Fizycznej dla Zdrowia, Sportu i LZS – Bystre, 29.09-2.10.2016-2",
+      "year": 2016,
+      "cover": "https://lzs.pl/wp-content/uploads/photo-gallery/II_Fin_Cen_Akt_Fiz_dla_Zdr_Spor_i_LZS_Bystre_29_09-2_10_2016/Bystre_2016_021.JPG",
+      "count": 52
+    }
+  ]
+}
