@@ -54,6 +54,6 @@ Każdy raport: `.cursor/reports/temat_YYYYMMDD.md`.
 
 # Ostatnie zadania
 
-Belka „Podgląd motywu” i motyw Glass są usunięte: zostaje jeden jasny motyw z `:root`.
-Wycięcie obejmuje `DevThemeBar`, `dev-theme.ts`, tokeny szkła, skrypt `localStorage` i tła `dev-assets/`.
-FTP, pasek dostępności i fakty hero (1946, 16 WZ, 200 tys., 350+) bez zmian.
+Plan odświeżenia strony (12 etapów, notatki klienta i decyzje) jest w `.cursor/plans/odswiezenie-lzs-pl.plan.md`; kod jeszcze nie był zmieniany.
+Kluczowe decyzje: paleta z `LZS_DESIGN_SYSTEM.md`, `motion`, social w pionowym stosie po prawej, wszystkie 80 stron WP, PDF-y jako linki do `wp-content/uploads`.
+Realizację zaczynać od Etapu 1; zasoby z `client/assets/legacy/` nadal niepodpięte, FTP bez zmian.
