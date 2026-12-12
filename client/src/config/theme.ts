@@ -59,6 +59,17 @@ export const theme = {
     line: "#E0D8C8",
     white: "#FFFFFF",
   },
+  /** Układ D (kronika). Mirror of --d-* in client/src/index.css. Tylko .home-d. */
+  d: {
+    night: "#161311",
+    ink: "#241C16",
+    bone: "#F4EFE8",
+    copper: "#8E3F22",
+    copperLine: "#C46B45",
+    muted: "#5E534C",
+    mist: "#CBBFB4",
+    line: "#E4D9CC",
+  },
   fonts: {
     display: '"Manrope Variable", "Manrope", system-ui, sans-serif',
     body: '"Inter Variable", "Inter", system-ui, sans-serif',

@@ -6,7 +6,7 @@
     "a": "A, obecna strona",
     "b": "B, układ redakcyjny",
     "c": "C, afisz w zieleni, żółci i czerwieni",
-    "d": "D, wkrótce"
+    "d": "D, kronika na ciepłym papierze"
   },
   "nav": {
     "label": "Menu główne",
@@ -181,6 +181,11 @@
       "marqueePause": "Zatrzymaj przewijanie nagłówków",
       "marqueePlay": "Wznów przewijanie nagłówków",
       "later": "Kolejne terminy"
+    },
+    "chronicle": {
+      "file": "Teczka",
+      "announcement": "Komunikat",
+      "regulation": "Regulamin"
     },
     "quick": {
       "insurance": "Ubezpieczenie członków",

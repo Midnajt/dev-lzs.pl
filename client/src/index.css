@@ -71,6 +71,16 @@
   --c-line: #e0d8c8;
   --c-white: #ffffff;
 
+  /* Układ D: kronika. Ciepły papier i nocny atrament. Miedź nie jest czerwienią flagi ani Programu KLUB. */
+  --d-night: #161311;
+  --d-ink: #241c16;
+  --d-bone: #f4efe8;
+  --d-copper: #8e3f22;
+  --d-copper-line: #c46b45;
+  --d-muted: #5e534c;
+  --d-mist: #cbbfb4;
+  --d-line: #e4d9cc;
+
   --header-h: 4.75rem;
   --variant-bar-h: 3.25rem;
   --chrome-h: calc(var(--header-h) + var(--variant-bar-h));
