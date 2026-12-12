@@ -60,8 +60,12 @@ Wszystkie zmiany kodu agenta trzymaj na **jednej** gałęzi **`cursor-agent`** (
 Po skończonej pracy dopisz trzy zdania pod `Ostatnie zadania:` (kontekst na kolejną sesję).
 Każdy raport: `.cursor/reports/temat_YYYYMMDD.md`.
 
+# Ostatnie ustalenia
+
+Hero home: pełnoszeroki slajder zdjęć pod belką; wejście z białej zasłony. Bento nadal odłożone (za dużo podobnego tekstu). Czekamy na opinię o hero.
+
 # Ostatnie zadania
 
-Redesign home: navbar z logo KLUB + Zaloguj; poza home wszystkie widoki = stub „Strona w opracowaniu” (`SHOW_UNDER_CONSTRUCTION` w `App.tsx`).
-Feedback: nie podoba się home z powtarzalnymi tekstowymi kafelkami — odłożyć; reguła: `layout-redesign.mdc`.
-FTP **bez zgody**; raport: `.cursor/reports/stub_w_opracowaniu_20261212.md`.
+Na home pod nawigacją jest slajder pięciu kadrów Spała 2021; po wejściu biała zasłona chwilę trzyma i zanika (`#page-reveal` w `index.html`).
+Bento i reszta home bez zmian; poza home nadal stub „Strona w opracowaniu”.
+FTP **bez zgody**; raport: `.cursor/reports/hero_slider_20261212.md`.

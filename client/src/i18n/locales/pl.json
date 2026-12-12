@@ -115,6 +115,22 @@
     "programKlub": "Rządowy Program „Klub”"
   },
   "home": {
+    "hero": {
+      "carousel": "karuzela",
+      "label": "Zdjęcia z imprez LZS",
+      "prev": "Poprzednie zdjęcie",
+      "next": "Następne zdjęcie",
+      "pause": "Zatrzymaj pokaz slajdów",
+      "play": "Wznów pokaz slajdów",
+      "dot": "{{title}}. Zdjęcie {{current}} z {{total}}",
+      "slides": {
+        "athletics": "Lekkoatletyka: biegi, skok wzwyż, płotki i skok w dal na zawodach LZS",
+        "wrestling": "Zapasy: walki na macie",
+        "weightlifting": "Podnoszenie ciężarów: rwanie i podrzut na zawodach LZS",
+        "beach": "Siatkówka plażowa na zawodach LZS",
+        "other": "Piłka nożna, przeciąganie liny, strzelectwo, siatkówka i koszykówka"
+      }
+    },
     "kicker": "Sport na wsi od {{year}}",
     "title": "{{name}}",
     "lead": "Związek stowarzyszeń kultury fizycznej: sport, rekreacja i turystyka dla mieszkańców wsi i małych miast. Pierwszy klub, {{firstClub}}, zarejestrowano {{firstClubRegisteredOn}} {{year}}.",

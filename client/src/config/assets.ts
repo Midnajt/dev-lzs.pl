@@ -4,7 +4,11 @@
 import addPatternLogoUrl from "../../assets/addpattern-logo.png?url";
 import programKlubUrl from "../../assets/program-klub.png?url";
 import logoUrl from "../../assets/logo-lzs.png?url";
-import spalaUrl from "../../assets/legacy/slider/spala-2021-lekka.jpg?url";
+import athleticsUrl from "../../assets/legacy/slider/spala-2021-lekka.jpg?url";
+import wrestlingUrl from "../../assets/legacy/slider/spala-2021-zapasy.jpg?url";
+import weightliftingUrl from "../../assets/legacy/slider/spala-2021-ciezary.jpg?url";
+import beachUrl from "../../assets/legacy/slider/spala-2021-siatkowka.jpg?url";
+import otherSportsUrl from "../../assets/legacy/slider/spala-2021-inne.jpg?url";
 import dsjUrl from "../../assets/legacy/partners/dsj.png?url";
 import witosaUrl from "../../assets/legacy/partners/instytut-witosa.png?url";
 import keezaUrl from "../../assets/legacy/partners/keeza-dolne.jpg?url";
@@ -31,10 +35,18 @@ export function publicUrl(path: string) {
 
 export const assets = {
   logo: logoUrl,
-  spala: spalaUrl,
+  spala: athleticsUrl,
   addPatternLogo: addPatternLogoUrl,
   programKlub: programKlubUrl,
 } as const;
+
+export const heroSlides = [
+  { id: "athletics", src: athleticsUrl },
+  { id: "wrestling", src: wrestlingUrl },
+  { id: "weightlifting", src: weightliftingUrl },
+  { id: "beach", src: beachUrl },
+  { id: "other", src: otherSportsUrl },
+] as const;
 
 export const partnerLogos = {
   sportGov: sportGovUrl,

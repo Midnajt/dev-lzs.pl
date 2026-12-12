@@ -48,7 +48,7 @@ html.a11y-light body :not(.a11y-toolbar):not(.a11y-toolbar *) {
   text-shadow: none !important;
 }
 
-html.a11y-contrast body :not(.a11y-toolbar):not(.a11y-toolbar *) {
+html.a11y-contrast body :not(.a11y-toolbar):not(.a11y-toolbar *):not(#page-reveal) {
   background-color: #000 !important;
   color: #fff !important;
 }
