@@ -1,4 +1,5 @@
 import { useTranslation } from "react-i18next";
+import { HomeHero } from "@/components/home/HomeHero";
 import { HashLink } from "@/components/layout/HashLink";
 import { PartnerStrip } from "@/components/layout/PartnerStrip";
 import { NewsCard } from "@/components/news/NewsCard";
@@ -218,7 +219,8 @@ export function HomePage() {
   ];
 
   return (
-    <main id="main" tabIndex={-1} className="page">
+    <main id="main" tabIndex={-1} className="page page--home">
+      <HomeHero />
       <div className="container">
         <p className="home-intro__kicker">{t("home.kicker", { year: site.foundedYear })}</p>
         <h1>{t("home.title", { name: site.name })}</h1>

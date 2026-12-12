@@ -16,7 +16,7 @@ Favicony (`favicon.ico`, `favicon-32.png`, `icon-192.png`, `apple-touch-icon.png
 
 ## Ze starego lzs.pl (`client/assets/legacy/`)
 
-Pobrane 8.12.2026. Partnerzy są w stopce (`partnerLogos`). `spala-2021-lekka.jpg` jest zdjęciem kafla „Poznaj LZS” na stronie głównej. Pozostałe kadry slajdera i banery nie są podpięte. Baner 80-lecia nie wchodzi na stronę.
+Pobrane 8.12.2026. Partnerzy są w stopce (`partnerLogos`). Pięć kadrów z `legacy/slider/` jest slajderem pod nawigacją na stronie głównej (`heroSlides`). `spala-2021-lekka.jpg` jest też zdjęciem kafla „Poznaj LZS”. Banery nie są podpięte. Baner 80-lecia nie wchodzi na stronę.
 
 ### Slajder (`legacy/slider/`)
 

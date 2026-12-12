@@ -23,6 +23,35 @@
     <link rel="icon" href="%BASE_URL%assets/images/favicon-32.png" type="image/png" sizes="32x32" />
     <link rel="icon" href="%BASE_URL%assets/images/icon-192.png" type="image/png" sizes="192x192" />
     <link rel="apple-touch-icon" href="%BASE_URL%assets/images/apple-touch-icon.png" />
+    <style>
+      /* Wejście: chwilę biało, potem zasłona zanika i widać stronę. */
+      #page-reveal {
+        position: fixed;
+        inset: 0;
+        z-index: 4000;
+        background: white;
+        animation: page-reveal 1.75s linear forwards;
+      }
+      @keyframes page-reveal {
+        0%,
+        24% {
+          opacity: 1;
+          pointer-events: auto;
+        }
+        25%,
+        100% {
+          pointer-events: none;
+        }
+        100% {
+          opacity: 0;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        #page-reveal {
+          display: none;
+        }
+      }
+    </style>
     <script>
       try {
         var raw = localStorage.getItem("a11y-tools");
@@ -44,6 +73,22 @@
     </script>
   </head>
   <body>
+    <div id="page-reveal" aria-hidden="true"></div>
+    <script>
+      (function () {
+        var el = document.getElementById("page-reveal");
+        if (!el) return;
+        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+          el.remove();
+          return;
+        }
+        var remove = function () {
+          if (el.parentNode) el.remove();
+        };
+        el.addEventListener("animationend", remove);
+        window.setTimeout(remove, 2200);
+      })();
+    </script>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
