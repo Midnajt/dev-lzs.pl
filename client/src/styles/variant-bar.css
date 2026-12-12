@@ -1,0 +1,65 @@
+.variant-bar {
+  background: var(--color-forest);
+  color: var(--color-white);
+}
+
+.variant-bar__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  min-height: var(--variant-bar-h);
+}
+
+.variant-bar__caption {
+  margin: 0;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: color-mix(in srgb, var(--color-white) 78%, transparent);
+}
+
+.variant-bar__options {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.variant-bar__btn {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 1px solid color-mix(in srgb, var(--color-white) 38%, transparent);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--color-white);
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.variant-bar__btn[aria-checked="true"] {
+  background: var(--color-lime);
+  border-color: var(--color-lime);
+  color: var(--color-forest);
+}
+
+.variant-bar__btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.variant-bar__btn:focus-visible {
+  outline-color: var(--color-lime);
+}
+
+html.a11y-light .variant-bar__btn[aria-checked="true"],
+html.a11y-contrast .variant-bar__btn[aria-checked="true"] {
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+  text-decoration-thickness: 2px;
+}

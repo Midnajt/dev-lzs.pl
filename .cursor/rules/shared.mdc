@@ -62,9 +62,9 @@ Każdy raport: `.cursor/reports/temat_YYYYMMDD.md`.
 
 # Ostatnie ustalenia
 
-Hero home: slajder ze zdjęć galerii Programu KLUB; belka po wejściu zjeżdża z góry, strona wyłania się z bieli. Bento nadal odłożone. Czekamy na opinię o kadrach i ruchu belki.
+Nad nawigacją jest belka wariantów A–D. A = obecny home. B = układ redakcyjny (ciemniejszy las, limonka, bez kafelków). C i D jeszcze bez layoutu. Czekamy na opinię o B: hero, pas liczb, aktualności, pas imprez.
 
 # Ostatnie zadania
 
-Slajder home używa dziesięciu zdjęć z `client/assets/gallery/` (kopie z dev-rzadaworypgramklub.pl). Belka ma animację `site-header-enter` z góry, wyłączoną przy reduced motion.
-Bento bez zmian; poza home nadal stub. FTP **bez zgody**; raport: `.cursor/reports/hero_galeria_klub_20261212.md`.
+Belka „Układ” nad nawigacją przełącza stronę główną. B jest osobnym widokiem (`HomeVariantB`), stan w `localStorage` (`lzs-home-variant`). C i D są nieaktywne.
+Slajder i bento zostają pod A. Poza home nadal stub. FTP **bez zgody**; raport: `.cursor/reports/home_wariant_b_20261212.md`.

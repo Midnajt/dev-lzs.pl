@@ -1,4 +1,7 @@
+import { useEffect, useRef } from "react";
 import { useTranslation } from "react-i18next";
+import { HomeVariantB } from "@/components/home/HomeVariantB";
+import { useHomeVariant } from "@/lib/home-variant";
 import { HomeHero } from "@/components/home/HomeHero";
 import { HashLink } from "@/components/layout/HashLink";
 import { PartnerStrip } from "@/components/layout/PartnerStrip";
@@ -126,7 +129,7 @@ function LatestNews({ news }: { news: ContentState<NewsIndexFile> }) {
   );
 }
 
-export function HomePage() {
+function HomeVariantA() {
   const { t } = useTranslation();
   const news = useContent<NewsIndexFile>(NEWS_INDEX);
   const regions = pagesInGroup("regions").filter((entry) => entry.id.includes("/"));
@@ -295,4 +298,25 @@ export function HomePage() {
       </div>
     </main>
   );
+}
+
+export function HomePage() {
+  const variant = useHomeVariant();
+  const seen = useRef(variant);
+
+  useEffect(() => {
+    if (seen.current === variant) return;
+    seen.current = variant;
+    const behavior: ScrollBehavior = window.matchMedia("(prefers-reduced-motion: reduce)").matches
+      ? "instant"
+      : "smooth";
+    window.scrollTo({ top: 0, left: 0, behavior });
+    const heading = document.querySelector("#main h1");
+    if (!(heading instanceof HTMLElement)) return;
+    heading.tabIndex = -1;
+    heading.focus({ preventScroll: true });
+  }, [variant]);
+
+  if (variant === "b") return <HomeVariantB />;
+  return <HomeVariantA />;
 }
