@@ -47,6 +47,18 @@ export const theme = {
     muted: "#314A3C",
     line: "#C9DCC4",
   },
+  /** Układ C (afisz). Mirror of --c-* in client/src/index.css. Tylko .home-c. */
+  c: {
+    green: "#006D36",
+    greenBright: "#008B45",
+    yellow: "#F5C518",
+    red: "#A32035",
+    paper: "#F6F3EA",
+    ink: "#102C23",
+    muted: "#3D4F45",
+    line: "#E0D8C8",
+    white: "#FFFFFF",
+  },
   fonts: {
     display: '"Manrope Variable", "Manrope", system-ui, sans-serif',
     body: '"Inter Variable", "Inter", system-ui, sans-serif',

@@ -48,4 +48,16 @@ Pasek jest w etapie 4: stos Facebook, X, Instagram i TikTok, a pod nim przycisk 
 - Starej zieleni produkcji `#417212` / `#2e5410` / `#26a82d`
 - Czerwieni `#c8102e` i granatu `#0f2341` z rzadowyprogramklub.pl jako kolorów interfejsu (znak Programu w pasku partnerów zostaje)
 - Czarnego pełnoekranowego hero i żółtego `#eeee22` z przycisku „Ubezpieczenie”
+
+## Układ C (afisz)
+
+Tylko `.home-c`. Reszta strony zostaje przy zieleni z tabeli wyżej.
+
+| Token | Hex | Rola |
+| --- | --- | --- |
+| `--c-green` | `#006D36` | Duże pole z białym tekstem (mała biel na `#008B45` nie trzyma kontrastu) |
+| `--c-green-bright` | `#008B45` | Pasek trójkolorowy, bez małego białego tekstu |
+| `--c-yellow` | `#F5C518` | Słońce z godła. Tekst: `#102C23`. To nie `#eeee22` |
+| `--c-red` | `#A32035` | Czerwień flagi LZS, biały tekst. To nie `#c8102e` Programu KLUB |
+| `--c-paper` | `#F6F3EA` | Tło papieru między polami |
 - Presetów Gutenberg — to nie brand LZS

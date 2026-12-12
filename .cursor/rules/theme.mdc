@@ -11,7 +11,8 @@ alwaysApply: false
 - Fakty (nazwa, URL, adres, linki, social, partnerzy) — `site.ts`, interpolacja w i18n (`{{name}}`).
 - Zdjęcia: `assets.ts` + `client/assets/ASSETS.md`. Kadr: `objectPosition` gdy potrzeba.
 - `color-scheme: only light` na `:root`, żeby przeglądarka nie przyciemniała jasnej strony sama.
-- Paleta: `DOCS/kolory.md` (design system LZS). Czerwieni i granatu Programu KLUB nie używaj jako kolorów interfejsu. Znak Programu w pasku partnerów zostaje.
+- Paleta: `DOCS/kolory.md` (design system LZS). Czerwieni `#c8102e` i granatu Programu KLUB nie używaj jako kolorów interfejsu. Znak Programu w pasku partnerów zostaje.
+- Wyjątek: układ C (afisz) ma własne tokeny `--c-green` `#006D36`, `--c-yellow` `#F5C518`, `--c-red` `#A32035`. Żółć to słońce z godła, nie `#eeee22`. Czerwień to pole flagi LZS, nie czerwień Programu KLUB. Poza `.home-c` tych pól nie rozlewaj na navbar, stopkę ani pasek dostępności.
 - **Layout ≠ paleta:** tokeny marki poniżej to punkt wyjścia kolorów; kompozycja stron jest w redesignie (`layout-redesign.mdc`). Zmianę fontów / tokenów layoutowych wprowadzaj po feedbacku użytkownika, nie „bo tak było”.
 
 # Paleta lzs.pl

@@ -60,6 +60,17 @@
   --b-muted: #314a3c;
   --b-line: #c9dcc4;
 
+  /* Układ C: zieleń marki, żółć słońca z godła, czerwień flagi. Nie #c8102e i nie #eeee22. */
+  --c-green: #006d36;
+  --c-green-bright: #008b45;
+  --c-yellow: #f5c518;
+  --c-red: #a32035;
+  --c-paper: #f6f3ea;
+  --c-ink: #102c23;
+  --c-muted: #3d4f45;
+  --c-line: #e0d8c8;
+  --c-white: #ffffff;
+
   --header-h: 4.75rem;
   --variant-bar-h: 3.25rem;
   --chrome-h: calc(var(--header-h) + var(--variant-bar-h));

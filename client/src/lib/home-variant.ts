@@ -3,7 +3,7 @@ import { useSyncExternalStore } from "react";
 export const homeVariants = ["a", "b", "c", "d"] as const;
 export type HomeVariant = (typeof homeVariants)[number];
 
-const ready = new Set<HomeVariant>(["a", "b"]);
+const ready = new Set<HomeVariant>(["a", "b", "c"]);
 
 export function isHomeVariantReady(variant: HomeVariant) {
   return ready.has(variant);
