@@ -62,9 +62,10 @@ Każdy raport: `.cursor/reports/temat_YYYYMMDD.md`.
 
 # Ostatnie ustalenia
 
-Logotypy partnerów są znowu statycznym rzędem obok siebie (`PartnerStrip`), w sekcji Partnerzy i w stopce. Ruchome pole kół jest ukryte. Wracamy do niego później. Zostaje w PR #14.
+Strona główna otwiera się na układzie B. Zapisany w przeglądarce wybór A, C albo D zostaje. Belka „Układ” nadal przełącza warianty.
 
 # Ostatnie zadania
 
-Partnerzy i stopka pokazują statyczne ikony w rzędzie, bez kół i bez ruchu.
-Pole z PR #14 jest zdjęte z widoku. Układ D znowu ma szare znaki do najechania. FTP **bez zgody**; raport: `.cursor/reports/partner_statyczne_20261212.md`.
+Domyślny układ strony głównej to B (`DEFAULT_VARIANT` w `home-variant.ts`).
+Pusty zapis i nieznana wartość w `localStorage` prowadzą do B. Wybrany wcześniej układ zostaje.
+FTP **bez zgody**; raport: `.cursor/reports/domyslny_uklad_b_20261212.md`.

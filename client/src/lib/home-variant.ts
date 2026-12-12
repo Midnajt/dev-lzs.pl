@@ -10,22 +10,23 @@ export function isHomeVariantReady(variant: HomeVariant) {
 }
 
 const STORAGE_KEY = "lzs-home-variant";
+const DEFAULT_VARIANT: HomeVariant = "b";
 
 function parse(value: string | null): HomeVariant {
   if (value === "a" || value === "b" || value === "c" || value === "d") return value;
-  return "a";
+  return DEFAULT_VARIANT;
 }
 
 function readStored(): HomeVariant {
   try {
     const value = parse(localStorage.getItem(STORAGE_KEY));
-    return isHomeVariantReady(value) ? value : "a";
+    return isHomeVariantReady(value) ? value : DEFAULT_VARIANT;
   } catch {
-    return "a";
+    return DEFAULT_VARIANT;
   }
 }
 
-let current: HomeVariant = typeof window === "undefined" ? "a" : readStored();
+let current: HomeVariant = typeof window === "undefined" ? DEFAULT_VARIANT : readStored();
 const listeners = new Set<() => void>();
 
 export function getHomeVariant() {
@@ -49,5 +50,5 @@ export function subscribeHomeVariant(listener: () => void) {
 }
 
 export function useHomeVariant() {
-  return useSyncExternalStore(subscribeHomeVariant, getHomeVariant, () => "a" as HomeVariant);
+  return useSyncExternalStore(subscribeHomeVariant, getHomeVariant, () => DEFAULT_VARIANT);
 }
