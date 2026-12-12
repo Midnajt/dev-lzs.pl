@@ -423,6 +423,23 @@
   margin-top: 0.25rem;
 }
 
+.home-d .partner-strip a {
+  background: transparent;
+  border-radius: 0;
+}
+
+.home-d .partner-strip img {
+  height: 36px;
+  filter: grayscale(1);
+  opacity: 0.78;
+}
+
+.home-d .partner-strip a:hover img,
+.home-d .partner-strip a:focus-visible img {
+  filter: none;
+  opacity: 1;
+}
+
 @media (max-width: 860px) {
   .hd-spread {
     grid-template-columns: 1fr;
@@ -484,6 +501,12 @@
 
   .home-d .container {
     padding-right: 3.25rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-d .partner-strip img {
+    transition: none;
   }
 }
 
