@@ -339,7 +339,8 @@
     "title": "Kontakt"
   },
   "stub": {
-    "lead": "Treść tej strony pojawi się w kolejnym etapie."
+    "title": "Strona w opracowaniu",
+    "lead": "Ta podstrona jest w trakcie przygotowania. Wróć na stronę główną albo zajrzyj tu ponownie później."
   },
   "notFound": {
     "title": "Nie znaleziono strony",

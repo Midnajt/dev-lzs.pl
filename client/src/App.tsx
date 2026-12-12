@@ -11,9 +11,13 @@ import { HomePage } from "@/components/pages/HomePage";
 import { NewsPage } from "@/components/pages/NewsPage";
 import { NotFoundPage } from "@/components/pages/NotFoundPage";
 import { RegulationsPage } from "@/components/pages/RegulationsPage";
+import { StubPage } from "@/components/pages/StubPage";
 import { SectionTransition } from "@/components/motion/SectionTransition";
 import { useHashView } from "@/lib/hash-view";
 import { sectionKeyOf } from "@/lib/section-key";
+
+/** Podczas redesignu home wszystkie inne widoki pokazują stub. Wyłącz, gdy wrócimy do treści. */
+const SHOW_UNDER_CONSTRUCTION = true;
 
 const loadArticle = () => import("@/components/pages/ArticlePage");
 const loadCalendar = () => import("@/components/pages/CalendarPage");
@@ -49,9 +53,10 @@ function scrollToHashTarget(anchor: string | undefined) {
 
 function CurrentView() {
   const { view } = useHashView();
+  if (view.name === "home") return <HomePage />;
+  if (SHOW_UNDER_CONSTRUCTION) return <StubPage titleKey="stub.title" />;
+
   switch (view.name) {
-    case "home":
-      return <HomePage />;
     case "news":
       return <NewsPage />;
     case "announcements":

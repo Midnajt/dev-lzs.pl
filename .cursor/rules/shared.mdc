@@ -62,6 +62,6 @@ Każdy raport: `.cursor/reports/temat_YYYYMMDD.md`.
 
 # Ostatnie zadania
 
-Redesign home: pierwszy krok UI — **navbar** (logo LZS + Program KLUB, „Zaloguj się” po prawej jak na podglądzie KLUB). Czekamy na feedback użytkownika zanim ruszamy hero.
-Stack/SEO 1–12 bez zmian; FTP **bez zgody**; podgląd Pages po merge: https://midnajt.github.io/dev-lzs.pl/.
-Reguła feedbacku: `layout-redesign.mdc`; raport: `.cursor/reports/navbar_program_klub_20261212.md`.
+Redesign home: navbar z logo KLUB + Zaloguj; poza home wszystkie widoki = stub „Strona w opracowaniu” (`SHOW_UNDER_CONSTRUCTION` w `App.tsx`).
+Feedback: nie podoba się home z powtarzalnymi tekstowymi kafelkami — odłożyć; reguła: `layout-redesign.mdc`.
+FTP **bez zgody**; raport: `.cursor/reports/stub_w_opracowaniu_20261212.md`.
