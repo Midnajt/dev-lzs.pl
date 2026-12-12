@@ -1,5 +1,13 @@
 {
   "skip": "Przejdź do treści",
+  "variant": {
+    "caption": "Układ",
+    "label": "Układ strony głównej",
+    "a": "A, obecna strona",
+    "b": "B, układ redakcyjny",
+    "c": "C, wkrótce",
+    "d": "D, wkrótce"
+  },
   "nav": {
     "label": "Menu główne",
     "open": "Otwórz menu",

@@ -50,7 +50,19 @@
   --font-body: "Inter Variable", "Inter", system-ui, sans-serif;
   --font-display: "Manrope Variable", "Manrope", system-ui, sans-serif;
 
+  /* Układ B: ciemniejszy las, jaśniejsza limonka, papier w stronę zieleni. */
+  --b-night: #071611;
+  --b-moss: #14532d;
+  --b-lime: #d6f25c;
+  --b-paper: #e7f3dc;
+  --b-sheet: #f4f8f1;
+  --b-ink: #10241b;
+  --b-muted: #314a3c;
+  --b-line: #c9dcc4;
+
   --header-h: 4.75rem;
+  --variant-bar-h: 3.25rem;
+  --chrome-h: calc(var(--header-h) + var(--variant-bar-h));
   --page-max: 1440px;
   --page-padding: clamp(16px, 4vw, 64px);
   --container: min(var(--page-max), calc(100% - 2 * var(--page-padding)));
@@ -61,5 +73,5 @@
 }
 
 html {
-  scroll-padding-top: var(--header-h);
+  scroll-padding-top: var(--chrome-h);
 }

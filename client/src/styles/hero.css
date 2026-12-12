@@ -160,7 +160,7 @@ html.a11y-light .home-hero__dot[aria-current="true"]::before {
 
 @media (min-width: 768px) {
   .home-hero {
-    height: clamp(28rem, calc(100svh - var(--header-h) - 5.5rem), 46rem);
+    height: clamp(28rem, calc(100svh - var(--chrome-h) - 5.5rem), 46rem);
   }
 
   .home-hero__arrow {

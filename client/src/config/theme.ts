@@ -36,6 +36,17 @@ export const theme = {
     tiktokDark: "#000000",
     surface: "#FFFFFF",
   },
+  /** Układ B strony głównej. Mirror of --b-* in client/src/index.css. */
+  b: {
+    night: "#071611",
+    moss: "#14532D",
+    lime: "#D6F25C",
+    paper: "#E7F3DC",
+    sheet: "#F4F8F1",
+    ink: "#10241B",
+    muted: "#314A3C",
+    line: "#C9DCC4",
+  },
   fonts: {
     display: '"Manrope Variable", "Manrope", system-ui, sans-serif',
     body: '"Inter Variable", "Inter", system-ui, sans-serif',

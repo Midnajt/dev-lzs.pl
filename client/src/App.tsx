@@ -5,6 +5,7 @@ import { AccessibilityToolbar } from "@/components/layout/AccessibilityToolbar";
 import { DocumentMeta } from "@/components/layout/DocumentMeta";
 import { Footer } from "@/components/layout/Footer";
 import { Navbar } from "@/components/layout/Navbar";
+import { VariantBar } from "@/components/layout/VariantBar";
 import { AnnouncementsPage } from "@/components/pages/AnnouncementsPage";
 import { ContactPage } from "@/components/pages/ContactPage";
 import { HomePage } from "@/components/pages/HomePage";
@@ -133,7 +134,10 @@ export default function App() {
       </a>
       <DocumentMeta view={view} />
       <div className="site-chrome">
-        <Navbar />
+        <div className="site-chrome__enter">
+          <VariantBar />
+          <Navbar />
+        </div>
       </div>
       <SectionTransition sectionKey={sectionKeyOf(view)}>
         <Suspense fallback={<LoadingView />}>
