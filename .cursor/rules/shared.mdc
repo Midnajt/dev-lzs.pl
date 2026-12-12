@@ -62,10 +62,9 @@ Każdy raport: `.cursor/reports/temat_YYYYMMDD.md`.
 
 # Ostatnie ustalenia
 
-Hero home: pełnoszeroki slajder zdjęć pod belką; wejście z białej zasłony. Bento nadal odłożone (za dużo podobnego tekstu). Czekamy na opinię o hero.
+Hero home: slajder ze zdjęć galerii Programu KLUB; belka po wejściu zjeżdża z góry, strona wyłania się z bieli. Bento nadal odłożone. Czekamy na opinię o kadrach i ruchu belki.
 
 # Ostatnie zadania
 
-Na home pod nawigacją jest slajder pięciu kadrów Spała 2021; po wejściu biała zasłona chwilę trzyma i zanika (`#page-reveal` w `index.html`).
-Bento i reszta home bez zmian; poza home nadal stub „Strona w opracowaniu”.
-FTP **bez zgody**; raport: `.cursor/reports/hero_slider_20261212.md`.
+Slajder home używa dziesięciu zdjęć z `client/assets/gallery/` (kopie z dev-rzadaworypgramklub.pl). Belka ma animację `site-header-enter` z góry, wyłączoną przy reduced motion.
+Bento bez zmian; poza home nadal stub. FTP **bez zgody**; raport: `.cursor/reports/hero_galeria_klub_20261212.md`.

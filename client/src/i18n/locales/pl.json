@@ -117,18 +117,23 @@
   "home": {
     "hero": {
       "carousel": "karuzela",
-      "label": "Zdjęcia z imprez LZS",
+      "label": "Zdjęcia dyscyplin sportowych",
       "prev": "Poprzednie zdjęcie",
       "next": "Następne zdjęcie",
       "pause": "Zatrzymaj pokaz slajdów",
       "play": "Wznów pokaz slajdów",
       "dot": "{{title}}. Zdjęcie {{current}} z {{total}}",
       "slides": {
-        "athletics": "Lekkoatletyka: biegi, skok wzwyż, płotki i skok w dal na zawodach LZS",
-        "wrestling": "Zapasy: walki na macie",
-        "weightlifting": "Podnoszenie ciężarów: rwanie i podrzut na zawodach LZS",
-        "beach": "Siatkówka plażowa na zawodach LZS",
-        "other": "Piłka nożna, przeciąganie liny, strzelectwo, siatkówka i koszykówka"
+        "football": "Trener rozmawia z grupą dzieci siedzących na trawie w niebieskich koszulkach",
+        "futsal": "Zawodnicy w białych i pomarańczowych strojach biegną za piłką na hali",
+        "basketball": "Chłopiec w niebieskiej koszulce kozłuje piłkę obok dwóch starszych zawodników",
+        "boxing": "Chłopiec w czerwonej koszulce i niebieskich bandażach w postawie bokserskiej",
+        "taekwondo": "Zawodniczki ćwiczą kopnięcia na czerwono-niebieskiej macie",
+        "tennis": "Chłopiec z rakietą i piłką stoi na korcie",
+        "bmx": "Dziecko w kasku jedzie na niebieskim rowerze BMX po skateparku",
+        "skiing": "Grupa narciarzy i instruktor w pomarańczowym kasku na ośnieżonym stoku",
+        "sailing": "Dwie dziewczynki w kamizelkach na niebieskiej łódce żaglowej",
+        "acrobatics": "Dwie gimnastyczki w niebieskich strojach, jedna unosi drugą nad matą"
       }
     },
     "kicker": "Sport na wsi od {{year}}",

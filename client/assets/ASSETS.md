@@ -16,7 +16,24 @@ Favicony (`favicon.ico`, `favicon-32.png`, `icon-192.png`, `apple-touch-icon.png
 
 ## Ze starego lzs.pl (`client/assets/legacy/`)
 
-Pobrane 8.12.2026. Partnerzy są w stopce (`partnerLogos`). Pięć kadrów z `legacy/slider/` jest slajderem pod nawigacją na stronie głównej (`heroSlides`). `spala-2021-lekka.jpg` jest też zdjęciem kafla „Poznaj LZS”. Banery nie są podpięte. Baner 80-lecia nie wchodzi na stronę.
+Pobrane 8.12.2026. Partnerzy są w stopce (`partnerLogos`). `spala-2021-lekka.jpg` jest zdjęciem kafla „Poznaj LZS”. Pozostałe kadry slajdera Spały i banery nie są podpięte. Baner 80-lecia nie wchodzi na stronę.
+
+## Galeria slajdera (`client/assets/gallery/`)
+
+Kopie z `dev-rzadaworypgramklub.pl` (`client/assets/gallery/`, 12.12.2026). Służą jako `heroSlides` na stronie głównej.
+
+| Plik | Kadr |
+| --- | --- |
+| `pilka-nozna.jpg` | 1200×800, piłka nożna |
+| `futsal.jpg` | 1200×800, futsal |
+| `koszykowka.jpg` | 960×1200, koszykówka |
+| `boks.jpg` | 1200×784, boks |
+| `taekwondo.jpg` | 1200×900, taekwondo |
+| `tenis.jpg` | 800×1200, tenis |
+| `bmx.jpg` | 1200×800, BMX |
+| `narciarstwo.jpg` | 900×1200, narciarstwo |
+| `zeglarstwo.jpg` | 1200×900, żeglarstwo |
+| `akrobatyka.jpg` | 800×1200, akrobatyka |
 
 ### Slajder (`legacy/slider/`)
 
