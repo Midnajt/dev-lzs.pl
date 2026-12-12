@@ -62,9 +62,9 @@ Każdy raport: `.cursor/reports/temat_YYYYMMDD.md`.
 
 # Ostatnie ustalenia
 
-Logotypy partnerów są w białych kołach z cieniem (`PartnerStrip`): sekcja Partnerzy i stopka, układy A–D. Najechanie powiększa jedno koło, sąsiednie się kurczą i odsuwają. Czekamy na opinię o sile ruchu i o czytelności szerokich napisów w kole.
+Pole partnerów jest wypełnione całymi kołami, które jeżdżą i odbijają się w rodzicu. Bez kursora koła losowo rosną i wracają. Nad polem wskazane koło rośnie, a sąsiedzi się odsuwają. Czekamy, czy gęstość i siła powiększenia są w sam raz.
 
 # Ostatnie zadania
 
-Partnerzy i stopka używają tych samych kół (`PartnerStrip`). Ruch jest w Motion: sprężyna przy najechaniu, lekkie odbicie w spoczynku, wyłączone przy `prefers-reduced-motion`.
-Układ D zostawia koła wyrównane do lewej, bez dawnej szarości. FTP **bez zgody**; raport: `.cursor/reports/partner_kola_20261212.md`.
+Partnerzy i stopka to jedno pole kół (`PartnerStrip`). Ruch jest na całym kole, nie na znaku w środku. Bez kursora losowy puls, z kursorem powiększenie wskazanego i odsunięcie sąsiadów.
+Przy `prefers-reduced-motion` pole stoi. FTP **bez zgody**; raport: `.cursor/reports/partner_pole_20261212.md`.
