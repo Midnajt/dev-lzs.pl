@@ -130,6 +130,22 @@ main:focus {
   box-shadow: 0 1px 0 var(--color-border);
 }
 
+@media (prefers-reduced-motion: no-preference) {
+  .site-header {
+    animation: site-header-enter 0.85s var(--ease) 0.42s both;
+  }
+}
+
+@keyframes site-header-enter {
+  from {
+    transform: translateY(-100%);
+  }
+
+  to {
+    transform: translateY(0);
+  }
+}
+
 .site-header__bar {
   position: relative;
   display: flex;

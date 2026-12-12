@@ -5,10 +5,16 @@ import addPatternLogoUrl from "../../assets/addpattern-logo.png?url";
 import programKlubUrl from "../../assets/program-klub.png?url";
 import logoUrl from "../../assets/logo-lzs.png?url";
 import athleticsUrl from "../../assets/legacy/slider/spala-2021-lekka.jpg?url";
-import wrestlingUrl from "../../assets/legacy/slider/spala-2021-zapasy.jpg?url";
-import weightliftingUrl from "../../assets/legacy/slider/spala-2021-ciezary.jpg?url";
-import beachUrl from "../../assets/legacy/slider/spala-2021-siatkowka.jpg?url";
-import otherSportsUrl from "../../assets/legacy/slider/spala-2021-inne.jpg?url";
+import acrobaticsUrl from "../../assets/gallery/akrobatyka.jpg?url";
+import bmxUrl from "../../assets/gallery/bmx.jpg?url";
+import boxingUrl from "../../assets/gallery/boks.jpg?url";
+import futsalUrl from "../../assets/gallery/futsal.jpg?url";
+import basketballUrl from "../../assets/gallery/koszykowka.jpg?url";
+import skiingUrl from "../../assets/gallery/narciarstwo.jpg?url";
+import footballUrl from "../../assets/gallery/pilka-nozna.jpg?url";
+import taekwondoUrl from "../../assets/gallery/taekwondo.jpg?url";
+import tennisUrl from "../../assets/gallery/tenis.jpg?url";
+import sailingUrl from "../../assets/gallery/zeglarstwo.jpg?url";
 import dsjUrl from "../../assets/legacy/partners/dsj.png?url";
 import witosaUrl from "../../assets/legacy/partners/instytut-witosa.png?url";
 import keezaUrl from "../../assets/legacy/partners/keeza-dolne.jpg?url";
@@ -41,11 +47,16 @@ export const assets = {
 } as const;
 
 export const heroSlides = [
-  { id: "athletics", src: athleticsUrl },
-  { id: "wrestling", src: wrestlingUrl },
-  { id: "weightlifting", src: weightliftingUrl },
-  { id: "beach", src: beachUrl },
-  { id: "other", src: otherSportsUrl },
+  { id: "football", src: footballUrl, width: 1200, height: 800, focus: "center 62%" },
+  { id: "futsal", src: futsalUrl, width: 1200, height: 800, focus: "center 45%" },
+  { id: "basketball", src: basketballUrl, width: 960, height: 1200, focus: "center 42%" },
+  { id: "boxing", src: boxingUrl, width: 1200, height: 784, focus: "center 35%" },
+  { id: "taekwondo", src: taekwondoUrl, width: 1200, height: 900, focus: "center 40%" },
+  { id: "tennis", src: tennisUrl, width: 800, height: 1200, focus: "center 38%" },
+  { id: "bmx", src: bmxUrl, width: 1200, height: 800, focus: "center 40%" },
+  { id: "skiing", src: skiingUrl, width: 900, height: 1200, focus: "center 38%" },
+  { id: "sailing", src: sailingUrl, width: 1200, height: 900, focus: "center 45%" },
+  { id: "acrobatics", src: acrobaticsUrl, width: 800, height: 1200, focus: "center 40%" },
 ] as const;
 
 export const partnerLogos = {

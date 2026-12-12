@@ -96,8 +96,9 @@ export function HomeHero() {
               <img
                 src={slide.src}
                 alt={active ? t(`home.hero.slides.${slide.id}`) : ""}
-                width={1208}
-                height={540}
+                width={slide.width}
+                height={slide.height}
+                style={{ objectPosition: slide.focus }}
                 decoding="async"
                 fetchPriority={slideIndex === 0 ? "high" : "low"}
               />
