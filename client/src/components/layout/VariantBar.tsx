@@ -9,7 +9,7 @@ import {
 } from "@/lib/home-variant";
 import "@/styles/variant-bar.css";
 
-const READY: HomeVariant[] = ["a", "b"];
+const READY: HomeVariant[] = homeVariants.filter((id) => isHomeVariantReady(id));
 
 export function VariantBar() {
   const { t } = useTranslation();

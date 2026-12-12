@@ -1,6 +1,7 @@
 import { useEffect, useRef } from "react";
 import { useTranslation } from "react-i18next";
 import { HomeVariantB } from "@/components/home/HomeVariantB";
+import { HomeVariantC } from "@/components/home/HomeVariantC";
 import { useHomeVariant } from "@/lib/home-variant";
 import { HomeHero } from "@/components/home/HomeHero";
 import { HashLink } from "@/components/layout/HashLink";
@@ -318,5 +319,6 @@ export function HomePage() {
   }, [variant]);
 
   if (variant === "b") return <HomeVariantB />;
+  if (variant === "c") return <HomeVariantC />;
   return <HomeVariantA />;
 }

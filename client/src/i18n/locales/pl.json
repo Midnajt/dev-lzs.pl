@@ -5,7 +5,7 @@
     "label": "Układ strony głównej",
     "a": "A, obecna strona",
     "b": "B, układ redakcyjny",
-    "c": "C, wkrótce",
+    "c": "C, afisz w zieleni, żółci i czerwieni",
     "d": "D, wkrótce"
   },
   "nav": {
@@ -176,6 +176,12 @@
     "newsEmpty": "Brak aktualności do wyświetlenia.",
     "newsCta": "Przejdź do aktualności",
     "quickTitle": "Na skróty",
+    "poster": {
+      "marqueeLabel": "Najnowsze nagłówki",
+      "marqueePause": "Zatrzymaj przewijanie nagłówków",
+      "marqueePlay": "Wznów przewijanie nagłówków",
+      "later": "Kolejne terminy"
+    },
     "quick": {
       "insurance": "Ubezpieczenie członków",
       "forms": "Druki i logotypy",
