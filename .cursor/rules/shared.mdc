@@ -62,6 +62,6 @@ Każdy raport: `.cursor/reports/temat_YYYYMMDD.md`.
 
 # Ostatnie zadania
 
-Użytkownik nie akceptuje obecnego layoutu — startujemy **redesign od strony głównej** (małe etapy); inne strony dopiero po ustaleniu home. Reguła: `layout-redesign.mdc` (feedback → wnioski → zapis do zasad).
-Stack i SEO etapów 1–12 zostają; FTP na lzs.pl **bez zgody**; podgląd: https://midnajt.github.io/dev-lzs.pl/ po merge na `main`.
-Kod UI na razie bez zmian layoutu — najpierw zasady; raport: `.cursor/reports/layout_redesign_zasady_20261212.md`.
+Redesign home: pierwszy krok UI — **navbar** (logo LZS + Program KLUB, „Zaloguj się” po prawej jak na podglądzie KLUB). Czekamy na feedback użytkownika zanim ruszamy hero.
+Stack/SEO 1–12 bez zmian; FTP **bez zgody**; podgląd Pages po merge: https://midnajt.github.io/dev-lzs.pl/.
+Reguła feedbacku: `layout-redesign.mdc`; raport: `.cursor/reports/navbar_program_klub_20261212.md`.

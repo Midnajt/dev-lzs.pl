@@ -45,4 +45,4 @@ Pytaj **co jakiś czas** w trakcie pracy nad home (nie tylko na samym końcu eta
 
 _Na start pusto — uzupełniaj po każdej sesji z opinią użytkownika. Format: data, kontekst (np. hero home), decyzja, zakaz/preferencja._
 
-- (brak jeszcze — redesign home nie wystartował; użytkownik zgłosił, że obecny layout mu się nie podoba)
+- 2026-12-12 — **navbar (kierunek użytkownika, czekamy na ocenę po implementacji):** belka jak na podglądzie Programu KLUB (`dev-rzadaworypgramklub.pl`): logo LZS + logo Programu KLUB obok (link zewnętrzny na rzadowyprogramklub.pl); po prawej „Zaloguj się” → `wnioski.rzadowyprogramklub.pl`. Na telefonie logowanie w szufladzie menu jako CTA.

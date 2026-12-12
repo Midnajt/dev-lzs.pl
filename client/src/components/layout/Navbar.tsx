@@ -3,6 +3,7 @@ import { ChevronDown, Menu, X } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import { HashLink } from "@/components/layout/HashLink";
 import { assets } from "@/config/assets";
+import { links } from "@/config/links";
 import {
   findPage,
   menuGroups,
@@ -10,6 +11,7 @@ import {
   pagesInGroup,
   type MenuGroupId,
 } from "@/config/pages";
+import { site } from "@/config/site";
 import { useHashView, viewHref } from "@/lib/hash-view";
 import { cn } from "@/lib/utils";
 
@@ -89,20 +91,20 @@ export function Navbar() {
   return (
     <header className="site-header">
       <div className="container site-header__bar">
-        <HashLink className="site-header__logo" to={viewHref({ name: "home" })} aria-label={t("nav.home")}>
-          <img src={assets.logo} alt="" />
-        </HashLink>
-        <button
-          ref={toggleRef}
-          type="button"
-          className="site-header__toggle"
-          aria-expanded={open}
-          aria-controls="site-nav"
-          onClick={() => setOpen((value) => !value)}
-        >
-          {open ? <X aria-hidden="true" size={24} /> : <Menu aria-hidden="true" size={24} />}
-          <span className="visually-hidden">{open ? t("nav.close") : t("nav.open")}</span>
-        </button>
+        <div className="site-header__brand">
+          <HashLink className="site-header__logo" to={viewHref({ name: "home" })} aria-label={t("nav.home")}>
+            <img src={assets.logo} alt="" />
+          </HashLink>
+          <a
+            className="site-header__program"
+            href={site.programKlub}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={t("nav.programKlubLogo")}
+          >
+            <img src={assets.programKlub} alt="" width={490} height={433} />
+          </a>
+        </div>
         <nav ref={navRef} id="site-nav" className={cn("nav", open && "is-open")} aria-label={t("nav.label")}>
           {TOP.map((item) => (
             <HashLink
@@ -155,7 +157,37 @@ export function Navbar() {
               </div>
             );
           })}
+          <a
+            className="nav-login nav-login--drawer btn"
+            href={links.organizerApplications}
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={() => setOpen(false)}
+          >
+            {t("nav.login")}
+          </a>
         </nav>
+        <div className="site-header__end">
+          <a
+            className="nav-login"
+            href={links.organizerApplications}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {t("nav.login")}
+          </a>
+          <button
+            ref={toggleRef}
+            type="button"
+            className="site-header__toggle"
+            aria-expanded={open}
+            aria-controls="site-nav"
+            onClick={() => setOpen((value) => !value)}
+          >
+            {open ? <X aria-hidden="true" size={24} /> : <Menu aria-hidden="true" size={24} />}
+            <span className="visually-hidden">{open ? t("nav.close") : t("nav.open")}</span>
+          </button>
+        </div>
       </div>
     </header>
   );
