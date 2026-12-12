@@ -8,7 +8,7 @@ Favicony leżą w `client/public/` (stały URL, `%BASE_URL%` w `index.html`).
 | `logo-lzs.png` | `logos/logo-lzs.png` | Belka i strona główna (`assets.logo`) |
 | `logo-min.png` | `logos/logo-min.png` | Wersja do bundla, jeszcze niepodpięta |
 | `addpattern-logo.png` | `rzadowyprogramklub.pl/client/assets/addpattern-logo.png` | Pasek autorstwa w stopce (`assets.addPatternLogo`) |
-| `program-klub.png` | `rzadowyprogramklub.pl/client/assets/program-logo.png` | Pasek partnerów (`partnerLogos.programKlub`), link na rzadowyprogramklub.pl |
+| `program-klub.png` | `rzadowyprogramklub.pl/client/assets/program-logo.png` | Belka obok logo LZS (`assets.programKlub` → rzadowyprogramklub.pl) oraz pasek partnerów (`partnerLogos.programKlub`) |
 
 Favicony (`favicon.ico`, `favicon-32.png`, `icon-192.png`, `apple-touch-icon.png`) są kopiami z `logos/`. Źródłem znaku do favicon jest `logos/logo-lzs-min.png`.
 

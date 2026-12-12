@@ -1,0 +1,50 @@
+---
+description: Iteracyjny redesign layoutu — najpierw home, potem reszta; feedback użytkownika
+alwaysApply: true
+---
+
+# Redesign layoutu (w toku)
+
+Obecny frontend (układ sekcji, kompozycja komponentów, gęstość treści, karty, hero, siatki) **nie jest docelowy**. Nie kopiuj go na sztywno jako wzorca „tak ma wyglądać strona”. Traktuj go jako roboczy stan, który **przebudowujemy etapami** razem z użytkownikiem.
+
+Stack (Vite, React, Tailwind, shadcn, i18n, hash, SEO) i tożsamość marki (kolory LZS z `theme.mdc` / `DOCS/kolory.md`, logo) zostają, dopóki użytkownik nie postanowi inaczej. **Layout i wizualna kompozycja są otwarte.**
+
+## Kolejność etapów
+
+1. **Tylko strona główna** — ustalenie kompozycji, sekcji, rytmu i komponentów home.
+2. Dopiero gdy layout home jest **zaakceptowany**, przenoś ustalenia na pozostałe widoki (aktualności, treści z `pages.ts`, 404, kontakt itd.).
+3. Nie „ulepszaj” innych stron layoutem home na zapas. Nie rób globalnego restylu całego SPA w jednym zadaniu.
+
+Małe etapy: jedna sekcja albo jeden komponent na raz (np. hero, potem belka aktualności), nie cała strona od zera bez potwierdzenia kierunku.
+
+## Pętla feedbacku (obowiązkowa)
+
+Po zaproponowaniu lub wdrożeniu **istotnego** układu / sekcji / komponentu wizualnego:
+
+1. **Zapytaj użytkownika**, czy ten layout lub komponent mu się podoba (konkretnie: co zostawić, co zmienić, co odrzucić).
+2. Na podstawie odpowiedzi **wyciągnij wnioski** (preferencje: gęstość, karty vs. bez kart, typografia, hero, ruch, odstępy, „za korporacyjnie”, „za pusto” itd.).
+3. **Zapisz wnioski** w tej regule w sekcji `## Ustalenia wizualne (z feedbacku)` oraz skrót w `shared.mdc` → `Ostatnie ustalenia`. Dzięki temu kolejne komponenty dziedziczą te same preferencje.
+4. Nie zakładaj, że milczenie = akceptacja całego kierunku — przy większych zmianach i tak dopytaj.
+
+Pytaj **co jakiś czas** w trakcie pracy nad home (nie tylko na samym końcu etapu): po hero, po kolejnej sekcji, po istotnej zmianie rytmu. Nie spamuj po każdej kosmetycznej poprawce klasy Tailwind.
+
+## Co wolno zmieniać w redesignie
+
+- Układ sekcji home, hierarchia typografii w kompozycji, tła atmosferyczne, rytm whitespace, CTA, ruch (Motion), struktura komponentów strony.
+- Odejście od obecnych kart / siatek / inset hero, jeśli feedback albo zasady designu użytkownika tego wymagają — **nie** bronić starego layoutu tylko dlatego, że jest w repo.
+- shadcn zostaje bazą kontrolek; wygląd marki i layoutu nie musi wiernie naśladować dzisiejszych klas „jak jest”.
+
+## Czego nie ruszać bez osobnej prośby
+
+- FTP / produkcja lzs.pl
+- Backend, baza, analityka, formularz POST
+- Pasek dostępności (logika a11y) — ewentualny restyl wizualny tylko po akceptacji kierunku home i osobnym etapie
+- Treści merytoryczne i fakty z `site.ts` (chyba że użytkownik podaje nowe)
+
+## Ustalenia wizualne (z feedbacku)
+
+_Na start pusto — uzupełniaj po każdej sesji z opinią użytkownika. Format: data, kontekst (np. hero home), decyzja, zakaz/preferencja._
+
+- 2026-12-12 — **navbar (kierunek użytkownika, czekamy na ocenę po implementacji):** belka jak na podglądzie Programu KLUB (`dev-rzadaworypgramklub.pl`): logo LZS + logo Programu KLUB obok (link zewnętrzny na rzadowyprogramklub.pl); po prawej „Zaloguj się” → `wnioski.rzadowyprogramklub.pl`. Na telefonie logowanie w szufladzie menu jako CTA.
+- 2026-12-12 — **home / bento-kafelki:** użytkownikowi **nie podoba się** layout z dużą ilością niemal takiego samego tekstu w kafelkach. Nie poprawiać tego, dopóki nie wrócimy do home po belce / „strona w opracowaniu” na pozostałych widokach. Unikać powtarzalnych tekstowych kafelków / bento z podobnym copy.
+- 2026-12-12 — **podstrony:** poza home wszystkie widoki pokazują stub „Strona w opracowaniu” (`SHOW_UNDER_CONSTRUCTION` w `App.tsx`), żeby redesign home nie rozpraszał pełnymi treściami.

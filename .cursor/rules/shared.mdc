@@ -17,7 +17,7 @@ Analityki i formularza POST nie dodawaj, dopóki nie ma takiego wymagania.
 - Vite 8 (`root` = `client/`), wynik w `dist/` w korzeniu repo
 - React 19 + TypeScript strict (`tsc -b` przed bundlem)
 - Tailwind CSS v4 + tokeny w `index.css` `:root` i lustrze `theme.ts`
-- shadcn/ui (New York) w `client/src/components/ui/` — bez dzikich zmian stylu
+- shadcn/ui (New York) w `client/src/components/ui/` — baza kontrolek; layout stron jest w redesignie (`layout-redesign.mdc`)
 - i18next / react-i18next: tylko PL (`locales/pl.json`); teksty UI zawsze przez locale
 - npm, `package-lock.json`, Node 22
 - Zmienne wyłącznie `import.meta.env.VITE_*`. Nie commituj `.env`. Nie zgaduj sekretów.
@@ -35,6 +35,14 @@ Workflow jak w rzadowyprogramklub.pl (`.github/workflows/deploy-pages.yml`): Nod
 Z człowiekiem **po polsku**. Identyfikatory w kodzie **po angielsku**.
 Treść: `site.ts`, `theme.ts`, `i18n/locales/`. Grafiki: najpierw `client/assets/ASSETS.md`.
 Obowiązujące reguły Cursor są w `.cursor/rules/`.
+
+# Redesign UI (kolejność)
+
+Layout odświeżamy **etapami**, nie całą witryną naraz. Aktualny wygląd stron to stan roboczy — **nie** traktuj go jako zamkniętego design systemu layoutu.
+
+1. Najpierw wyłącznie **strona główna** (sekcja po sekcji / komponent po komponencie).
+2. Po akceptacji kierunku home — dopiero synchronizacja layoutu na pozostałych stronach.
+3. Po istotnych propozycjach layoutu **pytaj o opinię**, zapisuj wnioski w `layout-redesign.mdc` → `Ustalenia wizualne (z feedbacku)` i skrót tutaj w `Ostatnie ustalenia`.
 
 # Git (Cursor Agent)
 
@@ -54,6 +62,6 @@ Każdy raport: `.cursor/reports/temat_YYYYMMDD.md`.
 
 # Ostatnie zadania
 
-Etapy 1–12 są w kodzie: etap 11 domknął SEO (`og-image.jpg`, DocumentMeta, sitemap z aktualnościami), brand-guard OK, Lighthouse a11y/SEO/BP 100; etap 12 ma instrukcję FTP w `DOCS/ftp-wdrozenie.md` i PR `cursor-agent` → `main` pod Pages.
-FTP na lzs.pl **bez zgody** — nie wdrażać; podgląd: https://midnajt.github.io/dev-lzs.pl/ po merge.
-`ContactPage` stub, kalendarz demo i medale od klienta; raport: `.cursor/reports/etapy_11-12_20261208.md`.
+Redesign home: navbar z logo KLUB + Zaloguj; poza home wszystkie widoki = stub „Strona w opracowaniu” (`SHOW_UNDER_CONSTRUCTION` w `App.tsx`).
+Feedback: nie podoba się home z powtarzalnymi tekstowymi kafelkami — odłożyć; reguła: `layout-redesign.mdc`.
+FTP **bez zgody**; raport: `.cursor/reports/stub_w_opracowaniu_20261212.md`.

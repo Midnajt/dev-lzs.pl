@@ -13,7 +13,7 @@ alwaysApply: false
 - Nowy widok (osobny komponent, nie szablon treści): plik w `components/pages/`, `ViewName` + `parseHash` + `viewHref` w `lib/hash-view.tsx`, gałąź w `App.tsx`, klucze `meta.*` w `DocumentMeta.tsx` i `pl.json`, wpis w `pages.ts`.
 - Linki wewnętrzne przez `HashLink`, nie `<a href>` na ślepo. Kotwica w obrębie widoku = `id` na elemencie. Po zmianie hash zamykaj menu mobilne, potem scroll.
 - Każdy hash, który nie jest widokiem, parser zamienia na 404 — nie używaj gołych `href="#id"` do przewijania.
-- Komponenty UI: shadcn. Nie edytuj stylu „na dziko”. Wygląd marki: istniejące klasy + tokeny.
+- Komponenty UI: shadcn jako baza kontrolek. Tokeny koloru/fontu z `theme` — bez rozsypanych hexów. **Obecny layout stron nie jest zamrożony** — patrz `layout-redesign.mdc` (najpierw home, feedback, potem inne widoki). Nie powielaj starej kompozycji tylko dlatego, że tak jest w kodzie.
 - SEO: domyślne title, description i OG w `index.html`, per widok w `DocumentMeta`. `og:image` to absolutny URL domeny (`https://lzs.pl/assets/images/og-image.jpg`). 404 dostaje `noindex,follow`.
 - Pliki z `client/public/` w JS: `import.meta.env.BASE_URL` (helper `publicUrl` w `assets.ts`), nie gołe `/assets/...`. W HTML: `%BASE_URL%`. GitHub Pages serwuje stronę z podkatalogu o nazwie repozytorium (`/dev-lzs.pl/`), więc ścieżki z `public/` idą przez `publicUrl` / `%BASE_URL%`. Na FTP `VITE_BASE=/`.
 - Teksty: locale (`pl.json`), nie twarde stringi w JSX.

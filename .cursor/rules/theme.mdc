@@ -12,6 +12,7 @@ alwaysApply: false
 - Zdjęcia: `assets.ts` + `client/assets/ASSETS.md`. Kadr: `objectPosition` gdy potrzeba.
 - `color-scheme: only light` na `:root`, żeby przeglądarka nie przyciemniała jasnej strony sama.
 - Paleta: `DOCS/kolory.md` (design system LZS). Czerwieni i granatu Programu KLUB nie używaj jako kolorów interfejsu. Znak Programu w pasku partnerów zostaje.
+- **Layout ≠ paleta:** tokeny marki poniżej to punkt wyjścia kolorów; kompozycja stron jest w redesignie (`layout-redesign.mdc`). Zmianę fontów / tokenów layoutowych wprowadzaj po feedbacku użytkownika, nie „bo tak było”.
 
 # Paleta lzs.pl
 
