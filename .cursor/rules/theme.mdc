@@ -13,6 +13,7 @@ alwaysApply: false
 - `color-scheme: only light` na `:root`, żeby przeglądarka nie przyciemniała jasnej strony sama.
 - Paleta: `DOCS/kolory.md` (design system LZS). Czerwieni `#c8102e` i granatu Programu KLUB nie używaj jako kolorów interfejsu. Znak Programu w pasku partnerów zostaje.
 - Wyjątek: układ C (afisz) ma własne tokeny `--c-green` `#006D36`, `--c-yellow` `#F5C518`, `--c-red` `#A32035`. Żółć to słońce z godła, nie `#eeee22`. Czerwień to pole flagi LZS, nie czerwień Programu KLUB. Poza `.home-c` tych pól nie rozlewaj na navbar, stopkę ani pasek dostępności.
+- Wyjątek: układ D (kronika) ma własne tokeny `--d-night` `#161311`, `--d-bone` `#F4EFE8`, `--d-copper` `#8E3F22`. To nie zieleń marki, nie żółć C i nie czerwień flagi ani Programu KLUB. Poza `.home-d` tych pól nie rozlewaj.
 - **Layout ≠ paleta:** tokeny marki poniżej to punkt wyjścia kolorów; kompozycja stron jest w redesignie (`layout-redesign.mdc`). Zmianę fontów / tokenów layoutowych wprowadzaj po feedbacku użytkownika, nie „bo tak było”.
 
 # Paleta lzs.pl

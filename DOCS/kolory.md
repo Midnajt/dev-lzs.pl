@@ -48,6 +48,7 @@ Pasek jest w etapie 4: stos Facebook, X, Instagram i TikTok, a pod nim przycisk 
 - Starej zieleni produkcji `#417212` / `#2e5410` / `#26a82d`
 - Czerwieni `#c8102e` i granatu `#0f2341` z rzadowyprogramklub.pl jako kolorów interfejsu (znak Programu w pasku partnerów zostaje)
 - Czarnego pełnoekranowego hero i żółtego `#eeee22` z przycisku „Ubezpieczenie”
+- Presetów Gutenberg — to nie brand LZS
 
 ## Układ C (afisz)
 
@@ -60,4 +61,22 @@ Tylko `.home-c`. Reszta strony zostaje przy zieleni z tabeli wyżej.
 | `--c-yellow` | `#F5C518` | Słońce z godła. Tekst: `#102C23`. To nie `#eeee22` |
 | `--c-red` | `#A32035` | Czerwień flagi LZS, biały tekst. To nie `#c8102e` Programu KLUB |
 | `--c-paper` | `#F6F3EA` | Tło papieru między polami |
-- Presetów Gutenberg — to nie brand LZS
+| `--c-ink` | `#102C23` | Tekst afisza na papierze i na żółci |
+| `--c-muted` | `#3D4F45` | Metadane afisza |
+| `--c-line` | `#E0D8C8` | Kreski afisza |
+| `--c-white` | `#FFFFFF` | Tekst na zieleni i czerwieni |
+
+## Układ D (kronika)
+
+Tylko `.home-d`. Navbar, stopka i pozostałe układy zostają przy swoich tokenach.
+
+| Token | Hex | Rola |
+| --- | --- | --- |
+| `--d-night` | `#161311` | Lewa strona rozkładówki i pasek liczb. Tekst: `#F4EFE8` |
+| `--d-bone` | `#F4EFE8` | Papier kroniki |
+| `--d-ink` | `#241C16` | Tekst na papierze |
+| `--d-copper` | `#8E3F22` | Numery, miesiące, etykiety teczek. Tylko na papierze (na nocy nie trzyma kontrastu) |
+| `--d-copper-line` | `#C46B45` | Kropka w pasku liczb, na nocy. Nie jako mały tekst na papierze |
+| `--d-muted` | `#5E534C` | Daty i miejsca na papierze |
+| `--d-mist` | `#CBBFB4` | Lead i etykiety na nocy |
+| `--d-line` | `#E4D9CC` | Kreski na papierze |

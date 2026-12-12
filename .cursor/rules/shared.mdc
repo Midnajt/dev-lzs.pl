@@ -62,9 +62,9 @@ Każdy raport: `.cursor/reports/temat_YYYYMMDD.md`.
 
 # Ostatnie ustalenia
 
-Nad nawigacją jest belka wariantów A–D. A = slajder + bento. B = układ redakcyjny (las i limonka). C = afisz: zieleń, żółć słońca, czerwień flagi, wielka typografia, pasek nagłówków, pasy liczb. D bez layoutu. Czekamy na opinię o C (i wciąż o B).
+Nad nawigacją jest belka wariantów A–D. A = slajder + bento. B = układ redakcyjny (las i limonka). C = afisz (zieleń, żółć, czerwień). D = kronika: nocny atrament, ciepły papier, miedź, rok w konturze, spis zamiast zdjęcia. Czekamy na opinię o D.
 
 # Ostatnie zadania
 
-Układ C jest osobnym widokiem (`HomeVariantC`, `home-c.css`), włączany przyciskiem C. Stan zostaje w `lzs-home-variant`.
-A i B bez zmian. Poza home nadal stub. FTP **bez zgody**; raport: `.cursor/reports/home_wariant_c_20261212.md`.
+Układ D jest osobnym widokiem (`HomeVariantD`, `home-d.css`), włączany przyciskiem D. Stan zostaje w `lzs-home-variant`.
+A, B i C bez zmian. Poza home nadal stub. FTP **bez zgody**; raport: `.cursor/reports/home_wariant_d_20261212.md`.
