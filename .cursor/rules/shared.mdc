@@ -62,9 +62,9 @@ Każdy raport: `.cursor/reports/temat_YYYYMMDD.md`.
 
 # Ostatnie ustalenia
 
-Pole partnerów jest wypełnione całymi kołami, które jeżdżą i odbijają się w rodzicu. Bez kursora koła losowo rosną i wracają. Nad polem wskazane koło rośnie, a sąsiedzi się odsuwają. Czekamy, czy gęstość i siła powiększenia są w sam raz.
+Logotypy partnerów są znowu statycznym rzędem obok siebie (`PartnerStrip`), w sekcji Partnerzy i w stopce. Ruchome pole kół jest ukryte. Wracamy do niego później. Zostaje w PR #14.
 
 # Ostatnie zadania
 
-Partnerzy i stopka to jedno pole kół (`PartnerStrip`). Ruch jest na całym kole, nie na znaku w środku. Bez kursora losowy puls, z kursorem powiększenie wskazanego i odsunięcie sąsiadów.
-Przy `prefers-reduced-motion` pole stoi. FTP **bez zgody**; raport: `.cursor/reports/partner_pole_20261212.md`.
+Partnerzy i stopka pokazują statyczne ikony w rzędzie, bez kół i bez ruchu.
+Pole z PR #14 jest zdjęte z widoku. Układ D znowu ma szare znaki do najechania. FTP **bez zgody**; raport: `.cursor/reports/partner_statyczne_20261212.md`.

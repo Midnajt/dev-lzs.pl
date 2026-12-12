@@ -84,14 +84,8 @@ html.a11y-light .btn {
 
 html.a11y-contrast body .site-header__logo:not(.a11y-toolbar *),
 html.a11y-contrast body .site-header__program:not(.a11y-toolbar *),
-html.a11y-contrast body .home-intro__logo:not(.a11y-toolbar *),
-html.a11y-contrast body .partner-strip__link:not(.a11y-toolbar):not(.a11y-toolbar *):not(#page-reveal) {
+html.a11y-contrast body .home-intro__logo:not(.a11y-toolbar *) {
   background-color: #fff !important;
-}
-
-html.a11y-contrast body .partner-strip__link:not(.a11y-toolbar *),
-html.a11y-light body .partner-strip__link:not(.a11y-toolbar *) {
-  border: 1px solid #000 !important;
 }
 
 .a11y-toolbar {
