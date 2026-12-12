@@ -62,9 +62,9 @@ Każdy raport: `.cursor/reports/temat_YYYYMMDD.md`.
 
 # Ostatnie ustalenia
 
-Nad nawigacją jest belka wariantów A–D. A = slajder + bento. B = układ redakcyjny (las i limonka). C = afisz (zieleń, żółć, czerwień). D = kronika: nocny atrament, ciepły papier, miedź, rok w konturze, spis zamiast zdjęcia. Czekamy na opinię o D.
+Logotypy partnerów są w białych kołach z cieniem (`PartnerStrip`): sekcja Partnerzy i stopka, układy A–D. Najechanie powiększa jedno koło, sąsiednie się kurczą i odsuwają. Czekamy na opinię o sile ruchu i o czytelności szerokich napisów w kole.
 
 # Ostatnie zadania
 
-Układ D jest osobnym widokiem (`HomeVariantD`, `home-d.css`), włączany przyciskiem D. Stan zostaje w `lzs-home-variant`.
-A, B i C bez zmian. Poza home nadal stub. FTP **bez zgody**; raport: `.cursor/reports/home_wariant_d_20261212.md`.
+Partnerzy i stopka używają tych samych kół (`PartnerStrip`). Ruch jest w Motion: sprężyna przy najechaniu, lekkie odbicie w spoczynku, wyłączone przy `prefers-reduced-motion`.
+Układ D zostawia koła wyrównane do lewej, bez dawnej szarości. FTP **bez zgody**; raport: `.cursor/reports/partner_kola_20261212.md`.
