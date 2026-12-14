@@ -15,7 +15,8 @@ export type CoreView =
   | "regulations"
   | "calendar"
   | "galleries"
-  | "contact";
+  | "contact"
+  | "ui";
 
 export type PageEntry = {
   /** Path after `#/`. Empty string is the home page. */
@@ -100,6 +101,7 @@ export const pages: readonly PageEntry[] = [
   page("kalendarz", "nav.calendar", "core", ["kalendarz"], { core: "calendar", inMenu: false }),
   page("galerie", "nav.galleries", "galleries", ["galerie"], { core: "galleries", inMenu: false }),
   page("kontakt", "nav.contact", "core", ["kontakt"], { core: "contact", inMenu: false }),
+  page("ui", "ui.title", "core", [], { core: "ui", inMenu: false, indexable: false }),
   ...galleryYears,
   page("o-nas", "pages.about", "about", ["o-nas"]),
   page("o-nas/kim-jestesmy", "pages.who", "about", ["kim-jestesmy"]),

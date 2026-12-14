@@ -13,6 +13,7 @@ const META: Partial<Record<ViewName, { title: string; desc: string }>> = {
   calendar: { title: "meta.calendarTitle", desc: "meta.calendarDesc" },
   galleries: { title: "meta.galleriesTitle", desc: "meta.galleriesDesc" },
   contact: { title: "meta.contactTitle", desc: "meta.contactDesc" },
+  ui: { title: "meta.uiTitle", desc: "meta.uiDesc" },
   notFound: { title: "meta.notFoundTitle", desc: "meta.notFoundDesc" },
 };
 

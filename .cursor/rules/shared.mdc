@@ -62,10 +62,10 @@ Każdy raport: `.cursor/reports/temat_YYYYMMDD.md`.
 
 # Ostatnie ustalenia
 
-Strona główna otwiera się na układzie B. Zapisany w przeglądarce wybór A, C albo D zostaje. Belka „Układ” nadal przełącza warianty.
+Strona główna otwiera się na układzie B. Przycisk C pokazuje kronikę ze zdjęciem. Kafelek „UI” w pasku otwiera `#/ui`.
 
 # Ostatnie zadania
 
-Domyślny układ strony głównej to B (`DEFAULT_VARIANT` w `home-variant.ts`).
-Pusty zapis i nieznana wartość w `localStorage` prowadzą do B. Wybrany wcześniej układ zostaje.
-FTP **bez zgody**; raport: `.cursor/reports/domyslny_uklad_b_20261212.md`.
+Na `#/ui` sekcja 05 to trzy działy ze stopki: klik otwiera kontakt biura, „Wróć” i Escape wracają do spisu.
+Sekcje 01–04 zostają. Sekcje 06–10 są puste. Hasła w spisie nie prowadzą na zaślepki podstron.
+FTP **bez zgody**; raport: `.cursor/reports/dzialy_ui_20261214.md`.

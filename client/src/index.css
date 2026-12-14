@@ -60,16 +60,13 @@
   --b-muted: #314a3c;
   --b-line: #c9dcc4;
 
-  /* Układ C: zieleń marki, żółć słońca z godła, czerwień flagi. Nie #c8102e i nie #eeee22. */
-  --c-green: #006d36;
-  --c-green-bright: #008b45;
-  --c-yellow: #f5c518;
-  --c-red: #a32035;
-  --c-paper: #f6f3ea;
-  --c-ink: #102c23;
-  --c-muted: #3d4f45;
-  --c-line: #e0d8c8;
-  --c-white: #ffffff;
+  /* Układ C: noc i limonka z B, ciepły papier z D. Tylko .home-c. */
+  --c-night: #071611;
+  --c-lime: #d6f25c;
+  --c-bone: #f4efe8;
+  --c-ink: #241c16;
+  --c-muted: #5e534c;
+  --c-line: #e4d9cc;
 
   /* Układ D: kronika. Ciepły papier i nocny atrament. Miedź nie jest czerwienią flagi ani Programu KLUB. */
   --d-night: #161311;

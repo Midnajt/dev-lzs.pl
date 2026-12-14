@@ -13,6 +13,7 @@ import { NewsPage } from "@/components/pages/NewsPage";
 import { NotFoundPage } from "@/components/pages/NotFoundPage";
 import { RegulationsPage } from "@/components/pages/RegulationsPage";
 import { StubPage } from "@/components/pages/StubPage";
+import { UiPage } from "@/components/pages/UiPage";
 import { SectionTransition } from "@/components/motion/SectionTransition";
 import { useHashView } from "@/lib/hash-view";
 import { sectionKeyOf } from "@/lib/section-key";
@@ -55,6 +56,7 @@ function scrollToHashTarget(anchor: string | undefined) {
 function CurrentView() {
   const { view } = useHashView();
   if (view.name === "home") return <HomePage />;
+  if (view.name === "ui") return <UiPage />;
   if (SHOW_UNDER_CONSTRUCTION) return <StubPage titleKey="stub.title" />;
 
   switch (view.name) {
