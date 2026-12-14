@@ -5,6 +5,8 @@ import { InstagramIcon } from "@/components/icons/InstagramIcon";
 import { TikTokIcon } from "@/components/icons/TikTokIcon";
 import { XIcon } from "@/components/icons/XIcon";
 import { site } from "@/config/site";
+import { HashLink } from "@/components/layout/HashLink";
+import { viewHref } from "@/lib/hash-view";
 import { cn } from "@/lib/utils";
 
 /** Same key and shape as the boot script in `client/index.html`. */
@@ -349,6 +351,10 @@ export function AccessibilityToolbar() {
           </a>
         ))}
       </div>
+
+      <HashLink className="a11y-toolbar__ui" to={viewHref({ name: "ui" })}>
+        {t("ui.button")}
+      </HashLink>
 
       <div className="a11y-toolbar__slide">
         <button

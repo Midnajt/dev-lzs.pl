@@ -5,7 +5,7 @@
     "label": "Układ strony głównej",
     "a": "A, obecna strona",
     "b": "B, układ redakcyjny",
-    "c": "C, afisz w zieleni, żółci i czerwieni",
+    "c": "C, kronika ze zdjęciem",
     "d": "D, kronika na ciepłym papierze"
   },
   "nav": {
@@ -378,6 +378,130 @@
   "contact": {
     "title": "Kontakt"
   },
+  "ui": {
+    "title": "UI",
+    "button": "UI",
+    "section": "Sekcja {{n}}",
+    "steps": {
+      "title": "Kim jesteśmy",
+      "items": {
+        "club": {
+          "title": "Pierwszy klub",
+          "lead": "Pierwszy klub zarejestrowano jako Ludowy Zespół Sportowy {{date}} {{year}}. Był nim {{club}}.",
+          "alt": "Trener kuca przy dzieciach w niebieskich koszulkach podczas zbiórki na trawie.",
+          "bullets": {
+            "a": "{{date}} {{year}}",
+            "b": "{{club}}",
+            "c": "Tego dnia obchodzimy urodziny stowarzyszenia"
+          }
+        },
+        "scale": {
+          "title": "Skala zrzeszenia",
+          "lead": "Krajowe Zrzeszenie LZS to związek stowarzyszeń. Należy do niego {{regions}} zrzeszeń wojewódzkich.",
+          "alt": "Chłopiec w czerwonym podkoszulku i niebieskich bandażach w pozycji bokserskiej.",
+          "bullets": {
+            "a": "{{regions}} województw",
+            "b": "około {{members}} tys. osób",
+            "c": "około {{clubs}} tys. klubów"
+          }
+        },
+        "olympics": {
+          "title": "Igrzyska",
+          "lead": "Spośród sportowców związanych z Ludowymi Zespołami Sportowymi w igrzyskach olimpijskich uczestniczyło ich ponad {{count}}.",
+          "alt": "Dwie dziewczynki w kamizelkach na małej żaglówce.",
+          "bullets": {
+            "a": "Ponad {{count}} olimpijczyków",
+            "b": "Mistrzowie Polski, Europy i świata",
+            "c": "Wielu do końca kariery reprezentowało barwy LZS"
+          }
+        },
+        "pillars": {
+          "title": "Sport powszechny i wyczynowy",
+          "lead": "Ludowe Zespoły Sportowe to nie tylko sport wyczynowy, ale przede wszystkim sport masowy, powszechny.",
+          "alt": "Grupa dzieci i instruktor na stoku narciarskim.",
+          "bullets": {
+            "a": "Sport wyczynowy",
+            "b": "Sport masowy i powszechny",
+            "c": "Rekreacja i aktywny wypoczynek"
+          }
+        }
+      }
+    },
+    "carousel": {
+      "title": "Dyscypliny",
+      "lead": "Każdego roku organizujemy ponad około 25 imprez mistrzowskich, w których o tytuły mistrzów LZS walczą między innymi lekkoatleci, kolarze, zapaśnicy, łucznicy, ciężarowcy, tenisiści stołowi i kajakarze.",
+      "prev": "Poprzednia dyscyplina",
+      "next": "Następna dyscyplina",
+      "cards": {
+        "football": {
+          "title": "Piłka nożna",
+          "alt": "Trener kuca przy dzieciach w niebieskich koszulkach podczas zbiórki na trawie."
+        },
+        "futsal": {
+          "title": "Futsal",
+          "alt": "Mecz halowej piłki nożnej na drewnianym parkiecie."
+        },
+        "basketball": {
+          "title": "Koszykówka",
+          "alt": "Dziecko kozłuje przy koszu, a dwóch starszych zawodników patrzy."
+        },
+        "boxing": {
+          "title": "Boks",
+          "alt": "Chłopiec w czerwonym podkoszulku i niebieskich bandażach w pozycji bokserskiej."
+        },
+        "taekwondo": {
+          "title": "Taekwondo",
+          "alt": "Trening kopnięć w rękawicach na matach do taekwondo."
+        },
+        "tennis": {
+          "title": "Tenis",
+          "alt": "Chłopiec z rakietą i piłką na korcie ziemnym."
+        },
+        "bmx": {
+          "title": "BMX",
+          "alt": "Dziewczynka w kasku jedzie na rowerze BMX."
+        },
+        "skiing": {
+          "title": "Narciarstwo",
+          "alt": "Grupa dzieci i instruktor na stoku narciarskim."
+        },
+        "sailing": {
+          "title": "Żeglarstwo",
+          "alt": "Dwie dziewczynki w kamizelkach na małej żaglówce."
+        },
+        "acrobatics": {
+          "title": "Akrobatyka",
+          "alt": "Dwie zawodniczki w niebieskich strojach wykonują układ równowagi na macie."
+        }
+      }
+    },
+    "contact": {
+      "eyebrow": "Kontakt",
+      "lead": "{{name}}. Infolinia czynna {{hours}}.",
+      "officePhone": "Telefon biura",
+      "regionsTitle": "Wojewódzkie zrzeszenia",
+      "loading": "Wczytywanie zrzeszeń…",
+      "error": "Nie udało się wczytać listy zrzeszeń."
+    },
+    "departments": {
+      "back": "Wróć",
+      "lzs": {
+        "title": "Ludowe Zespoły Sportowe",
+        "safeguarding": "Standardy ochrony dzieci i młodzieży"
+      },
+      "mass": {
+        "title": "Sport powszechny",
+        "games2026": "Igrzyska LZS 2026"
+      },
+      "elite": {
+        "title": "Sport wyczynowy"
+      }
+    },
+    "gallery": {
+      "title": "Galeria zdjęć",
+      "album": "Dyscypliny"
+    }
+  },
   "stub": {
     "title": "Strona w opracowaniu",
     "lead": "Ta podstrona jest w trakcie przygotowania. Wróć na stronę główną albo zajrzyj tu ponownie później."
@@ -436,6 +560,8 @@
     "galleriesYearDesc": "Galerie zdjęć {{year}} — {{name}}.",
     "contactTitle": "Kontakt — {{name}}",
     "contactDesc": "Kontakt z Krajowym Zrzeszeniem LZS.",
+    "uiTitle": "UI — {{name}}",
+    "uiDesc": "Próbki układu: kroki, karuzela dyscyplin, kontakt, galeria zdjęć i trzy działy.",
     "notFoundTitle": "Nie znaleziono strony — {{name}}",
     "notFoundDesc": "Podany adres nie istnieje.",
     "pageTitle": "{{title}} — {{name}}",

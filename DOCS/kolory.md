@@ -50,21 +50,18 @@ Pasek jest w etapie 4: stos Facebook, X, Instagram i TikTok, a pod nim przycisk 
 - Czarnego pełnoekranowego hero i żółtego `#eeee22` z przycisku „Ubezpieczenie”
 - Presetów Gutenberg — to nie brand LZS
 
-## Układ C (afisz)
+## Układ C (kronika ze zdjęciem)
 
-Tylko `.home-c`. Reszta strony zostaje przy zieleni z tabeli wyżej.
+Tylko `.home-c`. Noc i limonka jak w B, papier jak w D. Limonka nie jest tekstem na papierze.
 
 | Token | Hex | Rola |
 | --- | --- | --- |
-| `--c-green` | `#006D36` | Duże pole z białym tekstem (mała biel na `#008B45` nie trzyma kontrastu) |
-| `--c-green-bright` | `#008B45` | Pasek trójkolorowy, bez małego białego tekstu |
-| `--c-yellow` | `#F5C518` | Słońce z godła. Tekst: `#102C23`. To nie `#eeee22` |
-| `--c-red` | `#A32035` | Czerwień flagi LZS, biały tekst. To nie `#c8102e` Programu KLUB |
-| `--c-paper` | `#F6F3EA` | Tło papieru między polami |
-| `--c-ink` | `#102C23` | Tekst afisza na papierze i na żółci |
-| `--c-muted` | `#3D4F45` | Metadane afisza |
-| `--c-line` | `#E0D8C8` | Kreski afisza |
-| `--c-white` | `#FFFFFF` | Tekst na zieleni i czerwieni |
+| `--c-night` | `#071611` | Zdjęcie, pas liczb, daty dziennika, pas Programu KLUB |
+| `--c-lime` | `#D6F25C` | Podpis, liczby i daty. Tylko na nocy |
+| `--c-bone` | `#F4EFE8` | Spis aktualności i dalsze pasy |
+| `--c-ink` | `#241C16` | Tekst na papierze |
+| `--c-muted` | `#5E534C` | Daty i miejsca na papierze |
+| `--c-line` | `#E4D9CC` | Kreski na papierze |
 
 ## Układ D (kronika)
 

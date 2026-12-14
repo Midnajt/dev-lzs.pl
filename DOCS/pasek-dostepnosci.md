@@ -4,9 +4,9 @@ Specyfikacja paska na lzs.pl. Twarde reguły są w `.cursor/rules/frontend.mdc`.
 
 ## Po co
 
-Przy prawej krawędzi okna, pod nagłówkiem, stoi pionowy stos czterech kafelków social, a pod nim przycisk dostępności. Social zostaje przy krawędzi ekranu. Przycisk jedzie razem z panelem „Narzędzia dostępności”.
+Przy prawej krawędzi okna, pod nagłówkiem, stoi pionowy stos czterech kafelków social, pod nimi kafelek „UI”, a pod nim przycisk dostępności. Social i UI zostają przy krawędzi ekranu. Przycisk dostępności jedzie razem z panelem „Narzędzia dostępności”.
 
-Na telefonie (poniżej 768 px) cztery ikony są zwinięte, żeby nie zasłaniały treści. Zostaje przycisk dostępności i jeden kafelek „rozwiń media”. Gdy otwarta jest szuflada menu, cały stos znika.
+Na telefonie (poniżej 768 px) cztery ikony są zwinięte, żeby nie zasłaniały treści. Zostaje przycisk dostępności, kafelek „rozwiń media” i kafelek „UI”. Gdy otwarta jest szuflada menu, cały stos znika.
 
 ## Geometria
 
@@ -27,29 +27,32 @@ Desktop (szerokość ≥ 768 px), stos zawsze rozwinięty. Przycisk „rozwiń m
   n=1  200px  [ X ]
   n=2  260px  [ Instagram ]
   n=3  320px  [ TikTok ]
-  n=4  380px  [ przycisk 52×52 ] [ panel, gdy otwarty ]
+  n=4  380px  [ UI ]
+  n=5  440px  [ przycisk 52×52 ] [ panel, gdy otwarty ]
                  |
 ```
 
-380 = 140 + 4 × 60. Panel: `max-height: calc(100svh - 396px)`, bo 396 = 380 + 16.
+440 = 140 + 5 × 60. Panel: `max-height: calc(100svh - (slide-top + 16px))`.
 
 Telefon (`max-width: 767px`), stos zwinięty:
 
 ```
   n=0  140px  [ przycisk dostępności ]
   n=1  200px  [ rozwiń media ]
+  n=2  260px  [ UI ]
                cztery ikony schowane (nie łapią klików, nie są w tab order)
 ```
 
-Po rozwinięciu ikony wchodzą **pod** przyciskiem mediów, nadal przy prawej krawędzi, od y ≥ 140 (hamburger jest w belce, wyżej):
+Po rozwinięciu ikony wchodzą **pod** kafelkiem UI, nadal przy prawej krawędzi, od y ≥ 140 (hamburger jest w belce, wyżej):
 
 ```
   140px  [ dostępność ]
   200px  [ zwiń media ]
-  260px  [ Facebook ]   start + 2*step
-  320px  [ X ]
-  380px  [ Instagram ]
-  440px  [ TikTok ]
+  260px  [ UI ]
+  320px  [ Facebook ]   start + 3*step
+  380px  [ X ]
+  440px  [ Instagram ]
+  500px  [ TikTok ]
 ```
 
 Drugie kliknięcie zwija. Escape: najpierw zamyka panel dostępności (fokus wraca na przycisk dostępności). Gdy panel jest zamknięty, a social rozwinięty — zwija social i wraca fokus na przycisk mediów.
@@ -57,7 +60,7 @@ Drugie kliknięcie zwija. Escape: najpierw zamyka panel dostępności (fokus wra
 ## Układ CSS
 
 - Kotwicznik `nav.a11y-toolbar`: `position: fixed; top: 0; right: 0; z-index: 1102; width: 0; height: 0; overflow: visible; pointer-events: none`. **Bez `transform`** — inaczej `position: fixed` social liczy się względem paska i ikony jadą z panelem.
-- Zmienne na kotwiczniku: `--a11y-tile: 52px`, `--a11y-gap: 8px`, `--a11y-start: 140px`, `--a11y-step: calc(52px + 8px)`. Desktop `--a11y-slide-top: calc(start + 4 * step)`. Na telefonie slajd wraca na `--a11y-start`.
+- Zmienne na kotwiczniku: `--a11y-tile: 52px`, `--a11y-gap: 8px`, `--a11y-start: 140px`, `--a11y-step: calc(52px + 8px)`. Desktop `--a11y-slide-top: calc(start + 5 * step)`. Na telefonie slajd wraca na `--a11y-start`. Kafelek UI (`.a11y-toolbar__ui`) to link na `#/ui`, tło `--color-accent`.
 - Każdy kafelek social (`.a11y-toolbar__facebook` / `__x` / `__instagram` / `__tiktok`): `position: fixed; right: 0`. `href` wyłącznie z `site.facebook`, `site.x`, `site.instagram`, `site.tiktok`. `target="_blank"`, `rel="noopener noreferrer"`. Etykiety: `footer.facebookLabel`, `footer.xLabel`, `footer.instagramLabel`, `footer.tiktokLabel`.
 - Zaokrąglenie tylko od lewej: `12px 0 0 12px`. Cień `-8px 10px 24px rgba(0, 0, 0, 0.22)`. Biała ikona 30×30.
 - Slajd `.a11y-toolbar__slide`: `position: fixed; top: var(--a11y-slide-top); right: 0; width: min(280px, calc(100vw - 68px))`. Zamknięty: `transform: translateX(100%)`. Otwarty (`.a11y-toolbar.is-open`): `translateX(0)`. Czas 0,45 s, krzywa `cubic-bezier(0.22, 1, 0.36, 1)`.

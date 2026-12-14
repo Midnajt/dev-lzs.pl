@@ -88,6 +88,9 @@ export function viewHref(view: HashView): string {
     case "contact":
       href = "#/kontakt";
       break;
+    case "ui":
+      href = "#/ui";
+      break;
     case "page":
       href = view.pageId ? `#/${view.pageId}` : "#/404";
       break;
